@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' https://*.workers.dev wss://*.workers.dev http://localhost:* ws://localhost:* http://127.0.0.1:* ws://127.0.0.1:*; font-src 'self'; manifest-src 'self'; worker-src 'self'">
+  <meta name="theme-color" content="#120E24">
+  <meta name="description" content="Quiz Party : le jeu de culture générale des soirées entre amis, sur un seul téléphone.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Quiz Party">
+  <title>Quiz Party</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/icons/icon-192.png">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/screens.css">
+  <link rel="stylesheet" href="./css/print.css">
+</head>
+<body>
+  <div id="app" aria-live="off">
+    <div id="boot" class="screen" style="justify-content:center;align-items:center">
+      <p class="logo">QUIZ PARTY</p>
+      <p class="muted">Chargement…</p>
+    </div>
+  </div>
+  <div id="live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+  <noscript><p style="padding:16px">Quiz Party a besoin de JavaScript pour fonctionner.</p></noscript>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

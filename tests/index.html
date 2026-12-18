@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz Party · tests</title>
+  <style>body{font:15px/1.4 system-ui,sans-serif;background:#120E24;color:#F6F3FF;padding:16px}pre{white-space:pre-wrap}</style>
+</head>
+<body>
+  <h1>Tests automatiques de Quiz Party</h1>
+  <pre id="out">Exécution…</pre>
+  <script type="module">
+    import { runAll } from './harness.js';
+    import './unit/draw.test.js';
+    import './unit/engine.test.js';
+    import './unit/properties.test.js';
+    import './unit/validator.test.js';
+    import './unit/roster.test.js';
+    import './unit/storage.test.js';
+    import './unit/grandpari.test.js';
+    import './unit/scene.test.js';
+    import './unit/relais.test.js';
+    import './unit/duel.test.js';
+    import './unit/fauteuil.test.js';
+    import './unit/csv.test.js';
+    import './unit/options.test.js';
+    import './unit/stats.test.js';
+    import './unit/categories.test.js';
+    const out = document.getElementById('out');
+    const lines = [];
+    const r = await runAll((l) => { lines.push(l); out.textContent = lines.join('\n'); });
+    document.title = r.fail ? `✗ ${r.fail} échec(s)` : `✓ ${r.pass} tests`;
+    window.__testResult = r;
+  </script>
+</body>
+</html>
