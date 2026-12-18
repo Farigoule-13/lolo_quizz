@@ -1,0 +1,162 @@
+{
+  "format": "quiz-party/index",
+  "formatVersion": 1,
+  "paquets": [
+    {
+      "fichier": "./insee-cog/histoire-geo.json",
+      "id": "insee-cog-histoire-geo"
+    },
+    {
+      "fichier": "./met-openaccess/culture-generale.json",
+      "id": "met-openaccess-culture-generale"
+    },
+    {
+      "fichier": "./nobel/culture-generale.json",
+      "id": "nobel-culture-generale"
+    },
+    {
+      "fichier": "./nobel/histoire-geo.json",
+      "id": "nobel-histoire-geo"
+    },
+    {
+      "fichier": "./nobel/sciences-nature.json",
+      "id": "nobel-sciences-nature"
+    },
+    {
+      "fichier": "./openquizzdb/culture-generale.json",
+      "id": "openquizzdb-culture-generale"
+    },
+    {
+      "fichier": "./openquizzdb/films.json",
+      "id": "openquizzdb-films"
+    },
+    {
+      "fichier": "./openquizzdb/histoire-geo.json",
+      "id": "openquizzdb-histoire-geo"
+    },
+    {
+      "fichier": "./openquizzdb/insolite.json",
+      "id": "openquizzdb-insolite"
+    },
+    {
+      "fichier": "./openquizzdb/musique.json",
+      "id": "openquizzdb-musique"
+    },
+    {
+      "fichier": "./openquizzdb/sciences-nature.json",
+      "id": "openquizzdb-sciences-nature"
+    },
+    {
+      "fichier": "./openquizzdb/series-tv.json",
+      "id": "openquizzdb-series-tv"
+    },
+    {
+      "fichier": "./openquizzdb/sport.json",
+      "id": "openquizzdb-sport"
+    },
+    {
+      "fichier": "./quiz-party/culture-generale.json",
+      "id": "quiz-party-culture-generale"
+    },
+    {
+      "fichier": "./quiz-party/films.json",
+      "id": "quiz-party-films"
+    },
+    {
+      "fichier": "./quiz-party/histoire-geo.json",
+      "id": "quiz-party-histoire-geo"
+    },
+    {
+      "fichier": "./quiz-party/insolite.json",
+      "id": "quiz-party-insolite"
+    },
+    {
+      "fichier": "./quiz-party/musique.json",
+      "id": "quiz-party-musique"
+    },
+    {
+      "fichier": "./quiz-party/sciences-nature.json",
+      "id": "quiz-party-sciences-nature"
+    },
+    {
+      "fichier": "./quiz-party/series-tv.json",
+      "id": "quiz-party-series-tv"
+    },
+    {
+      "fichier": "./quiz-party/sport.json",
+      "id": "quiz-party-sport"
+    },
+    {
+      "fichier": "./qulture/culture-generale.json",
+      "id": "qulture-culture-generale"
+    },
+    {
+      "fichier": "./qulture/films.json",
+      "id": "qulture-films"
+    },
+    {
+      "fichier": "./qulture/histoire-geo.json",
+      "id": "qulture-histoire-geo"
+    },
+    {
+      "fichier": "./qulture/musique.json",
+      "id": "qulture-musique"
+    },
+    {
+      "fichier": "./qulture/sciences-nature.json",
+      "id": "qulture-sciences-nature"
+    },
+    {
+      "fichier": "./qulture/sport.json",
+      "id": "qulture-sport"
+    },
+    {
+      "fichier": "./unesco-ich/culture-generale.json",
+      "id": "unesco-ich-culture-generale"
+    },
+    {
+      "fichier": "./unesco-ich/insolite.json",
+      "id": "unesco-ich-insolite"
+    },
+    {
+      "fichier": "./unesco-ich/musique.json",
+      "id": "unesco-ich-musique"
+    },
+    {
+      "fichier": "./unesco-whc/histoire-geo.json",
+      "id": "unesco-whc-histoire-geo"
+    },
+    {
+      "fichier": "./wikipedia/culture-generale.json",
+      "id": "wikipedia-culture-generale"
+    },
+    {
+      "fichier": "./wikipedia/films.json",
+      "id": "wikipedia-films"
+    },
+    {
+      "fichier": "./wikipedia/histoire-geo.json",
+      "id": "wikipedia-histoire-geo"
+    },
+    {
+      "fichier": "./wikipedia/insolite.json",
+      "id": "wikipedia-insolite"
+    },
+    {
+      "fichier": "./wikipedia/musique.json",
+      "id": "wikipedia-musique"
+    },
+    {
+      "fichier": "./wikipedia/sciences-nature.json",
+      "id": "wikipedia-sciences-nature"
+    },
+    {
+      "fichier": "./wikipedia/series-tv.json",
+      "id": "wikipedia-series-tv"
+    },
+    {
+      "fichier": "./wikipedia/sport.json",
+      "id": "wikipedia-sport"
+    }
+  ]
+}

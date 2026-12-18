@@ -1,0 +1,584 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "unesco-ich-culture-generale",
+    "nom": "culture-generale",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC-BY-SA-4.0",
+    "attribution": "UNESCO (UNESCO), questions adaptées pour Quiz Party. UNESCO DataHub, Liste du patrimoine immatériel, https://data.unesco.org/explore/assets/ich001/ · CC BY-SA 4.0. Questions adaptées.",
+    "sourceUrl": "https://data.unesco.org/explore/assets/ich001/",
+    "importeLe": "2026-12-15"
+  },
+  "questions": [
+    {
+      "id": "qp-ich-655",
+      "type": "vf",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Artisanat du monde",
+      "explication": "Le savoir-faire d’Ahlat couvre l’extraction, le façonnage et la gravure de la pierre volcanique locale.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "655",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "La pierre taillée dans la tradition d’Ahlat, en Turquie, est une roche volcanique.",
+      "solution": true
+    },
+    {
+      "id": "qp-ich-1368",
+      "type": "vf",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Arts de la scène",
+      "explication": "La lumière vient de derrière la scène. Les marionnettes projettent leurs ombres sur un écran translucide.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1368",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "Pour le théâtre d’ombres traditionnel de Damas, la lumière qui forme les silhouettes est placée dans le public.",
+      "solution": false
+    },
+    {
+      "id": "qp-ich-645",
+      "type": "vf",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Gastronomie du monde",
+      "explication": "Les grains de café sont au contraire moulus très finement avant la préparation.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "645",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "Dans la préparation traditionnelle du café turc, le café est moulu très grossièrement.",
+      "solution": false
+    },
+    {
+      "id": "qp-ich-881",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Gastronomie du monde",
+      "explication": "Le kimchi se prépare avec des légumes conservés et assaisonnés. Le kimjang désigne leur préparation et leur partage.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "881",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel est l’ingrédient de base que l’on prépare et conserve pour faire du kimchi ?",
+      "choix": [
+        "Du riz",
+        "Des œufs",
+        "Des légumes",
+        "Des nouilles"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-1883",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Gastronomie française",
+      "explication": "L’inscription de 2022 concerne les pratiques artisanales et culturelles liées à la baguette de pain.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1883",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel pain français a vu son savoir-faire inscrit au patrimoine culturel immatériel de l’UNESCO en 2022 ?",
+      "choix": [
+        "La fougasse",
+        "Le pain de campagne",
+        "La baguette",
+        "La miche au seigle"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-1580",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Gastronomie du monde",
+      "explication": "Le ftira est un pain au levain de l’archipel maltais, à la croûte épaisse et à la mie aérée.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1580",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qu’est-ce que le ftira, spécialité maltaise ?",
+      "choix": [
+        "Un fromage frais de brebis",
+        "Une soupe aux pois chiches",
+        "Un gâteau à l’orange",
+        "Un pain plat au levain"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-722",
+      "type": "vf",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Gastronomie du monde",
+      "explication": "Le savoir-faire inscrit à l’UNESCO englobe la préparation de la pâte et la cuisson au feu de bois.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "722",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "L’art du pizzaiolo napolitain décrit une cuisson traditionnelle de la pizza au feu de bois.",
+      "solution": true
+    },
+    {
+      "id": "qp-ich-1602",
+      "type": "vf",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Gastronomie du monde",
+      "explication": "L’Algérie, la Mauritanie, le Maroc et la Tunisie ont porté ensemble ce dossier sur les traditions liées au couscous.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1602",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "Les techniques de préparation du couscous ont fait l’objet en 2020 d’une inscription commune par quatre pays du Maghreb.",
+      "solution": true
+    },
+    {
+      "id": "qp-ich-2102",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Gastronomie du monde",
+      "explication": "Ce savoir-faire fromager est celui des producteurs de l’État brésilien du Minas Gerais.",
+      "tags": [
+        "fait-recent",
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "2102",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quel pays vient le fromage artisanal minas, inscrit au patrimoine immatériel en 2024 ?",
+      "choix": [
+        "Le Brésil",
+        "L’Uruguay",
+        "Le Paraguay",
+        "La Bolivie"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-ich-356",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Gastronomie du monde",
+      "explication": "Le pain d’épices croate peut être façonné en cœur, notamment pour les mariages.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "356",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans le nord de la Croatie, quelle forme le pain d’épices traditionnel peut-il prendre pour un mariage ?",
+      "choix": [
+        "Une cloche",
+        "Un anneau",
+        "Une étoile filante",
+        "Un cœur"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-1207",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Savoir-faire français",
+      "explication": "L’inscription couvre la culture de plantes à parfum, leur transformation et la composition des parfums.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1207",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel savoir-faire du pays de Grasse a été inscrit au patrimoine immatériel de l’UNESCO en 2018 ?",
+      "choix": [
+        "La parfumerie",
+        "La tannerie",
+        "La faïence",
+        "La coutellerie"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-2105",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Savoir-faire français",
+      "explication": "Le zinc sert de couverture à de nombreux immeubles haussmanniens. La fiche documente le métier des couvreurs-zingueurs.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "2105",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel métal est emblématique des toits haussmanniens de Paris, d’après la fiche sur les couvreurs traditionnels ?",
+      "choix": [
+        "Le zinc",
+        "Le cuivre",
+        "Le fer",
+        "Le plomb"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-250",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Savoir-faire français",
+      "explication": "Aubusson et d’autres localités de la Creuse perpétuent ce savoir-faire de tissage.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "250",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel département la tapisserie d’Aubusson est-elle pratiquée ?",
+      "choix": [
+        "L’Allier",
+        "La Creuse",
+        "L’Indre",
+        "La Corrèze"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-ich-438",
+      "type": "vf",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Savoir-faire français",
+      "explication": "La dentelle au point d’Alençon se réalise à l’aiguille. Elle appartient à une tradition artisanale de Normandie.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "438",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "Le point d’Alençon est une technique de dentelle utilisant des fuseaux.",
+      "solution": false
+    },
+    {
+      "id": "qp-ich-2291",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Artisanat du monde",
+      "explication": "Le savoir-faire inscrit à l’UNESCO utilise les fibres du mûrier à papier pour fabriquer le washi à la main.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "2291",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quel arbre proviennent les fibres traditionnellement utilisées pour fabriquer le papier japonais washi ?",
+      "choix": [
+        "Le cerisier du Japon",
+        "Le cèdre du Japon",
+        "Le mûrier à papier",
+        "Le saule pleureur"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-1954",
+      "type": "vf",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Artisanat du monde",
+      "explication": "Il s’agit d’un art de découpage du papier, employé notamment pour les décorations.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1954",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "La vytsinanka, pratiquée au Bélarus, est une technique de sculpture sur bois.",
+      "solution": false
+    },
+    {
+      "id": "qp-ich-434",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Artisanat du monde",
+      "explication": "Un khachkar est une stèle de pierre sculptée, généralement ornée d’une croix.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "434",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qu’est-ce qu’un khachkar, dans le patrimoine arménien ?",
+      "choix": [
+        "Un tapis noué",
+        "Un vase peint",
+        "Un bijou d’argent",
+        "Une stèle sculptée"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-11",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Arts de la scène",
+      "explication": "Le théâtre des pupi est né en Sicile. Ses récits puisent notamment dans les histoires de chevalerie.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "11",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Où le théâtre de marionnettes appelé « Opera dei Pupi » est-il né ?",
+      "choix": [
+        "En Sicile",
+        "En Sardaigne",
+        "En Corse",
+        "À Malte"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-ich-64",
+      "type": "vf",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Arts de la scène",
+      "explication": "Le bunraku associe un récit chanté, un accompagnement instrumental et des marionnettes manipulées sur scène.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "64",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "Le bunraku, au Japon, combine récit chanté, musique et marionnettes.",
+      "solution": true
+    },
+    {
+      "id": "qp-ich-1376",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Arts de la scène",
+      "explication": "L’al-aragoz est une forme de théâtre égyptien. Les marionnettistes se cachent derrière une petite scène mobile.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1376",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quel pays vient l’al-aragoz, une forme de théâtre de marionnettes à gaine ?",
+      "choix": [
+        "La Tunisie",
+        "L’Égypte",
+        "Le Maroc",
+        "La Jordanie"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-ich-1889",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Artisanat du monde",
+      "explication": "Le tressage de la paille permet de créer des ustensiles, des chapeaux, des poupées et des objets décoratifs.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1889",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel matériau les artisans du Bélarus tressent-ils pour produire notamment des chapeaux, des boîtes et des jouets ?",
+      "choix": [
+        "La paille",
+        "Le cuir",
+        "Le feutre",
+        "La laine"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-1596",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Coutumes du monde",
+      "explication": "Le löyly désigne la vapeur qui se dégage lorsqu’on verse de l’eau sur les pierres chauffées.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1596",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans la culture du sauna finlandais, que verse-t-on sur les pierres chaudes pour créer le « löyly » ?",
+      "choix": [
+        "De l’huile",
+        "De la bière",
+        "De l’eau",
+        "Du lait"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    }
+  ]
+}

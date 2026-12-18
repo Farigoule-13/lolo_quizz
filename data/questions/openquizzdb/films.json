@@ -1,0 +1,2702 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "openquizzdb-films",
+    "nom": "films",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC-BY-SA-4.0",
+    "attribution": "OpenQuizzDB (Geremia Fortunato; Philippe Bresoux), questions adaptées pour Quiz Party. OpenQuizzDB, Philippe Bresoux. Texte adapté. https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://www.openquizzdb.org/",
+    "importeLe": "2026-12-14"
+  },
+  "questions": [
+    {
+      "id": "qp-oq-407-4",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Animation",
+      "explication": "Woody est le jouet préféré d’Andy au début du film, avant l’arrivée de Buzz l’Éclair.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-407:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Dans Toy Story, quel enfant possède Woody au début du film ?",
+      "choix": [
+        "Lisa",
+        "Sid",
+        "Daisy",
+        "Andy"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oq-37-3",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Science-fiction",
+      "explication": "Yoda s’est retiré sur Dagobah, une planète marécageuse où il forme Luke.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-37:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Dans L’Empire contre-attaque, sur quelle planète Luke retrouve-t-il Yoda pour suivre son entraînement de Jedi ?",
+      "choix": [
+        "Dagobah",
+        "Malastare",
+        "Utapau",
+        "Naboo"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oq-621-4",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Animation",
+      "explication": "Barry enfreint les règles de la ruche en parlant à des humains, dont Vanessa Bloom.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-621:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Dans Bee Movie, avec quelle humaine l’abeille Barry se lie-t-elle d’amitié ?",
+      "choix": [
+        "Jenny",
+        "Vanessa",
+        "Emma",
+        "Clara"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Vanessa Bloom"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oq-37-2",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Science-fiction",
+      "explication": "Le Conseil des Jedi laisse Obi-Wan former Anakin Skywalker après la mort de Qui-Gon.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-37:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Dans la prélogie Star Wars, quel apprenti Obi-Wan prend-il sous son aile après la mort de Qui-Gon Jinn ?",
+      "choix": [
+        "Yoda",
+        "Mace Windu",
+        "Anakin Skywalker",
+        "Leia"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Anakin"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oq-37-1",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Science-fiction",
+      "explication": "Les Jedi manient le sabre laser et utilisent la Force pour dévier les tirs de blaster.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-37:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quelle arme emblématique manient les Jedi dans Star Wars ?",
+      "choix": [
+        "Blaster",
+        "Arbalète laser",
+        "Lance énergétique",
+        "Sabre laser"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oq-407-2-vf",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Animation",
+      "explication": "Sid habite à côté d’Andy et transforme ou détruit des jouets pour s’amuser.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-407:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "affirmation": "Dans Toy Story, le voisin d’Andy qui maltraite les jouets s’appelle Sid.",
+      "solution": true
+    },
+    {
+      "id": "qp-oq-621-2-vf",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Animation",
+      "explication": "Barry est une abeille. Il quitte la ruche après avoir obtenu son diplôme.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-621:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "affirmation": "Dans Bee Movie, Barry est un bourdon.",
+      "solution": false
+    },
+    {
+      "id": "qp-oq-37-4-vf",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Science-fiction",
+      "explication": "La fiche officielle de Yoda indique que son enseignement des Jedi a duré plus de 800 ans.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-37:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "affirmation": "Dans Star Wars, Yoda a formé des Jedi pendant plus de huit siècles.",
+      "solution": true
+    },
+    {
+      "id": "qp-oq-345-1",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Animation",
+      "explication": "Simba est le fils de Mufasa et le personnage principal du long métrage Disney de 1994.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-345:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Comment s’appelle le lionceau qui grandit loin de son royaume dans Le Roi Lion de 1994 ?",
+      "choix": [
+        "Mufasa",
+        "Scar",
+        "Simba",
+        "Kovu"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oq-649-2",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Science-fiction",
+      "explication": "Dans le film, Doc Brown transforme une DeLorean en machine à voyager dans le temps.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-649:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "De quelle marque est la voiture qui voyage dans le temps dans Retour vers le futur ?",
+      "choix": [
+        "Pontiac",
+        "Chevrolet",
+        "Lotus",
+        "DeLorean"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oq-197-2",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Drames historiques",
+      "explication": "Kate Winslet joue la jeune Rose dans le film de James Cameron sorti en 1997.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-197:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui interprète Rose jeune aux côtés de Leonardo DiCaprio dans Titanic de James Cameron ?",
+      "choix": [
+        "Kirsten Dunst",
+        "Kate Winslet",
+        "Nicole Kidman",
+        "Winona Ryder"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Winslet"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oq-408-4",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Science-fiction",
+      "explication": "Les Hutts ressemblent à de grandes limaces. Jabba vit dans un palais sur Tatooine.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-408:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Dans Star Wars, quel gangster extraterrestre à l’allure de limace retient Han Solo dans son palais ?",
+      "choix": [
+        "Jabba le Hutt",
+        "Boba Fett",
+        "Greedo",
+        "Grand Moff Tarkin"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oq-586-2",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Fantasy",
+      "explication": "Orlando Bloom incarne l’archer elfe Legolas dans la trilogie de Peter Jackson.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-586:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel elfe Orlando Bloom interprète-t-il dans Le Seigneur des anneaux ?",
+      "choix": [
+        "Legolas",
+        "Elrond",
+        "Haldir",
+        "Thranduil"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oq-23-2",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Espionnage",
+      "explication": "Pierce Brosnan incarne 007 dans Le monde ne suffit pas.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-23:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui joue James Bond dans Le monde ne suffit pas, avec Sophie Marceau ?",
+      "choix": [
+        "Timothy Dalton",
+        "Roger Moore",
+        "Pierce Brosnan",
+        "Daniel Craig"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Brosnan"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oq-95-4",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Policiers",
+      "explication": "L’Académie des Oscars cite les trois acteurs dans la distribution de The Departed, intitulé Les Infiltrés en français.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-95:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Dans quel film de Martin Scorsese jouent ensemble Leonardo DiCaprio, Matt Damon et Jack Nicholson ?",
+      "choix": [
+        "Aviator",
+        "Shutter Island",
+        "Les Infiltrés",
+        "Gangs of New York"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-3-10",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Harry Potter",
+      "explication": "Les Détraqueurs aspirent toute joie chez ceux qui les approchent.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-3:10",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qui garde Azkaban, la prison des sorciers, dans Harry Potter ?",
+      "choix": [
+        "Les gobelins",
+        "Les Épouvantards",
+        "Les centaures",
+        "Les Détraqueurs"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Détraqueurs"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-3-14",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Harry Potter",
+      "explication": "Harry reçoit plus tard un Éclair de feu, offert par son parrain Sirius Black.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-3:14",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel balai de course Harry reçoit-il lors de sa première année à Poudlard ?",
+      "choix": [
+        "Le Brossdur 5",
+        "Le Nimbus 2000",
+        "La Comète 260",
+        "L’Éclair de feu"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Nimbus"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-3-17",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Harry Potter",
+      "explication": "En sixième année, Rogue obtient enfin le poste de professeur de défense contre les forces du Mal.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-3:17",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle matière le professeur Rogue enseigne-t-il pendant les cinq premières années d’Harry à Poudlard ?",
+      "choix": [
+        "Les sortilèges",
+        "La métamorphose",
+        "Les potions",
+        "La botanique"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Potions"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-3-3",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Harry Potter",
+      "explication": "Harry y dort dans un placard sous l’escalier avant de partir pour Poudlard.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-3:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "À quelle adresse habite la famille Dursley ?",
+      "choix": [
+        "4, Privet Square",
+        "4, Privet Avenue",
+        "4, Privet Road",
+        "4, Privet Drive"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-3-13",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Harry Potter",
+      "explication": "Rupert Grint joue Ron, Matthew Lewis joue Neville Londubat.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-3:13",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel acteur joue Drago Malefoy dans les films Harry Potter ?",
+      "choix": [
+        "Tom Felton",
+        "Rupert Grint",
+        "Daniel Radcliffe",
+        "Matthew Lewis"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Felton"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-3-15",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Harry Potter",
+      "explication": "Aragog est l’araignée géante de Hagrid, Crockdur son chien et Errol le hibou des Weasley.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-3:15",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Comment s’appelle le bébé dragon de Hagrid ?",
+      "choix": [
+        "Aragog",
+        "Errol",
+        "Crockdur",
+        "Norbert"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-3-16",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Harry Potter",
+      "explication": "Il refuse longtemps d’admettre le retour de Voldemort.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-3:16",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qui est ministre de la Magie dans les cinq premiers tomes ?",
+      "choix": [
+        "Albus Dumbledore",
+        "Cornelius Fudge",
+        "Ludo Verpey",
+        "Lucius Malefoy"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Fudge"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-3-18",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Harry Potter",
+      "explication": "Rubeus Hagrid est un demi-géant.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-3:18",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel est le prénom de Hagrid, le garde-chasse de Poudlard ?",
+      "choix": [
+        "Albus",
+        "Rubeus",
+        "Remus",
+        "Severus"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-3-21",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Harry Potter",
+      "explication": "Harry est le seul sorcier connu à y avoir survécu, d’où sa cicatrice.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-3:21",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle est la formule du sortilège de la mort ?",
+      "choix": [
+        "Expelliarmus",
+        "Avada Kedavra",
+        "Wingardium Leviosa",
+        "Endoloris"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-3-22",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Harry Potter",
+      "explication": "Les jumeaux ouvrent une boutique de farces et attrapes sur le Chemin de Traverse.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-3:22",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quels sont les prénoms des jumeaux Weasley ?",
+      "choix": [
+        "Bill et Charlie",
+        "Fred et George",
+        "Percy et Ron",
+        "Fred et Percy"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [
+        "George et Fred"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-3-23",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Harry Potter",
+      "explication": "Rogue tient ce surnom de sa mère, Eileen Prince, et de son père moldu.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-3:23",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qui se cache derrière le surnom de « Prince de Sang-Mêlé » ?",
+      "choix": [
+        "Severus Rogue",
+        "Drago Malefoy",
+        "Lord Voldemort",
+        "Albus Dumbledore"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Rogue",
+        "Severus"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-3-30",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Harry Potter",
+      "explication": "Sous le nom de Croûtard, il vit douze ans auprès de la famille Weasley.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-3:30",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "En quel animal Peter Pettigrow peut-il se transformer ?",
+      "choix": [
+        "En chat",
+        "En rat",
+        "En chien",
+        "En serpent"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Rat"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-3-25",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Harry Potter",
+      "explication": "La bièraubeurre se boit chaude ou froide et n’enivre guère que les elfes de maison.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-3:25",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle boisson réconfortante est servie aux Trois Balais, à Pré-au-Lard ?",
+      "choix": [
+        "Le jus de citrouille",
+        "Le thé à la menthe",
+        "Le cidre doux",
+        "La bièraubeurre"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Bièraubeurre"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-3-26",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Harry Potter",
+      "explication": "Bellatrix Lestrange est sa sœur.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-3:26",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel est le prénom de la mère de Drago Malefoy ?",
+      "choix": [
+        "Lily",
+        "Dolores",
+        "Bellatrix",
+        "Narcissa"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-3-27",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Harry Potter",
+      "explication": "La salle n’apparaît qu’à celui qui passe trois fois devant le mur en pensant à ce dont il a besoin.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-3:27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "À quel étage de Poudlard se trouve la Salle sur Demande ?",
+      "choix": [
+        "Au deuxième étage",
+        "Au quatrième étage",
+        "Au septième étage",
+        "Au cinquième étage"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "7e étage",
+        "Septième"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-3-28",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Harry Potter",
+      "explication": "Harry en joue pour endormir Touffu, le chien à trois têtes.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-3:28",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel cadeau de Noël Hagrid offre-t-il à Harry lors de sa première année ?",
+      "choix": [
+        "Une chouette",
+        "Une flûte en bois",
+        "Une baguette",
+        "Une clé"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Flûte"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-89-10",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Science-fiction",
+      "explication": "Harrison Ford y joue Han Solo et Alec Guinness Obi-Wan Kenobi.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-89:10",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel acteur incarne Luke Skywalker dans la trilogie originale de Star Wars ?",
+      "choix": [
+        "Harrison Ford",
+        "Alec Guinness",
+        "Mark Hamill",
+        "Liam Neeson"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Hamill"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-89-2",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Science-fiction",
+      "explication": "Le comédien Peter Mayhew l’a incarné de 1977 à 2015.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-89:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel Wookiee est le fidèle copilote d’Han Solo ?",
+      "choix": [
+        "Chewbacca",
+        "Watto",
+        "Jar Jar Binks",
+        "Greedo"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Chewie"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-89-7",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Science-fiction",
+      "explication": "Ils aident les rebelles à vaincre l’Empire dans Le Retour du Jedi.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-89:7",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quels petits êtres poilus vivent sur la lune forestière d’Endor ?",
+      "choix": [
+        "Les Jawas",
+        "Les Tuskens",
+        "Les Ewoks",
+        "Les Wookiees"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Ewoks"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-89-8",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Science-fiction",
+      "explication": "Jumeaux, ils sont séparés à la naissance pour être cachés de leur père.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-89:8",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel lien de parenté unit Luke Skywalker et la princesse Leia ?",
+      "choix": [
+        "Ils sont mari et femme",
+        "Ils sont cousins",
+        "Ils sont frère et sœur",
+        "Ils sont oncle et nièce"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-90-4",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Science-fiction",
+      "explication": "Luke la détruit à la fin du premier film sorti, en 1977.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-90:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Comment s’appelle la station spatiale géante de l’Empire, capable de détruire une planète ?",
+      "choix": [
+        "La Lune obscure",
+        "Le Croiseur noir",
+        "L’Étoile filante",
+        "L’Étoile noire"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Étoile de la mort"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-89-5",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Science-fiction",
+      "explication": "C-3PO affirme maîtriser plus de six millions de formes de communication.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-89:5",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel droïde de protocole Anakin Skywalker a-t-il construit enfant ?",
+      "choix": [
+        "R2-D2",
+        "BB-8",
+        "IG-88",
+        "C-3PO"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "C3PO"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-89-6",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Science-fiction",
+      "explication": "Il sert de modèle génétique à l’armée des clones.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-89:6",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel est le métier de Jango Fett ?",
+      "choix": [
+        "Sénateur",
+        "Pilote de course",
+        "Chasseur de primes",
+        "Marchand de droïdes"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Chasseur de primes"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-89-13",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Science-fiction",
+      "explication": "Samuel L. Jackson aurait lui-même demandé cette couleur pour reconnaître son personnage.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-89:13",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quelle couleur est le sabre laser de Mace Windu ?",
+      "choix": [
+        "Vert",
+        "Rouge",
+        "Violet",
+        "Bleu"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Violet"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-89-16",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Science-fiction",
+      "explication": "Obi-Wan Kenobi venge son maître quelques instants plus tard.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-89:16",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel Sith au sabre laser double tue Qui-Gon Jinn ?",
+      "choix": [
+        "Comte Dooku",
+        "Dark Vador",
+        "Dark Maul",
+        "Général Grievous"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Maul"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-89-18",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Science-fiction",
+      "explication": "C’est juste après qu’il révèle à Luke : « Je suis ton père ».",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-89:18",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "À qui Dark Vador tranche-t-il la main dans L’Empire contre-attaque ?",
+      "choix": [
+        "Obi-Wan",
+        "Han Solo",
+        "Lando",
+        "Luke"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Luke Skywalker"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-89-24",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Science-fiction",
+      "explication": "Cet ordre déclenche la Grande Purge Jedi dans La Revanche des Sith.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-89:24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel ordre Palpatine donne-t-il aux clones pour éliminer les Jedi ?",
+      "choix": [
+        "L’ordre 66",
+        "L’ordre 22",
+        "L’ordre 88",
+        "L’ordre 44"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "66",
+        "Ordre soixante-six"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-89-21",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Science-fiction",
+      "explication": "« Quand 900 ans comme moi tu auras, moins en forme tu seras », dit-il à Luke.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-89:21",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "À quel âge Yoda meurt-il dans Le Retour du Jedi ?",
+      "choix": [
+        "900 ans",
+        "1 200 ans",
+        "2 000 ans",
+        "750 ans"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "900"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-89-22",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Science-fiction",
+      "explication": "Sebulba n’hésite pas à saboter ses concurrents.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-89:22",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel pilote affronte Anakin lors de la course de modules de La Menace fantôme ?",
+      "choix": [
+        "Ben Quadinaros",
+        "Watto",
+        "Sebulba",
+        "Lama Su"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-89-23",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Science-fiction",
+      "explication": "Shmi Skywalker est esclave sur Tatooine avec son fils.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-89:23",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel est le prénom de la mère d’Anakin Skywalker ?",
+      "choix": [
+        "Padmé",
+        "Beru",
+        "Cordé",
+        "Shmi"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-89-26",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Science-fiction",
+      "explication": "Il est incarné par Christopher Lee.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-89:26",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Sous quel nom de Sith le comte Dooku est-il aussi connu ?",
+      "choix": [
+        "Dark Bane",
+        "Dark Plagueis",
+        "Dark Tyranus",
+        "Dark Sidious"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Tyranus"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-90-27",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Science-fiction",
+      "explication": "Lando apparaît pour la première fois dans L’Empire contre-attaque.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-90:27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "À qui Han Solo gagne-t-il le Faucon Millenium lors d’une partie de sabacc ?",
+      "choix": [
+        "Watto",
+        "Boba Fett",
+        "Jabba le Hutt",
+        "Lando Calrissian"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Lando"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-90-21",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Science-fiction",
+      "explication": "Le taux d’Anakin dépasse celui de Yoda.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-90:21",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quels organismes, mesurés dans le sang, révèlent le potentiel d’un futur Jedi ?",
+      "choix": [
+        "Les Kyber",
+        "Les midi-chloriens",
+        "Les nanites",
+        "Les Kesh"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Midichloriens"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-163-7",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Comédies françaises",
+      "explication": "Le film de Gérard Oury sort en 1965 et attire près de 12 millions de spectateurs.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-163:7",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qui est le partenaire de Louis de Funès dans Le Corniaud ?",
+      "choix": [
+        "Michel Galabru",
+        "Fernandel",
+        "Bourvil",
+        "Yves Montand"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-163-8",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Comédies françaises",
+      "explication": "Don Camillo se dispute sans cesse avec le maire communiste Peppone.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-163:8",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel curé à la forte tête Fernandel incarne-t-il dans une série de films ?",
+      "choix": [
+        "Don Camillo",
+        "Don Corleone",
+        "Don Diego",
+        "Don Patillo"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-163-4",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Comédies françaises",
+      "explication": "Numérobis est l’architecte chargé de construire un palais en trois mois.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-163:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel personnage Jamel Debbouze joue-t-il dans Astérix & Obélix : Mission Cléopâtre ?",
+      "choix": [
+        "Cartapus",
+        "Malococsis",
+        "Numérobis",
+        "Amonbofils"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-250-3",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Comédies françaises",
+      "explication": "Le notaire leur annonce un héritage qui s’évapore aussitôt.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-250:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quelle somme les héros des Trois Frères pensent-ils hériter ?",
+      "choix": [
+        "1 million de francs",
+        "100 francs chacun",
+        "100 000 francs à partager",
+        "300 000 francs, soit « 100 patates » chacun"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [
+        "100 patates"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-250-7",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Comédies françaises",
+      "explication": "Josiane Balasko, Michel Blanc, Christian Clavier et Thierry Lhermitte en faisaient partie.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-250:7",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel café-théâtre parisien se sont fait connaître les acteurs des Bronzés ?",
+      "choix": [
+        "Le Café de la Gare",
+        "Le Splendid",
+        "Le Point-Virgule",
+        "Le Sentier des Halles"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Splendid"
+      ],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-59-1",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Comédies françaises",
+      "explication": "Christian Clavier joue son écuyer, Jacquouille la Fripouille.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-59:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel personnage Jean Reno incarne-t-il dans Les Visiteurs ?",
+      "choix": [
+        "Jacquouille",
+        "Jean-Pierre",
+        "Paulo",
+        "Godefroy"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Godefroy de Montmirail"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-59-6",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Comédies françaises",
+      "explication": "Il prononce le mot en l’étirant longuement.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-59:6",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle réplique Jacquouille répète-t-il sans cesse dans Les Visiteurs ?",
+      "choix": [
+        "« Voui ! »",
+        "« Okayyy ! »",
+        "« D’accord ! »",
+        "« Oui, messire ! »"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Ok",
+        "Okay"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-250-9",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Comédies françaises",
+      "explication": "Louis de Funès et Jean Carmet jouent les deux paysans.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-250:9",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qui incarne l’extraterrestre La Denrée dans La Soupe aux choux ?",
+      "choix": [
+        "Jacques Villeret",
+        "Michel Galabru",
+        "Bernard Campan",
+        "Claude Gensac"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Villeret"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-250-10",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Comédies françaises",
+      "explication": "Georges Lautner a réalisé le film en 1963.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-250:10",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qui a écrit les dialogues des Tontons flingueurs ?",
+      "choix": [
+        "Marguerite Duras",
+        "Georges Lautner",
+        "Michel Audiard",
+        "Jean Cocteau"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Audiard"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-163-14",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Comédies françaises",
+      "explication": "Le film de Claude Zidi sort en 1980.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-163:14",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel diplôme les élèves des Sous-doués tentent-ils de décrocher ?",
+      "choix": [
+        "Le master",
+        "Le baccalauréat",
+        "Le brevet",
+        "Le BEP"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Bac"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-163-18",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Comédies françaises",
+      "explication": "Le quartier est connu pour ses grossistes en textile.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-163:18",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel quartier de Paris se déroule La Vérité si je mens ?",
+      "choix": [
+        "Le Marais",
+        "Le Sentier",
+        "Belleville",
+        "Montmartre"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Sentier"
+      ],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-163-23",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Comédies françaises",
+      "explication": "Fernand Naudin, ancien truand reconverti, hérite des affaires du Mexicain.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-163:23",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel personnage Lino Ventura joue-t-il dans Les Tontons flingueurs ?",
+      "choix": [
+        "Fernand",
+        "Francis",
+        "Raoul",
+        "Paul"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Fernand Naudin"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-250-15",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Comédies françaises",
+      "explication": "Le film a attiré près de 14 millions de spectateurs en France.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-250:15",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qui a réalisé Les Visiteurs, en 1993 ?",
+      "choix": [
+        "Claude Berri",
+        "Claude Zidi",
+        "Claude Lelouch",
+        "Jean-Marie Poiré"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Poiré"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-59-2",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Comédies françaises",
+      "explication": "Le rôle lui vaut le César de la meilleure actrice dans un second rôle.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-59:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qui joue Béatrice de Montmirail dans Les Visiteurs ?",
+      "choix": [
+        "Valérie Lemercier",
+        "Michèle Laroque",
+        "Muriel Robin",
+        "Isabelle Nanty"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Lemercier"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-59-24",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Comédies françaises",
+      "explication": "Les deux héros du Moyen Âge découvrent avec stupeur le monde moderne.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-59:24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel objet Jacquouille appelle-t-il la « boîte à troubadours » ?",
+      "choix": [
+        "Le lave-linge",
+        "La télévision",
+        "La radio",
+        "Le téléphone"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Télé",
+        "Télévision"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-163-16",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Comédies françaises",
+      "explication": "Galabru est surtout resté célèbre pour son rôle d’adjudant dans la série du Gendarme.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-163:16",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Lequel de ces acteurs ne faisait pas partie de la troupe du Splendid ?",
+      "choix": [
+        "Martin Lamotte",
+        "Thierry Lhermitte",
+        "Michel Galabru",
+        "Christian Clavier"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Galabru"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-163-10",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Comédies françaises",
+      "explication": "Dans Les Compères et Les Fugitifs, il s’appelle François Pignon.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-163:10",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel est le nom de famille du personnage de Pierre Richard dans La Chèvre ?",
+      "choix": [
+        "Pignon",
+        "Duchemin",
+        "Tricatel",
+        "Perrin"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Perrin"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-163-17",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Comédies françaises",
+      "explication": "Le film de Jean-Marie Poiré sort en 1983.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-163:17",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "En quel héros masqué se déguise Martin Lamotte dans Papy fait de la résistance ?",
+      "choix": [
+        "Super-Gaulois",
+        "Super-Français",
+        "Super-Résistant",
+        "Super-Maquisard"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-163-26",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Comédies françaises",
+      "explication": "Son prénom est devenu un nom commun pour désigner un grand enfant qui s’attarde chez ses parents.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-163:26",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel âge a Tanguy au début du film d’Étienne Chatiliez ?",
+      "choix": [
+        "28 ans",
+        "22 ans",
+        "35 ans",
+        "40 ans"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "28"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-163-27",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Comédies françaises",
+      "explication": "La Chèvre (1981), Les Compères (1983) et Les Fugitifs (1986).",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-163:27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Combien de comédies Pierre Richard et Gérard Depardieu ont-ils tournées ensemble sous la direction de Francis Veber ?",
+      "choix": [
+        "Cinq",
+        "Quatre",
+        "Trois",
+        "Deux"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "3",
+        "Trois"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-163-28",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Comédies françaises",
+      "explication": "Les Inconnus ont réalisé et joué le film en 1995.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-163:28",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel nom de famille portent Didier, Pascal et Bernard, les Trois Frères ?",
+      "choix": [
+        "Ledoux",
+        "Lemercier",
+        "Laporte",
+        "Latour"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-250-24",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Comédies françaises",
+      "explication": "Fernandel y joue un commis d’épicerie persuadé d’être un grand acteur.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-250:24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qui a réalisé Le Schpountz, en 1938 ?",
+      "choix": [
+        "Marcel Carné",
+        "Marcel Achard",
+        "Marcel Pagnol",
+        "Marcel L’Herbier"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Pagnol"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-52-5",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Animation",
+      "explication": "Il est tué par son propre frère, Scar.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-52:5",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Comment s’appelle le père de Simba ?",
+      "choix": [
+        "Sarafina",
+        "Mufasa",
+        "Scar",
+        "Rafiki"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-52-3",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Animation",
+      "explication": "Timon et Pumbaa apprennent à Simba la philosophie du « Hakuna matata ».",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-52:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel animal est Pumbaa, l’ami de Timon ?",
+      "choix": [
+        "Un calao",
+        "Un suricate",
+        "Un mandrill",
+        "Un phacochère"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Phacochère"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-52-10",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Animation",
+      "explication": "Elle retrouve Simba adulte et le convainc de revenir sur la Terre des Lions.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-52:10",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle jeune lionne est l’amie d’enfance de Simba ?",
+      "choix": [
+        "Nala",
+        "Zira",
+        "Sarabi",
+        "Kiara"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-88-5",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Animation",
+      "explication": "Woody et Buzz s’y retrouvent coincés dans une machine à pinces.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-88:5",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel restaurant Andy veut-il aller manger avec sa mère dans Toy Story ?",
+      "choix": [
+        "Pizza Hut",
+        "Pizza Planet",
+        "Space Burger",
+        "Rocket Diner"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-2-12",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Animation",
+      "explication": "Il s’inspire de la légende chinoise de Hua Mulan.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-2:12",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film Disney raconte l’histoire d’une jeune Chinoise qui se déguise en homme pour partir à la guerre ?",
+      "choix": [
+        "Pocahontas",
+        "Mulan",
+        "Rebelle",
+        "Raiponce"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-2-15",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Animation",
+      "explication": "Le film de 2010 s’inspire d’un conte des frères Grimm.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-2:15",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle princesse Disney est célèbre pour sa très longue chevelure blonde ?",
+      "choix": [
+        "Tiana",
+        "Ariel",
+        "Merida",
+        "Raiponce"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-52-11",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Animation",
+      "explication": "L’Histoire de la vie et L’Amour brille sous les étoiles sont signées de ce duo.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-52:11",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel chanteur a composé les chansons du Roi Lion avec Tim Rice ?",
+      "choix": [
+        "Phil Collins",
+        "Sting",
+        "Elton John",
+        "Rod Stewart"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Elton"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-52-12",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Animation",
+      "explication": "Les suricates vivent en colonies dans les déserts d’Afrique australe.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-52:12",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel animal est Timon ?",
+      "choix": [
+        "Un écureuil",
+        "Un lémurien",
+        "Un mangouste",
+        "Un suricate"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Suricate"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-52-15",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Animation",
+      "explication": "Un oncle qui tue le roi pour prendre son trône et un fils hanté par le fantôme de son père.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-52:15",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle pièce de théâtre a en partie inspiré le scénario du Roi Lion ?",
+      "choix": [
+        "Le Cid, de Corneille",
+        "Phèdre, de Racine",
+        "Hamlet, de Shakespeare",
+        "Faust, de Goethe"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Shakespeare"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-88-15",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Animation",
+      "explication": "Tim Allen double Buzz l’Éclair.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-88:15",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel acteur américain prête sa voix à Woody dans la version originale de Toy Story ?",
+      "choix": [
+        "Tim Allen",
+        "Billy Crystal",
+        "Tom Hanks",
+        "Robin Williams"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Hanks"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-88-20",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Animation",
+      "explication": "Lotso, se croyant remplacé, est devenu le tyran de la garderie Sunnyside.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-88:20",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Comment s’appelle la fillette qui a perdu l’ours Lotso dans Toy Story 3 ?",
+      "choix": [
+        "Bonnie",
+        "Molly",
+        "Emily",
+        "Daisy"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-2-18",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Animation",
+      "explication": "Flit, l’autre compagnon de Pocahontas, est un colibri.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-2:18",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel animal est Meeko, le compagnon de Pocahontas ?",
+      "choix": [
+        "Un ours",
+        "Un sanglier",
+        "Un raton laveur",
+        "Un colibri"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Raton laveur"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-2-20",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Animation",
+      "explication": "La Princesse et la Grenouille sort en 2009 et se déroule à La Nouvelle-Orléans.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-2:20",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qui est la première princesse afro-américaine de Disney ?",
+      "choix": [
+        "Tiana",
+        "Moana",
+        "Jasmine",
+        "Mulan"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-2-25",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Animation",
+      "explication": "Eddie Murphy lui prête sa voix en version originale.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-2:25",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Comment s’appelle le petit dragon gardien de la famille de Mulan ?",
+      "choix": [
+        "Shang",
+        "Yao",
+        "Mushu",
+        "Cri-Kee"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-52-25",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Animation",
+      "explication": "Rafiki a pourtant une queue, que les mandrills n’ont presque pas.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-52:25",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel singe est Rafiki dans Le Roi Lion ?",
+      "choix": [
+        "Un chimpanzé",
+        "Un mandrill",
+        "Un gorille",
+        "Un macaque"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Mandrill"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-52-26",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Animation",
+      "explication": "James Earl Jones, voix de Dark Vador, le double en anglais.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-52:26",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qui prête sa voix à Mufasa dans la version française du Roi Lion de 1994 ?",
+      "choix": [
+        "Jean Reno",
+        "Gérard Darmon",
+        "Jean Rochefort",
+        "Gérard Depardieu"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Reno"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-52-28",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Animation",
+      "explication": "Le calao se reconnaît à son grand bec.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-52:28",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel oiseau est Zazu, le majordome de Mufasa ?",
+      "choix": [
+        "Un toucan",
+        "Un calao",
+        "Une perruche",
+        "Un perroquet"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Calao"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-88-21",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Animation",
+      "explication": "La chanson « Quand elle m’aimait » raconte cet abandon.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-88:21",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "À quelle fillette Jessie appartenait-elle avant d’être abandonnée, dans Toy Story 2 ?",
+      "choix": [
+        "Molly",
+        "Bonnie",
+        "Daisy",
+        "Emily"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-88-16",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Animation",
+      "explication": "Buster est le chien d’Andy.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-88:16",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Comment s’appelle le chien de Sid dans Toy Story ?",
+      "choix": [
+        "Buster",
+        "Zurg",
+        "Scud",
+        "Ruby"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-2-24",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Animation",
+      "explication": "Gus est une souris amie de Cendrillon et Figaro le chat de Pinocchio.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-2:24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Comment s’appelle le chat de la belle-mère de Cendrillon ?",
+      "choix": [
+        "Diablo",
+        "Lucifer",
+        "Gus",
+        "Figaro"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-2-26",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Animation",
+      "explication": "Abu, le singe, est le compagnon d’Aladdin et Iago le perroquet de Jafar.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-2:26",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel animal est Rajah, le compagnon de Jasmine dans Aladdin ?",
+      "choix": [
+        "Un singe",
+        "Un perroquet",
+        "Un éléphant",
+        "Un tigre"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Tigre"
+      ],
+      "typeReponse": "autre"
+    }
+  ]
+}

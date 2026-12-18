@@ -1,0 +1,494 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "unesco-ich-musique",
+    "nom": "musique",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC-BY-SA-4.0",
+    "attribution": "UNESCO (UNESCO), questions adaptées pour Quiz Party. UNESCO DataHub, Liste du patrimoine immatériel, https://data.unesco.org/explore/assets/ich001/ · CC BY-SA 4.0. Questions adaptées.",
+    "sourceUrl": "https://data.unesco.org/explore/assets/ich001/",
+    "importeLe": "2026-12-15"
+  },
+  "questions": [
+    {
+      "id": "qp-ich-2100",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "Les campanari sont des sonneurs. Leur savoir-faire porte sur le jeu manuel des cloches.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "2100",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quels instruments les campanari jouent-ils dans la tradition inscrite par l’Espagne et l’Italie ?",
+      "choix": [
+        "Des cors",
+        "Des cloches",
+        "Des tambours",
+        "Des accordéons"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-543",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "La limbe est une flûte traversière. La respiration circulaire permet de maintenir de longues phrases musicales.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "543",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel genre d’instrument est la limbe, jouée notamment dans le chant long mongol ?",
+      "choix": [
+        "Une vièle à archet",
+        "Un luth à manche court",
+        "Une flûte traversière",
+        "Une cithare sur table"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-575",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Musiques du monde",
+      "explication": "Le mariachi est une tradition musicale mexicaine qui associe notamment le chant, les cordes et la trompette.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "575",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "À quel pays associe-t-on la tradition musicale des mariachis ?",
+      "choix": [
+        "Le Mexique",
+        "La Colombie",
+        "L’Argentine",
+        "Le Chili"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-ich-1398",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Musiques du monde",
+      "explication": "L’UNESCO situe l’émergence du reggae dans des milieux populaires de l’ouest de Kingston.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1398",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "Le reggae s’est développé notamment dans l’ouest de Kingston, en Jamaïque.",
+      "solution": true
+    },
+    {
+      "id": "qp-ich-363",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Musiques du monde",
+      "explication": "L’Andalousie est le berceau du flamenco, qui associe chant, danse et accompagnement musical.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "363",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle région d’Espagne est considérée comme le berceau du flamenco ?",
+      "choix": [
+        "L’Andalousie",
+        "La Galice",
+        "La Catalogne",
+        "Les Asturies"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-ich-258",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Musiques du monde",
+      "explication": "Le tango s’est développé dans les milieux populaires de Buenos Aires en Argentine et de Montevideo en Uruguay.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "258",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Outre Buenos Aires, quelle capitale a vu naître le tango dans le bassin du Río de la Plata ?",
+      "choix": [
+        "Asunción",
+        "Montevideo",
+        "Santiago",
+        "Lima"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-ich-989",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Musiques du monde",
+      "explication": "Cette tradition burundaise associe le jeu synchronisé des tambours, la danse, le chant et la poésie.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "989",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel pays la danse rituelle au tambour royal est-elle inscrite au patrimoine culturel immatériel ?",
+      "choix": [
+        "Le Bénin",
+        "Le Botswana",
+        "Le Burkina Faso",
+        "Le Burundi"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-ich-991",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Musiques du monde",
+      "explication": "Le gwoka associe des rythmes joués sur des tambours ka, des chants et de la danse.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "991",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel tambour accompagne le gwoka, tradition musicale de Guadeloupe ?",
+      "choix": [
+        "Le djembé",
+        "La darbouka",
+        "Le bodhrán",
+        "Le ka"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-249",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Musiques du monde",
+      "explication": "Le maloya réunit chant, musique et danse à La Réunion. Il s’est développé dans le contexte des plantations sucrières.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "249",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quelle île le maloya est-il une tradition musicale et dansée ?",
+      "choix": [
+        "La Martinique",
+        "La Corse",
+        "Belle-Île-en-Mer",
+        "La Réunion"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-ich-312",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "La technique du tsuur mêle les sons émis simultanément par la flûte et par la gorge de l’interprète.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "312",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "Dans le jeu traditionnel de la flûte tsuur, le musicien combine le son de la flûte avec un son produit par sa gorge.",
+      "solution": true
+    },
+    {
+      "id": "qp-ich-1696",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Musiques du monde",
+      "explication": "L’élément inscrit en 2021 documente la tradition inuit de chanter et de danser au tambour au Groenland.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1696",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "La fiche de l’UNESCO sur le chant et la danse du tambour des Inuits décrit une tradition du Groenland.",
+      "solution": true
+    },
+    {
+      "id": "qp-ich-2287",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "Le yodel joue sur le passage entre des registres vocaux, en particulier la voix de poitrine et la voix de tête.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "2287",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qu’alterne un chanteur lorsqu’il yodle ?",
+      "choix": [
+        "La voix parlée et le chuchotement",
+        "Le chant à une voix et à deux voix",
+        "Le chant en solo et le chant en chœur",
+        "La voix de poitrine et la voix de tête"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-1208",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "Ces fêtes rassemblent des milliers de tambours, joués de façon collective.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1208",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel instrument joue-t-on en nombre pendant les « tamboradas » espagnoles ?",
+      "choix": [
+        "Le tambour",
+        "La guitare",
+        "La trompette",
+        "L’accordéon"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-1730",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "Le trio de base réunit un violon, un alto et une contrebasse.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1730",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "Dans l’ensemble à cordes folklorique hongrois, la clarinette fait partie du trio de base décrit par l’UNESCO.",
+      "solution": false
+    },
+    {
+      "id": "qp-ich-1607",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Musiques du monde",
+      "explication": "Le gamelan est un ensemble traditionnel indonésien. Il accorde une place centrale aux percussions.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1607",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "À quel pays associe-t-on le gamelan, ensemble de percussions métalliques ?",
+      "choix": [
+        "L’Indonésie",
+        "Les Philippines",
+        "Le Cambodge",
+        "Le Sri Lanka"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-ich-1286",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "Le kamanche signifie « petit archet ». Il appartient à la famille des instruments à cordes frottées.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1286",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "À quelle famille appartient le kamanche, joué notamment en Iran et en Azerbaïdjan ?",
+      "choix": [
+        "Les cordes frottées",
+        "Les cordes pincées",
+        "Les instruments à vent",
+        "Les percussions"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-671",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "Le tar est un luth à long manche. Le musicien pince ses cordes pour produire les notes.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "671",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "Le tar traditionnel d’Azerbaïdjan est une flûte à bec.",
+      "solution": false
+    },
+    {
+      "id": "qp-ich-15",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Musiques du monde",
+      "explication": "Les Ifugao, sur l’île de Luçon aux Philippines, transmettent leurs récits par des chants appelés hudhud.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "15",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "À quel archipel appartient le hudhud, tradition de chants des Ifugao ?",
+      "choix": [
+        "L’Indonésie",
+        "Les Comores",
+        "Les Açores",
+        "Les Philippines"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    }
+  ]
+}

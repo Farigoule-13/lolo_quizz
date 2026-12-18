@@ -1,0 +1,6448 @@
+{
+ "format": "quiz-party/echantillon",
+ "formatVersion": 1,
+ "version": "1.1.0",
+ "graine": "quiz-party-1.1.0-validation",
+ "population": 10000,
+ "taille": 400,
+ "plan": {
+  "methode": "aléatoire stratifié sans remise, allocation proportionnelle (plus forts restes), tirage systématique à départ aléatoire dans chaque strate après tri par catégorie puis par source",
+  "strates": "thème × niveau × type",
+  "nombreStrates": 48,
+  "marge95": 0.048,
+  "acceptation": {
+   "critiquesMax": 12,
+   "confiance": 0.95,
+   "seuil": 0.05,
+   "borneSiAccepte": 0.0482,
+   "risqueClient": 0.0355,
+   "risqueFournisseurA2pc": 0.0619
+  },
+  "defautCritique": "question à rejeter : fait faux, réponse discutable ou plusieurs bonnes réponses, énoncé ambigu, question qui donne sa réponse",
+  "defautMineur": "question à corriger sans la rejeter : faute de français, leurre faible, explication imprécise, niveau ou catégorie mal choisis"
+ },
+ "strates": [
+  {
+   "theme": "films",
+   "niveau": 1,
+   "type": "qcm",
+   "N": 261,
+   "n": 10
+  },
+  {
+   "theme": "films",
+   "niveau": 1,
+   "type": "vf",
+   "N": 20,
+   "n": 1
+  },
+  {
+   "theme": "films",
+   "niveau": 2,
+   "type": "qcm",
+   "N": 309,
+   "n": 12
+  },
+  {
+   "theme": "films",
+   "niveau": 2,
+   "type": "vf",
+   "N": 19,
+   "n": 1
+  },
+  {
+   "theme": "films",
+   "niveau": 3,
+   "type": "qcm",
+   "N": 308,
+   "n": 12
+  },
+  {
+   "theme": "films",
+   "niveau": 3,
+   "type": "vf",
+   "N": 21,
+   "n": 1
+  },
+  {
+   "theme": "series-tv",
+   "niveau": 1,
+   "type": "qcm",
+   "N": 193,
+   "n": 8
+  },
+  {
+   "theme": "series-tv",
+   "niveau": 1,
+   "type": "vf",
+   "N": 21,
+   "n": 1
+  },
+  {
+   "theme": "series-tv",
+   "niveau": 2,
+   "type": "qcm",
+   "N": 242,
+   "n": 10
+  },
+  {
+   "theme": "series-tv",
+   "niveau": 2,
+   "type": "vf",
+   "N": 17,
+   "n": 1
+  },
+  {
+   "theme": "series-tv",
+   "niveau": 3,
+   "type": "qcm",
+   "N": 206,
+   "n": 8
+  },
+  {
+   "theme": "series-tv",
+   "niveau": 3,
+   "type": "vf",
+   "N": 21,
+   "n": 1
+  },
+  {
+   "theme": "musique",
+   "niveau": 1,
+   "type": "qcm",
+   "N": 220,
+   "n": 9
+  },
+  {
+   "theme": "musique",
+   "niveau": 1,
+   "type": "vf",
+   "N": 25,
+   "n": 1
+  },
+  {
+   "theme": "musique",
+   "niveau": 2,
+   "type": "qcm",
+   "N": 244,
+   "n": 10
+  },
+  {
+   "theme": "musique",
+   "niveau": 2,
+   "type": "vf",
+   "N": 17,
+   "n": 1
+  },
+  {
+   "theme": "musique",
+   "niveau": 3,
+   "type": "qcm",
+   "N": 241,
+   "n": 10
+  },
+  {
+   "theme": "musique",
+   "niveau": 3,
+   "type": "vf",
+   "N": 19,
+   "n": 1
+  },
+  {
+   "theme": "sport",
+   "niveau": 1,
+   "type": "qcm",
+   "N": 250,
+   "n": 10
+  },
+  {
+   "theme": "sport",
+   "niveau": 1,
+   "type": "vf",
+   "N": 29,
+   "n": 1
+  },
+  {
+   "theme": "sport",
+   "niveau": 2,
+   "type": "qcm",
+   "N": 271,
+   "n": 11
+  },
+  {
+   "theme": "sport",
+   "niveau": 2,
+   "type": "vf",
+   "N": 29,
+   "n": 1
+  },
+  {
+   "theme": "sport",
+   "niveau": 3,
+   "type": "qcm",
+   "N": 347,
+   "n": 14
+  },
+  {
+   "theme": "sport",
+   "niveau": 3,
+   "type": "vf",
+   "N": 41,
+   "n": 1
+  },
+  {
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "type": "qcm",
+   "N": 499,
+   "n": 20
+  },
+  {
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "type": "vf",
+   "N": 53,
+   "n": 2
+  },
+  {
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "N": 891,
+   "n": 36
+  },
+  {
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "vf",
+   "N": 156,
+   "n": 6
+  },
+  {
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "N": 987,
+   "n": 39
+  },
+  {
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "vf",
+   "N": 169,
+   "n": 7
+  },
+  {
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "type": "qcm",
+   "N": 311,
+   "n": 12
+  },
+  {
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "type": "vf",
+   "N": 25,
+   "n": 1
+  },
+  {
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "type": "qcm",
+   "N": 467,
+   "n": 19
+  },
+  {
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "type": "vf",
+   "N": 21,
+   "n": 1
+  },
+  {
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "qcm",
+   "N": 557,
+   "n": 22
+  },
+  {
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "vf",
+   "N": 21,
+   "n": 1
+  },
+  {
+   "theme": "culture-generale",
+   "niveau": 1,
+   "type": "qcm",
+   "N": 434,
+   "n": 17
+  },
+  {
+   "theme": "culture-generale",
+   "niveau": 1,
+   "type": "vf",
+   "N": 19,
+   "n": 1
+  },
+  {
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "N": 719,
+   "n": 29
+  },
+  {
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "vf",
+   "N": 25,
+   "n": 1
+  },
+  {
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "N": 638,
+   "n": 25
+  },
+  {
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "vf",
+   "N": 24,
+   "n": 1
+  },
+  {
+   "theme": "insolite",
+   "niveau": 1,
+   "type": "qcm",
+   "N": 183,
+   "n": 7
+  },
+  {
+   "theme": "insolite",
+   "niveau": 1,
+   "type": "vf",
+   "N": 19,
+   "n": 1
+  },
+  {
+   "theme": "insolite",
+   "niveau": 2,
+   "type": "qcm",
+   "N": 188,
+   "n": 7
+  },
+  {
+   "theme": "insolite",
+   "niveau": 2,
+   "type": "vf",
+   "N": 19,
+   "n": 1
+  },
+  {
+   "theme": "insolite",
+   "niveau": 3,
+   "type": "qcm",
+   "N": 184,
+   "n": 7
+  },
+  {
+   "theme": "insolite",
+   "niveau": 3,
+   "type": "vf",
+   "N": 20,
+   "n": 1
+  }
+ ],
+ "questions": [
+  {
+   "id": "qp-culture-cesar-2002",
+   "theme": "films",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "fi-cesar-cannes",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=C%C3%A9sar_du_meilleur_film&oldid=241940597#mwA9U",
+     "constat": "« Le Fabuleux Destin d'Amélie Poulain » a remporté le César du meilleur film en 2002."
+    }
+   ],
+   "rang": 1
+  },
+  {
+   "id": "qp-nobel-che-1985",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sn-nobel",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/chemistry/1985/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/che/1985. ID du lauréat retenu 262. Lauréats de ce prix : 262, 263."
+    }
+   ],
+   "rang": 2
+  },
+  {
+   "id": "qp-red-fil-211",
+   "theme": "films",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "fi-classiques",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Mon_nom_est_Personne",
+     "constat": "Non consulté. Henry Fonda y incarne un vieux tireur légendaire ; le film est produit par Sergio Leone."
+    }
+   ],
+   "rang": 3
+  },
+  {
+   "id": "qp-red-hge-605",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "hg-rois",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Renaissance_fran%C3%A7aise",
+     "constat": "Non consulté. Le roi invite à sa cour des artistes italiens et collectionne leurs œuvres."
+    }
+   ],
+   "rang": 4
+  },
+  {
+   "id": "qp-red-cul-096",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-cuisine",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/B%C3%AAtise_de_Cambrai",
+     "constat": "Non consulté. Selon la légende, elles seraient nées d’une erreur d’un apprenti confiseur."
+    }
+   ],
+   "rang": 5
+  },
+  {
+   "id": "qp-nps-mammoth-cave",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-ameriques",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=List_of_national_parks_of_the_United_States&oldid=1385124391#mwBaI",
+     "constat": "Parc Mammoth Cave. État confirmé par le NPS : Kentucky."
+    },
+    {
+     "url": "https://www.nps.gov/state/ky/index.htm",
+     "constat": "Parc Mammoth Cave. État confirmé par le NPS : Kentucky."
+    }
+   ],
+   "rang": 6
+  },
+  {
+   "id": "qp-met-art-436282",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-met",
+   "source": "met-openaccess",
+   "preuves": [
+    {
+     "url": "https://www.metmuseum.org/art/collection/search/436282",
+     "constat": "Sélection de la ligne ou notice : met-artiste-oeuvre-436282. Solution : Jan van Eyck."
+    }
+   ],
+   "rang": 7
+  },
+  {
+   "id": "qp-goncourt-1925",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-prix",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Prix_Goncourt&oldid=241727031",
+     "constat": "Sélection de la ligne ou notice : palmares-goncourt-1925. Solution : Raboliot."
+    },
+    {
+     "url": "https://www.academiegoncourt.com/tous-les-laureats-prix-goncourt",
+     "constat": "Table ou notice de référence associée au résultat."
+    }
+   ],
+   "rang": 8
+  },
+  {
+   "id": "qp-red-sci-336",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sn-physique",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Transistor",
+     "constat": "Non consulté. Une puce moderne en contient des dizaines de milliards, gravés à l’échelle du nanomètre."
+    }
+   ],
+   "rang": 9
+  },
+  {
+   "id": "qp-whc-481",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/481/",
+     "constat": "Fiche UNESCO 481. Inscription : 2001. Pays : Laos."
+    }
+   ],
+   "rang": 10
+  },
+  {
+   "id": "qp-palmares-comedy-1975",
+   "theme": "series-tv",
+   "niveau": 3,
+   "type": "vf",
+   "categorie": "st-palmares",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=Primetime_Emmy_Award_for_Outstanding_Comedy_Series&oldid=1386191499",
+     "constat": "Palmarès secondaire concordant pour le gagnant et les trois nominations."
+    },
+    {
+     "url": "https://www.televisionacademy.com/awards/nominees-winners/1975/outstanding-comedy-series",
+     "constat": "Palmarès comedy, édition 1975, gagnant : The Mary Tyler Moore Show."
+    }
+   ],
+   "rang": 11
+  },
+  {
+   "id": "qp-red-vf-mus-007",
+   "theme": "musique",
+   "niveau": 2,
+   "type": "vf",
+   "categorie": "mu-chanson",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Ukul%C3%A9l%C3%A9",
+     "constat": "Non consulté. Le ukulélé est né à Hawaï à la fin du XIXe siècle, à partir d’instruments apportés par des Portugais."
+    }
+   ],
+   "rang": 12
+  },
+  {
+   "id": "qp-red-spo-446",
+   "theme": "sport",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "sp-autres",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Handball",
+     "constat": "Non consulté. Certaines salles l’interdisent, car elle salit le sol."
+    }
+   ],
+   "rang": 13
+  },
+  {
+   "id": "qp-red-spo-068",
+   "theme": "sport",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "sp-foot",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Football",
+     "constat": "Non consulté. Il se joue en deux mi-temps de 45 minutes séparées d’une pause de 15 minutes."
+    }
+   ],
+   "rang": 14
+  },
+  {
+   "id": "qp-red-sci-431",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sn-savants",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Carl_Friedrich_Gauss",
+     "constat": "Non consulté. Enfant, il aurait calculé en un instant la somme des nombres de 1 à 100."
+    }
+   ],
+   "rang": 15
+  },
+  {
+   "id": "qp-whc-876",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/876/",
+     "constat": "Fiche UNESCO 876. Inscription : 1998. Pays : Espagne."
+    }
+   ],
+   "rang": 16
+  },
+  {
+   "id": "qp-red-hge-589",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-republiques",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Waldeck-Rousseau",
+     "constat": "Non consulté. Il avait déjà porté, en 1884, la loi qui autorise les syndicats."
+    }
+   ],
+   "rang": 17
+  },
+  {
+   "id": "qp-nobel-pea-1986",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-nobel",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/peace/1986/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/pea/1986. ID du lauréat retenu 548. Lauréats de ce prix : 548."
+    }
+   ],
+   "rang": 18
+  },
+  {
+   "id": "qp-red-fil-232",
+   "theme": "films",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "fi-famille",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Les_Chroniques_de_No%C3%ABl",
+     "constat": "Non consulté. Sa compagne Goldie Hawn joue la mère Noël dans la suite, en 2020."
+    }
+   ],
+   "rang": 19
+  },
+  {
+   "id": "qp-oqh-120-9",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "hg-egypte",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://www.openquizzdb.org/",
+     "constat": "Non consulté. Référence indiquée par OpenQuizzDB pour ce fait."
+    }
+   ],
+   "rang": 20
+  },
+  {
+   "id": "qp-red-spo-167",
+   "theme": "sport",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sp-hiver",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Ole_Einar_Bj%C3%B8rndalen",
+     "constat": "Non consulté. Surnommé « le Cannibale », il a participé à six Jeux olympiques."
+    }
+   ],
+   "rang": 21
+  },
+  {
+   "id": "qp-oqh-40-14",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-jeux",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "http://fr.wikipedia.org/wiki/Boggle",
+     "constat": "Non consulté. Référence indiquée par OpenQuizzDB pour ce fait."
+    }
+   ],
+   "rang": 22
+  },
+  {
+   "id": "qp-red-spo-473",
+   "theme": "sport",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sp-autres",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Volley-ball_aux_Jeux_olympiques",
+     "constat": "Non consulté. Il a fait son entrée aux Jeux de Tokyo."
+    }
+   ],
+   "rang": 23
+  },
+  {
+   "id": "qp-red-cul-655",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-mythes",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Galaad",
+     "constat": "Non consulté. Avec Perceval et Bohort, il est l’un des rares élus de la quête."
+    }
+   ],
+   "rang": 24
+  },
+  {
+   "id": "qp-red-mus-102",
+   "theme": "musique",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "mu-pop-rock",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Laura_Branigan",
+     "constat": "Non consulté. C’est la reprise d’un titre de l’Italien Raf, sorti la même année."
+    }
+   ],
+   "rang": 25
+  },
+  {
+   "id": "qp-ich-655",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "vf",
+   "categorie": "cg-mode",
+   "source": "unesco-ich",
+   "preuves": [
+    {
+     "url": "https://ich.unesco.org/fr/USL/00655",
+     "constat": "UNESCO 655, 2022 : Le travail traditionnel de la pierre d’Ahlat."
+    }
+   ],
+   "rang": 26
+  },
+  {
+   "id": "qp-palmares-rgf-1981",
+   "theme": "sport",
+   "niveau": 3,
+   "type": "vf",
+   "categorie": "sp-roland",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=List_of_French_Open_women%27s_singles_champions&oldid=1387263765",
+     "constat": "Palmarès rgf, édition 1981, gagnant : Hana Mandlíková."
+    }
+   ],
+   "rang": 27
+  },
+  {
+   "id": "qp-red-mus-437",
+   "theme": "musique",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "mu-instruments",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Mstislav_Rostropovitch",
+     "constat": "Non consulté. Il a joué des suites de Bach le 11 novembre, deux jours après l’ouverture du mur."
+    }
+   ],
+   "rang": 28
+  },
+  {
+   "id": "qp-ig-gomme",
+   "theme": "insolite",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "in-traditions",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=List_of_Ig_Nobel_Prize_winners&oldid=1391367583#2021",
+     "constat": "L’équipe a décrit les communautés bactériennes des chewing-gums jetés."
+    },
+    {
+     "url": "https://improbable.com/ig/winners/#ig2021",
+     "constat": "L’équipe a décrit les communautés bactériennes des chewing-gums jetés."
+    }
+   ],
+   "rang": 29
+  },
+  {
+   "id": "qp-goncourt-1946",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-prix",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Prix_Goncourt&oldid=241727031",
+     "constat": "Sélection de la ligne ou notice : palmares-goncourt-1946. Solution : Histoire d'un fait divers."
+    },
+    {
+     "url": "https://www.academiegoncourt.com/tous-les-laureats-prix-goncourt",
+     "constat": "Table ou notice de référence associée au résultat."
+    }
+   ],
+   "rang": 30
+  },
+  {
+   "id": "qp-red-hge-180",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-monde",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/James_Cook",
+     "constat": "Non consulté. Il mène trois grands voyages d’exploration dans le Pacifique."
+    }
+   ],
+   "rang": 31
+  },
+  {
+   "id": "qp-oqh-118-29",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sn-corps",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "http://fr.wikipedia.org/wiki/Cœur",
+     "constat": "Non consulté. Référence indiquée par OpenQuizzDB pour ce fait."
+    }
+   ],
+   "rang": 32
+  },
+  {
+   "id": "qp-red-mus-128",
+   "theme": "musique",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "mu-rap-rock-fr",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Gims",
+     "constat": "Non consulté. L’album, porté par « J’me tire » et « Bella », dépasse le million d’exemplaires vendus."
+    }
+   ],
+   "rang": 33
+  },
+  {
+   "id": "qp-goncourt-1993",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-prix",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Prix_Goncourt&oldid=241727031",
+     "constat": "Sélection de la ligne ou notice : palmares-goncourt-1993. Solution : Le Rocher de Tanios."
+    },
+    {
+     "url": "https://www.academiegoncourt.com/tous-les-laureats-prix-goncourt",
+     "constat": "Table ou notice de référence associée au résultat."
+    }
+   ],
+   "rang": 34
+  },
+  {
+   "id": "qp-nobel-che-1947",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sn-nobel",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/chemistry/1947/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/che/1947. ID du lauréat retenu 207. Lauréats de ce prix : 207."
+    }
+   ],
+   "rang": 35
+  },
+  {
+   "id": "qp-whc-783",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/783/",
+     "constat": "Fiche UNESCO 783. Inscription : 1996. Pays : Allemagne."
+    }
+   ],
+   "rang": 36
+  },
+  {
+   "id": "qp-red-hge-1095",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-europe",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Saint-Jacques-de-Compostelle",
+     "constat": "Non consulté. Les pèlerins y arrivent par de nombreux chemins à travers l’Europe."
+    }
+   ],
+   "rang": 37
+  },
+  {
+   "id": "qp-red-cul-347",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "cg-theatre",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Neil_Armstrong",
+     "constat": "Non consulté. Il a toujours assuré avoir dit « un petit pas pour un homme », mot perdu dans la transmission."
+    }
+   ],
+   "rang": 38
+  },
+  {
+   "id": "qp-red-hge-616",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-rois",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Marguerite_de_Navarre",
+     "constat": "Non consulté. Ce recueil de nouvelles imite le Décaméron de Boccace ; elle protégeait aussi les réformateurs."
+    }
+   ],
+   "rang": 39
+  },
+  {
+   "id": "qp-nobel-pea-1998",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-nobel",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/peace/1998/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/pea/1998. ID du lauréat retenu 566. Lauréats de ce prix : 566, 567."
+    }
+   ],
+   "rang": 40
+  },
+  {
+   "id": "qp-palmares-euro-1995",
+   "theme": "musique",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "mu-eurovision",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Vainqueurs_du_Concours_Eurovision_de_la_chanson&oldid=240606171",
+     "constat": "Palmarès euro, édition 1995, gagnant : Norvège."
+    }
+   ],
+   "rang": 41
+  },
+  {
+   "id": "qp-red-fil-355",
+   "theme": "films",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "fi-sagas",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Padm%C3%A9_Amidala",
+     "constat": "Non consulté. Natalie Portman l’incarne dans la prélogie."
+    }
+   ],
+   "rang": 42
+  },
+  {
+   "id": "qp-cog-region-55",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "vf",
+   "categorie": "hg-departements",
+   "source": "insee-cog",
+   "preuves": [
+    {
+     "url": "https://www.insee.fr/fr/information/8740222",
+     "constat": "DEP=55 est rattaché à REG=44, libellé Grand Est."
+    }
+   ],
+   "rang": 43
+  },
+  {
+   "id": "qp-red-vf-sci-039",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "type": "vf",
+   "categorie": "sn-espace",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/%C3%89toile_filante",
+     "constat": "Non consulté. C’est une poussière venue de l’espace, qui se consume en traversant l’atmosphère."
+    }
+   ],
+   "rang": 44
+  },
+  {
+   "id": "qp-cog-cheflieu-60",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-departements",
+   "source": "insee-cog",
+   "preuves": [
+    {
+     "url": "https://www.insee.fr/fr/information/8740222",
+     "constat": "CHEFLIEU=60057, LIBELLE commune=Beauvais, DEP=60."
+    }
+   ],
+   "rang": 45
+  },
+  {
+   "id": "qp-red-hge-859",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-france",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Jazz_in_Marciac",
+     "constat": "Non consulté. Ce bourg d’environ 1 200 habitants reçoit des centaines de milliers de visiteurs."
+    }
+   ],
+   "rang": 46
+  },
+  {
+   "id": "qp-red-sci-468",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sn-insectes",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Antenne_(biologie)",
+     "constat": "Non consulté. Elles détectent les odeurs et les phéromones."
+    }
+   ],
+   "rang": 47
+  },
+  {
+   "id": "qp-red-cul-614",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "cg-mythes",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Mj%C3%B6llnir",
+     "constat": "Non consulté. Forgé par des nains, il revient toujours dans la main de celui qui le lance."
+    }
+   ],
+   "rang": 48
+  },
+  {
+   "id": "qp-red-mus-086",
+   "theme": "musique",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "mu-chanson",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Manu_Dibango",
+     "constat": "Non consulté. Michael Jackson en a repris un passage dans « Wanna Be Startin’ Somethin’ »."
+    }
+   ],
+   "rang": 49
+  },
+  {
+   "id": "qp-whc-479",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/479/",
+     "constat": "Fiche UNESCO 479. Inscription : 1995. Pays : Laos."
+    }
+   ],
+   "rang": 50
+  },
+  {
+   "id": "qp-red-sci-676",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sn-techniques",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Bug_de_l%E2%80%99an_2000",
+     "constat": "Non consulté. Les dates n’étaient souvent codées que sur deux chiffres."
+    }
+   ],
+   "rang": 51
+  },
+  {
+   "id": "qp-red-hge-1252",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-asie",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Hu%E1%BA%BF",
+     "constat": "Non consulté. Elle a été la capitale de la dynastie Nguyễn de 1802 à 1945."
+    }
+   ],
+   "rang": 52
+  },
+  {
+   "id": "qp-red-mus-356",
+   "theme": "musique",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "mu-classique",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Palais_Garnier",
+     "constat": "Non consulté. Son plafond a été repeint par Marc Chagall en 1964."
+    }
+   ],
+   "rang": 53
+  },
+  {
+   "id": "qp-red-cul-407",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "cg-cuisine",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Oignon",
+     "constat": "Non consulté. En le coupant, on libère un gaz soufré qui irrite les yeux."
+    }
+   ],
+   "rang": 54
+  },
+  {
+   "id": "qp-red-fil-185",
+   "theme": "films",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "fi-classiques",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Shining_(film)",
+     "constat": "Non consulté. Jack Nicholson y défonce une porte à la hache ; l’auteur du roman n’a jamais aimé l’adaptation."
+    }
+   ],
+   "rang": 55
+  },
+  {
+   "id": "qp-red-fil-526",
+   "theme": "films",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "fi-coulisses",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Joe_Hisaishi",
+     "constat": "Non consulté. Sa collaboration avec le studio Ghibli a commencé avec « Nausicaä », en 1984."
+    }
+   ],
+   "rang": 56
+  },
+  {
+   "id": "qp-red-sci-799",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sn-techniques",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Nombre_de_Mach",
+     "constat": "Non consulté. Elle porte le nom du physicien autrichien Ernst Mach."
+    }
+   ],
+   "rang": 57
+  },
+  {
+   "id": "qp-whc-1568",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/1568/",
+     "constat": "Fiche UNESCO 1568. Inscription : 2018. Pays : Iran."
+    }
+   ],
+   "rang": 58
+  },
+  {
+   "id": "qp-nobel-phy-2011",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sn-nobel",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/physics/2011/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/phy/2011. ID du lauréat retenu 864. Lauréats de ce prix : 864, 865, 866."
+    }
+   ],
+   "rang": 59
+  },
+  {
+   "id": "qp-red-vf-fil-011",
+   "theme": "films",
+   "niveau": 1,
+   "type": "vf",
+   "categorie": "fi-sf",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Star_Wars",
+     "constat": "Non consulté. Star Wars a été créée par George Lucas, qui réalise le premier film en 1977."
+    }
+   ],
+   "rang": 60
+  },
+  {
+   "id": "qp-whc-27",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/27/",
+     "constat": "Fiche UNESCO 27. Inscription : 1978. Pays : États-Unis."
+    }
+   ],
+   "rang": 61
+  },
+  {
+   "id": "qp-red-hge-168",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-rois",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Charles_Martel",
+     "constat": "Non consulté. Il est le grand-père de Charlemagne."
+    }
+   ],
+   "rang": 62
+  },
+  {
+   "id": "qp-red-spo-351",
+   "theme": "sport",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sp-moteur",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Paris-Rouen_(course_automobile)",
+     "constat": "Non consulté. Le premier arrivé, un comte sur une voiture à vapeur, n’était pas éligible au premier prix."
+    }
+   ],
+   "rang": 63
+  },
+  {
+   "id": "qp-red-ser-208",
+   "theme": "series-tv",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "st-epoques",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Supercopter",
+     "constat": "Non consulté. Jan-Michael Vincent y incarne un pilote solitaire qui vit au bord d’un lac avec ses chiens."
+    }
+   ],
+   "rang": 64
+  },
+  {
+   "id": "qp-culture-vuelta-1983",
+   "theme": "sport",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "sp-velo-palmares",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=List_of_Vuelta_a_Espa%C3%B1a_general_classification_winners&oldid=1374768501#mwBLw",
+     "constat": "Bernard Hinault a remporté le classement général de la Vuelta a España en 1983."
+    }
+   ],
+   "rang": 65
+  },
+  {
+   "id": "qp-whc-1137",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/1137/",
+     "constat": "Fiche UNESCO 1137. Inscription : 2004. Pays : Lituanie."
+    }
+   ],
+   "rang": 66
+  },
+  {
+   "id": "qp-ich-172",
+   "theme": "insolite",
+   "niveau": 1,
+   "type": "vf",
+   "categorie": "in-mots",
+   "source": "unesco-ich",
+   "preuves": [
+    {
+     "url": "https://ich.unesco.org/fr/RL/00172",
+     "constat": "UNESCO 172, 2009 : Le langage sifflé de l’île de la Gomera (îles Canaries), le Silbo Gomero."
+    }
+   ],
+   "rang": 67
+  },
+  {
+   "id": "qp-nobel-che-1946",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sn-nobel",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/chemistry/1946/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/che/1946. ID du lauréat retenu 204. Lauréats de ce prix : 204, 205, 206."
+    }
+   ],
+   "rang": 68
+  },
+  {
+   "id": "qp-red-cul-356",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-theatre",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Huis_clos",
+     "constat": "Non consulté. Les trois personnages de la pièce sont enfermés pour l’éternité dans un salon Second Empire."
+    }
+   ],
+   "rang": 69
+  },
+  {
+   "id": "qp-red-cul-189",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-theatre",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Christopher_Marlowe",
+     "constat": "Non consulté. Certains ont même avancé, sans preuve, qu’il serait l’auteur caché des pièces de Shakespeare."
+    }
+   ],
+   "rang": 70
+  },
+  {
+   "id": "qp-red-hge-866",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-france",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Saline_royale_d%E2%80%99Arc-et-Senans",
+     "constat": "Non consulté. Ce site industriel du XVIIIe siècle est classé à l’UNESCO."
+    }
+   ],
+   "rang": 71
+  },
+  {
+   "id": "qp-red-hge-344",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-capitales",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Dodoma",
+     "constat": "Non consulté. Le transfert depuis Dar es Salaam, décidé en 1973, a pris des décennies."
+    }
+   ],
+   "rang": 72
+  },
+  {
+   "id": "qp-red-hge-516",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "hg-relief",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Pont_Saint-B%C3%A9n%C3%A9zet",
+     "constat": "Non consulté. Il s’appelle en réalité pont Saint-Bénézet ; on y dansait sans doute plutôt dessous, sur une île."
+    }
+   ],
+   "rang": 73
+  },
+  {
+   "id": "qp-red-sci-104",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "sn-animaux",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Lion",
+     "constat": "Non consulté. Sa crinière et son rugissement, audible à plusieurs kilomètres, ont fait du lion un symbole de puissance."
+    }
+   ],
+   "rang": 74
+  },
+  {
+   "id": "qp-palmares-osc-30",
+   "theme": "films",
+   "niveau": 3,
+   "type": "vf",
+   "categorie": "fi-oscars",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Oscar_du_meilleur_film&oldid=241778697",
+     "constat": "Palmarès osc, édition 30, gagnant : Le Pont de la rivière Kwaï."
+    }
+   ],
+   "rang": 75
+  },
+  {
+   "id": "qp-nobel-med-1954",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sn-nobel",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/medicine/1954/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/med/1954. ID du lauréat retenu 356. Lauréats de ce prix : 356, 357, 358."
+    }
+   ],
+   "rang": 76
+  },
+  {
+   "id": "qp-red-cul-878",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-contes",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Le_Gruffalo",
+     "constat": "Non consulté. La petite souris invente ce monstre pour se protéger, avant de le rencontrer vraiment."
+    }
+   ],
+   "rang": 77
+  },
+  {
+   "id": "qp-red-hge-311",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-rois",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Catherine_de_M%C3%A9dicis",
+     "constat": "Non consulté. Veuve en 1559, elle exerce une grande influence sur le royaume pendant près de trente ans."
+    }
+   ],
+   "rang": 78
+  },
+  {
+   "id": "qp-culture-giro-2003",
+   "theme": "sport",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sp-velo-palmares",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=List_of_Giro_d%27Italia_general_classification_winners&oldid=1384376746#mwCFI",
+     "constat": "Gilberto Simoni a remporté le classement général du Giro d’Italia en 2003."
+    }
+   ],
+   "rang": 79
+  },
+  {
+   "id": "qp-oqh-122-3",
+   "theme": "insolite",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "in-traditions",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://agriculture.gouv.fr/il-est-lheure-de-la-chandeleur",
+     "constat": "Le ministère décrit la préparation et la tradition de faire sauter les crêpes."
+    }
+   ],
+   "rang": 80
+  },
+  {
+   "id": "qp-red-hge-792",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-monde",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Franklin_Delano_Roosevelt",
+     "constat": "Non consulté. Il a été élu quatre fois, cas unique dans l’histoire américaine."
+    }
+   ],
+   "rang": 81
+  },
+  {
+   "id": "qp-culture-album-1993",
+   "theme": "musique",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "mu-chanson",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Victoire_de_l%27album&oldid=237379202#mwTQ",
+     "constat": "« Caché derrière » (Laurent Voulzy) a remporté la Victoire de l’album en 1993."
+    }
+   ],
+   "rang": 82
+  },
+  {
+   "id": "qp-red-sci-748",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "sn-espace",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/SpaceX",
+     "constat": "Non consulté. Sa société récupère et réutilise les premiers étages de ses fusées."
+    }
+   ],
+   "rang": 83
+  },
+  {
+   "id": "qp-red-fil-551",
+   "theme": "films",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "fi-stars",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Tom_Cruise",
+     "constat": "Non consulté. Il réalise lui-même la plupart de ses cascades."
+    }
+   ],
+   "rang": 84
+  },
+  {
+   "id": "qp-red-ins-076",
+   "theme": "insolite",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "in-marques",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A4agen-Dazs",
+     "constat": "Non consulté. Les fondateurs new-yorkais Reuben et Rose Mattus ont inventé ce nom pour lui donner une allure scandinave."
+    }
+   ],
+   "rang": 85
+  },
+  {
+   "id": "qp-red-sci-638",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sn-techniques",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Post-it",
+     "constat": "Non consulté. La colle, trop faible, était au départ considérée comme un échec."
+    }
+   ],
+   "rang": 86
+  },
+  {
+   "id": "qp-red-cul-210",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-peinture",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/La_Vierge_aux_rochers",
+     "constat": "Non consulté. Les deux versions montrent la Vierge, l’Enfant, saint Jean et un ange dans un décor de grotte."
+    }
+   ],
+   "rang": 87
+  },
+  {
+   "id": "qp-nobel-lit-2000",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-prix",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/literature/2000/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/lit/2000. ID du lauréat retenu 734. Lauréats de ce prix : 734."
+    }
+   ],
+   "rang": 88
+  },
+  {
+   "id": "qp-cog-region-23",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "type": "vf",
+   "categorie": "hg-departements",
+   "source": "insee-cog",
+   "preuves": [
+    {
+     "url": "https://www.insee.fr/fr/information/8740222",
+     "constat": "DEP=23 est rattaché à REG=75, libellé Nouvelle-Aquitaine."
+    }
+   ],
+   "rang": 89
+  },
+  {
+   "id": "qp-nobel-lit-1929",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-prix",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/literature/1929/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/lit/1929. ID du lauréat retenu 602. Lauréats de ce prix : 602."
+    }
+   ],
+   "rang": 90
+  },
+  {
+   "id": "qp-red-ins-175",
+   "theme": "insolite",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "in-objets",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Lego",
+     "constat": "Non consulté. Son nom vient du danois « leg godt », qui signifie « joue bien »."
+    }
+   ],
+   "rang": 91
+  },
+  {
+   "id": "qp-red-hge-203",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-grece-rome",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9rodote",
+     "constat": "Non consulté. Ses Histoires racontent notamment les guerres médiques."
+    }
+   ],
+   "rang": 92
+  },
+  {
+   "id": "qp-red-cul-390",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-douceurs",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Le_Procope",
+     "constat": "Non consulté. Voltaire, Diderot et plus tard les révolutionnaires l’ont fréquenté."
+    }
+   ],
+   "rang": 93
+  },
+  {
+   "id": "qp-red-sci-543",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sn-planete",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/El_Ni%C3%B1o",
+     "constat": "Non consulté. Son nom, « l’Enfant », vient de son apparition vers Noël au Pérou."
+    }
+   ],
+   "rang": 94
+  },
+  {
+   "id": "qp-red-cul-717",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-jeux",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Furby",
+     "constat": "Non consulté. Ce petit compagnon apprenait peu à peu à « parler » anglais ou français."
+    }
+   ],
+   "rang": 95
+  },
+  {
+   "id": "qp-palmares-osc-61",
+   "theme": "films",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "fi-oscars",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Oscar_du_meilleur_film&oldid=241778697",
+     "constat": "Palmarès osc, édition 61, gagnant : Rain Man."
+    }
+   ],
+   "rang": 96
+  },
+  {
+   "id": "qp-red-cul-837",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-architecture",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Prix_Pritzker",
+     "constat": "Non consulté. Il est financé par la fondation de la famille Pritzker, à Chicago."
+    }
+   ],
+   "rang": 97
+  },
+  {
+   "id": "qp-red-hge-1164",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-afrique-oceanie",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Kanaks",
+     "constat": "Non consulté. Le centre culturel Tjibaou, à Nouméa, est consacré à leur culture."
+    }
+   ],
+   "rang": 98
+  },
+  {
+   "id": "qp-red-vf-cul-051",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "type": "vf",
+   "categorie": "cg-jeux",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Dames",
+     "constat": "Non consulté. Chaque joueur commence avec 20 pions, sur un plateau de dix cases sur dix."
+    }
+   ],
+   "rang": 99
+  },
+  {
+   "id": "qp-red-ins-235",
+   "theme": "insolite",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "in-superstitions",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Superstition_au_th%C3%A9%C3%A2tre",
+     "constat": "Non consulté. Un sifflement pouvait être pris pour un signal de manœuvre des décors."
+    }
+   ],
+   "rang": 100
+  },
+  {
+   "id": "qp-red-sci-017",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "sn-animaux",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Araign%C3%A9e",
+     "constat": "Non consulté. Les araignées sont des arachnides à huit pattes, alors que les insectes en ont six."
+    }
+   ],
+   "rang": 101
+  },
+  {
+   "id": "qp-oq-187-3",
+   "theme": "series-tv",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "st-enquetes",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://www.sonypictures.com/tv/charliesangels",
+     "constat": "Sony identifie leur employeur par le prénom Charlie."
+    }
+   ],
+   "rang": 102
+  },
+  {
+   "id": "qp-red-hge-1169",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-afrique-oceanie",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Thylacine",
+     "constat": "Non consulté. Le dernier connu est mort dans un zoo en 1936."
+    }
+   ],
+   "rang": 103
+  },
+  {
+   "id": "qp-nobel-med-1914",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sn-nobel",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/medicine/1914/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/med/1914. ID du lauréat retenu 308. Lauréats de ce prix : 308."
+    }
+   ],
+   "rang": 104
+  },
+  {
+   "id": "qp-palmares-drama-2007",
+   "theme": "series-tv",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "st-palmares",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=Primetime_Emmy_Award_for_Outstanding_Drama_Series&oldid=1388044668",
+     "constat": "Palmarès secondaire concordant pour le gagnant et les trois nominations."
+    },
+    {
+     "url": "https://www.televisionacademy.com/awards/nominees-winners/2007/outstanding-drama-series",
+     "constat": "Palmarès drama, édition 2007, gagnant : The Sopranos."
+    }
+   ],
+   "rang": 105
+  },
+  {
+   "id": "qp-met-art-334816",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-met",
+   "source": "met-openaccess",
+   "preuves": [
+    {
+     "url": "https://www.metmuseum.org/art/collection/search/334816",
+     "constat": "Sélection de la ligne ou notice : met-artiste-oeuvre-334816. Solution : Albrecht Dürer."
+    }
+   ],
+   "rang": 106
+  },
+  {
+   "id": "qp-red-mus-033",
+   "theme": "musique",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "mu-rap-rock-fr",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Nekfeu",
+     "constat": "Non consulté. Nekfeu est aussi membre des collectifs 1995 et S-Crew."
+    }
+   ],
+   "rang": 107
+  },
+  {
+   "id": "qp-red-ser-049",
+   "theme": "series-tv",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "st-europe",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Les_Revenants_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e)",
+     "constat": "Non consulté. Créée par Fabrice Gobert, la série a été diffusée sur Canal+."
+    }
+   ],
+   "rang": 108
+  },
+  {
+   "id": "qp-red-sci-409",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sn-animaux",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Vip%C3%A8re_ammodyte",
+     "constat": "Non consulté. Son nom signifie « qui s’enfonce dans le sable », bien qu’on la trouve surtout dans les rochers."
+    }
+   ],
+   "rang": 109
+  },
+  {
+   "id": "qp-red-fil-052",
+   "theme": "films",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "fi-sagas",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Poudlard_Express",
+     "constat": "Non consulté. Les élèves accèdent au train en traversant un mur entre deux quais de la gare de King’s Cross."
+    }
+   ],
+   "rang": 110
+  },
+  {
+   "id": "qp-red-sci-020",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "sn-animaux",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Panda_g%C3%A9ant",
+     "constat": "Non consulté. Le bambou représente l’essentiel du régime du panda géant, qui en mange plusieurs heures par jour."
+    }
+   ],
+   "rang": 111
+  },
+  {
+   "id": "qp-red-sci-761",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sn-espace",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Wernher_von_Braun",
+     "constat": "Non consulté. Il a été recruté par les États-Unis après la guerre."
+    }
+   ],
+   "rang": 112
+  },
+  {
+   "id": "qp-red-hge-381",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "hg-guerres",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Pigeon_voyageur",
+     "constat": "Non consulté. Le pigeon Vaillant, dernier messager du fort de Vaux en 1916, a été cité à l’ordre de la nation."
+    }
+   ],
+   "rang": 113
+  },
+  {
+   "id": "qp-goncourt-1999",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-prix",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Prix_Goncourt&oldid=241727031",
+     "constat": "Sélection de la ligne ou notice : palmares-goncourt-1999. Solution : Je m'en vais."
+    },
+    {
+     "url": "https://www.academiegoncourt.com/tous-les-laureats-prix-goncourt",
+     "constat": "Table ou notice de référence associée au résultat."
+    }
+   ],
+   "rang": 114
+  },
+  {
+   "id": "qp-red-fil-532",
+   "theme": "films",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "fi-coulisses",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Nino_Rota",
+     "constat": "Non consulté. Il a aussi été le compositeur fidèle de Federico Fellini."
+    }
+   ],
+   "rang": 115
+  },
+  {
+   "id": "qp-whc-1477",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/1477/",
+     "constat": "Fiche UNESCO 1477. Inscription : 2015. Pays : Corée du Sud."
+    }
+   ],
+   "rang": 116
+  },
+  {
+   "id": "qp-red-cul-533",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "cg-jeux",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Mario_Kart",
+     "constat": "Non consulté. Le premier épisode, Super Mario Kart, est sorti en 1992 sur Super Nintendo."
+    }
+   ],
+   "rang": 117
+  },
+  {
+   "id": "qp-palmares-euro-1998",
+   "theme": "musique",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "mu-eurovision",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Vainqueurs_du_Concours_Eurovision_de_la_chanson&oldid=240606171",
+     "constat": "Palmarès euro, édition 1998, gagnant : Israël."
+    }
+   ],
+   "rang": 118
+  },
+  {
+   "id": "qp-red-hge-523",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-relief",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Pont_Charles",
+     "constat": "Non consulté. Selon la tradition, sa première pierre fut posée le 9 juillet 1357 à 5 h 31, une date palindrome."
+    }
+   ],
+   "rang": 119
+  },
+  {
+   "id": "qp-red-cul-606",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-livres",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Le_Meurtre_de_Roger_Ackroyd",
+     "constat": "Non consulté. Ce dénouement de 1926 a fait scandale et reste l’un des plus célèbres du genre."
+    }
+   ],
+   "rang": 120
+  },
+  {
+   "id": "qp-culture-iemmy-2022",
+   "theme": "series-tv",
+   "niveau": 2,
+   "type": "vf",
+   "categorie": "st-palmares",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=International_Emmy_Award_for_Best_Drama_Series&oldid=1388509720#mwBL8",
+     "constat": "« Vigil » a remporté l’International Emmy de la meilleure série dramatique en 2022."
+    }
+   ],
+   "rang": 121
+  },
+  {
+   "id": "qp-red-spo-270",
+   "theme": "sport",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "sp-velo",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Lanterne_rouge",
+     "constat": "Non consulté. Ce nom vient de la lumière accrochée au dernier wagon des trains."
+    }
+   ],
+   "rang": 122
+  },
+  {
+   "id": "qp-nobel-eco-2015",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-economie",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/economic-sciences/2015/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/eco/2015. ID du lauréat retenu 926. Lauréats de ce prix : 926."
+    }
+   ],
+   "rang": 123
+  },
+  {
+   "id": "qp-litt-5e30fe503355",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-livres",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Les_100_meilleurs_livres_de_tous_les_temps_selon_le_Cercle_norvégien_du_livre&oldid=239725257",
+     "constat": "Sélection de la ligne ou notice : livre-auteur-5e30fe5033550813. Solution : Michel de Montaigne."
+    }
+   ],
+   "rang": 124
+  },
+  {
+   "id": "qp-red-spo-499",
+   "theme": "sport",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sp-eau",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Bernard_Moitessier",
+     "constat": "Non consulté. Il a continué vers Tahiti au lieu de rentrer en Angleterre."
+    }
+   ],
+   "rang": 125
+  },
+  {
+   "id": "qp-nobel-phy-1959",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sn-nobel",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/physics/1959/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/phy/1959. ID du lauréat retenu 72. Lauréats de ce prix : 72, 73."
+    }
+   ],
+   "rang": 126
+  },
+  {
+   "id": "qp-culture-grammy-2000",
+   "theme": "musique",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "mu-grammy",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=Grammy_Award_for_Album_of_the_Year&oldid=1391413966#mwC4U",
+     "constat": "« Supernatural » (Santana) a remporté le Grammy de l’album de l’année en 2000."
+    },
+    {
+     "url": "https://www.grammy.com/awards/categories/album-of-the-year/1959/",
+     "constat": "« Supernatural » (Santana) a remporté le Grammy de l’album de l’année en 2000."
+    }
+   ],
+   "rang": 127
+  },
+  {
+   "id": "qp-red-sci-160",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sn-prehistoire",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Allosaurus",
+     "constat": "Non consulté. Il vivait il y a environ 150 millions d’années, en Amérique du Nord et au Portugal."
+    }
+   ],
+   "rang": 128
+  },
+  {
+   "id": "qp-nobel-med-1911",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sn-nobel",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/medicine/1911/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/med/1911. ID du lauréat retenu 305. Lauréats de ce prix : 305."
+    }
+   ],
+   "rang": 129
+  },
+  {
+   "id": "qp-nobel-che-1905",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sn-nobel",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/chemistry/1905/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/che/1905. ID du lauréat retenu 164. Lauréats de ce prix : 164."
+    }
+   ],
+   "rang": 130
+  },
+  {
+   "id": "qp-red-hge-1036",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-europe",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Liverpool",
+     "constat": "Non consulté. Le club The Cavern les a fait connaître."
+    }
+   ],
+   "rang": 131
+  },
+  {
+   "id": "qp-nobel-eco-2019",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-economie",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/eco/2019. ID du lauréat retenu 982. Lauréats de ce prix : 982, 983, 984."
+    }
+   ],
+   "rang": 132
+  },
+  {
+   "id": "qp-cog-cheflieu-01",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-departements",
+   "source": "insee-cog",
+   "preuves": [
+    {
+     "url": "https://www.insee.fr/fr/information/8740222",
+     "constat": "CHEFLIEU=01053, LIBELLE commune=Bourg-en-Bresse, DEP=01."
+    }
+   ],
+   "rang": 133
+  },
+  {
+   "id": "qp-red-hge-842",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "hg-france",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Paris",
+     "constat": "Non consulté. Ce surnom viendrait de l’éclairage public précoce et du rayonnement intellectuel."
+    }
+   ],
+   "rang": 134
+  },
+  {
+   "id": "qp-red-hge-1173",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "hg-europe",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Saint-P%C3%A9tersbourg",
+     "constat": "Non consulté. Elle a retrouvé son nom d’origine en 1991."
+    }
+   ],
+   "rang": 135
+  },
+  {
+   "id": "qp-palmares-rg-1997",
+   "theme": "sport",
+   "niveau": 2,
+   "type": "vf",
+   "categorie": "sp-roland",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=List_of_French_Open_men%27s_singles_champions&oldid=1387263842",
+     "constat": "Palmarès rg, édition 1997, gagnant : Gustavo Kuerten."
+    }
+   ],
+   "rang": 136
+  },
+  {
+   "id": "qp-red-sci-599",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "sn-corps",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Organisation_mondiale_de_la_sant%C3%A9",
+     "constat": "Non consulté. Son siège se trouve à Genève."
+    }
+   ],
+   "rang": 137
+  },
+  {
+   "id": "qp-red-hge-634",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "hg-monde",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9publique_d%C3%A9mocratique_allemande",
+     "constat": "Non consulté. Ce pays communiste, allié de l’Union soviétique, avait pour capitale Berlin-Est."
+    }
+   ],
+   "rang": 138
+  },
+  {
+   "id": "qp-red-spo-465",
+   "theme": "sport",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sp-autres",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Volley-ball_assis",
+     "constat": "Non consulté. Le filet y est placé beaucoup plus bas."
+    }
+   ],
+   "rang": 139
+  },
+  {
+   "id": "qp-whc-1695",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/1695/",
+     "constat": "Fiche UNESCO 1695. Inscription : 2023. Pays : Grèce."
+    }
+   ],
+   "rang": 140
+  },
+  {
+   "id": "qp-red-cul-444",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-fetes",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Houx",
+     "constat": "Non consulté. Ses baies sont toxiques pour l’homme, mais nourrissent les oiseaux en hiver."
+    }
+   ],
+   "rang": 141
+  },
+  {
+   "id": "qp-red-sci-715",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "sn-savants",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Sally_Ride",
+     "constat": "Non consulté. Elle a volé à bord de la navette Challenger."
+    }
+   ],
+   "rang": 142
+  },
+  {
+   "id": "qp-red-ser-281",
+   "theme": "series-tv",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "st-jeunesse",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Nicky_Larson",
+     "constat": "Non consulté. Philippe Lacheau l’a incarné au cinéma en 2019."
+    }
+   ],
+   "rang": 143
+  },
+  {
+   "id": "qp-culture-tour-1949",
+   "theme": "sport",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sp-velo-palmares",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Palmar%C3%A8s_du_Tour_de_France&oldid=242317816#mwBL4",
+     "constat": "Fausto Coppi a remporté le classement général du Tour de France en 1949."
+    }
+   ],
+   "rang": 144
+  },
+  {
+   "id": "qp-nobel-med-1927",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sn-nobel",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/medicine/1927/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/med/1927. ID du lauréat retenu 317. Lauréats de ce prix : 317."
+    }
+   ],
+   "rang": 145
+  },
+  {
+   "id": "qp-whc-1712",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/1712/",
+     "constat": "Fiche UNESCO 1712. Inscription : 2024. Pays : Arabie saoudite."
+    }
+   ],
+   "rang": 146
+  },
+  {
+   "id": "qp-cog-region-15",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "vf",
+   "categorie": "hg-departements",
+   "source": "insee-cog",
+   "preuves": [
+    {
+     "url": "https://www.insee.fr/fr/information/8740222",
+     "constat": "DEP=15 est rattaché à REG=84, libellé Auvergne-Rhône-Alpes."
+    }
+   ],
+   "rang": 147
+  },
+  {
+   "id": "qp-red-ser-367",
+   "theme": "series-tv",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "st-epoques",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/30_Rock",
+     "constat": "Non consulté. Alec Baldwin y incarne le patron Jack Donaghy."
+    }
+   ],
+   "rang": 148
+  },
+  {
+   "id": "qp-litt-0300d9eab2d9",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-livres",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Les_cent_livres_du_siècle&oldid=228224410",
+     "constat": "Sélection de la ligne ou notice : livre-auteur-0300d9eab2d909dc. Solution : Ray Bradbury."
+    }
+   ],
+   "rang": 149
+  },
+  {
+   "id": "qp-red-sci-521",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sn-planete",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9isme_de_1960_%C3%A0_Valdivia",
+     "constat": "Non consulté. Sa magnitude a atteint 9,5."
+    }
+   ],
+   "rang": 150
+  },
+  {
+   "id": "qp-whc-1569",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/1569/",
+     "constat": "Fiche UNESCO 1569. Inscription : 2023. Pays : France."
+    }
+   ],
+   "rang": 151
+  },
+  {
+   "id": "qp-red-cul-813",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-douceurs",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Herm%C3%A9",
+     "constat": "Non consulté. L’Ispahan associe rose, litchi et framboise."
+    }
+   ],
+   "rang": 152
+  },
+  {
+   "id": "qp-whc-1605",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/1605/",
+     "constat": "Fiche UNESCO 1605. Inscription : 2019. Pays : Inde."
+    }
+   ],
+   "rang": 153
+  },
+  {
+   "id": "qp-red-cul-895",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-langue",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/L%E2%80%99Humanit%C3%A9",
+     "constat": "Non consulté. Son fondateur a été assassiné en juillet 1914 au café du Croissant."
+    }
+   ],
+   "rang": 154
+  },
+  {
+   "id": "qp-ig-pigeons",
+   "theme": "insolite",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "in-animaux",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=List_of_Ig_Nobel_Prize_winners&oldid=1391367583#1995",
+     "constat": "Les pigeons de l’expérience ont appris à distinguer des images de tableaux de Picasso et de Monet."
+    },
+    {
+     "url": "https://improbable.com/ig/winners/#ig1995",
+     "constat": "Les pigeons de l’expérience ont appris à distinguer des images de tableaux de Picasso et de Monet."
+    }
+   ],
+   "rang": 155
+  },
+  {
+   "id": "qp-red-hge-1242",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-asie",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Philippines",
+     "constat": "Non consulté. Il porte le nom du roi d’Espagne Philippe II."
+    }
+   ],
+   "rang": 156
+  },
+  {
+   "id": "qp-red-sci-294",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "sn-prehistoire",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Pal%C3%A9olithique",
+     "constat": "Non consulté. Son nom signifie « âge de la pierre ancienne » ; il débute il y a environ 3 millions d’années."
+    }
+   ],
+   "rang": 157
+  },
+  {
+   "id": "qp-oqh-108-4",
+   "theme": "sport",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "sp-jo",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://www.openquizzdb.org/",
+     "constat": "Non consulté. Référence indiquée par OpenQuizzDB pour ce fait."
+    }
+   ],
+   "rang": 158
+  },
+  {
+   "id": "qp-culture-vuelta-1945",
+   "theme": "sport",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sp-velo-palmares",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=List_of_Vuelta_a_Espa%C3%B1a_general_classification_winners&oldid=1374768501#mwAiA",
+     "constat": "Delio Rodríguez a remporté le classement général de la Vuelta a España en 1945."
+    }
+   ],
+   "rang": 159
+  },
+  {
+   "id": "qp-red-hge-1189",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-europe",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Elbrouz",
+     "constat": "Non consulté. Ce volcan éteint culmine à 5 642 mètres."
+    }
+   ],
+   "rang": 160
+  },
+  {
+   "id": "qp-cog-cheflieu-28",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-departements",
+   "source": "insee-cog",
+   "preuves": [
+    {
+     "url": "https://www.insee.fr/fr/information/8740222",
+     "constat": "CHEFLIEU=28085, LIBELLE commune=Chartres, DEP=28."
+    }
+   ],
+   "rang": 161
+  },
+  {
+   "id": "qp-red-cul-028",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "cg-cuisine",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Tartiflette",
+     "constat": "Non consulté. La tartiflette associe pommes de terre, lardons, oignons et reblochon."
+    }
+   ],
+   "rang": 162
+  },
+  {
+   "id": "qp-met-art-459082",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "cg-met",
+   "source": "met-openaccess",
+   "preuves": [
+    {
+     "url": "https://www.metmuseum.org/art/collection/search/459082",
+     "constat": "Sélection de la ligne ou notice : met-artiste-oeuvre-459082. Solution : Rembrandt (Rembrandt van Rijn)."
+    }
+   ],
+   "rang": 163
+  },
+  {
+   "id": "qp-whc-96",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/96/",
+     "constat": "Fiche UNESCO 96. Inscription : 1979. Pays : Serbie."
+    }
+   ],
+   "rang": 164
+  },
+  {
+   "id": "qp-whc-483",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/483/",
+     "constat": "Fiche UNESCO 483. Inscription : 1988. Pays : Mexique."
+    }
+   ],
+   "rang": 165
+  },
+  {
+   "id": "qp-red-cul-349",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "cg-theatre",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/I_have_a_dream",
+     "constat": "Non consulté. Plus de 250 000 personnes l’écoutent devant le mémorial de Lincoln, lors de la marche pour les droits civiques."
+    }
+   ],
+   "rang": 166
+  },
+  {
+   "id": "qp-red-hge-126",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-guerres",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Dunkerque",
+     "constat": "Non consulté. L’opération Dynamo se déroule du 26 mai au 4 juin 1940."
+    }
+   ],
+   "rang": 167
+  },
+  {
+   "id": "qp-red-cul-307",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-theatre",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Lautr%C3%A9amont",
+     "constat": "Non consulté. Né à Montevideo, il meurt à Paris à 24 ans ; les surréalistes le redécouvrent."
+    }
+   ],
+   "rang": 168
+  },
+  {
+   "id": "qp-nobel-lit-1919",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-prix",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/literature/1919/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/lit/1919. ID du lauréat retenu 588. Lauréats de ce prix : 588."
+    }
+   ],
+   "rang": 169
+  },
+  {
+   "id": "qp-whc-1466",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "vf",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/1466/",
+     "constat": "Fiche UNESCO 1466. Inscription : 2015. Pays : États-Unis."
+    }
+   ],
+   "rang": 170
+  },
+  {
+   "id": "qp-palmares-euro-1976",
+   "theme": "musique",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "mu-eurovision",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Vainqueurs_du_Concours_Eurovision_de_la_chanson&oldid=240606171",
+     "constat": "Palmarès euro, édition 1976, gagnant : Royaume-Uni."
+    }
+   ],
+   "rang": 171
+  },
+  {
+   "id": "qp-element-21",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sn-chimie",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Liste_des_éléments_chimiques&oldid=236403091",
+     "constat": "Sélection de la ligne ou notice : element-symbole-atome-21. Solution : Scandium."
+    },
+    {
+     "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+     "constat": "Table ou notice de référence associée au résultat."
+    }
+   ],
+   "rang": 172
+  },
+  {
+   "id": "qp-red-ser-402",
+   "theme": "series-tv",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "st-tele",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Ciel,_mon_mardi_%21",
+     "constat": "Non consulté. Diffusée de 1988 à 1992, elle a été l’un des premiers talk-shows à la française."
+    }
+   ],
+   "rang": 173
+  },
+  {
+   "id": "qp-red-mus-274",
+   "theme": "musique",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "mu-chanson",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Renaud_(chanteur)",
+     "constat": "Non consulté. Cette chanson nostalgique sur l’enfance est sortie en 1985."
+    }
+   ],
+   "rang": 174
+  },
+  {
+   "id": "qp-red-hge-994",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "hg-ameriques",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Toronto",
+     "constat": "Non consulté. Sa tour CN a longtemps été la plus haute structure autoportante du monde."
+    }
+   ],
+   "rang": 175
+  },
+  {
+   "id": "qp-culture-vuelta-2025",
+   "theme": "sport",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sp-velo-palmares",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=List_of_Vuelta_a_Espa%C3%B1a_general_classification_winners&oldid=1374768501#mwB88",
+     "constat": "Jonas Vingegaard a remporté le classement général de la Vuelta a España en 2025."
+    }
+   ],
+   "rang": 176
+  },
+  {
+   "id": "qp-red-mus-157",
+   "theme": "musique",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "mu-scene",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Hamilton_(com%C3%A9die_musicale)",
+     "constat": "Non consulté. Le rôle de George Washington y est tenu par un acteur noir, comme d’autres pères fondateurs."
+    }
+   ],
+   "rang": 177
+  },
+  {
+   "id": "qp-red-fil-405",
+   "theme": "films",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "fi-frissons",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Le_Projet_Blair_Witch",
+     "constat": "Non consulté. Son petit budget et sa campagne sur Internet en ont fait un succès colossal."
+    }
+   ],
+   "rang": 178
+  },
+  {
+   "id": "qp-red-hge-238",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-guerres",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Milice_fran%C3%A7aise",
+     "constat": "Non consulté. Dirigée par Joseph Darnand, elle a collaboré avec la Gestapo jusqu’à la Libération."
+    }
+   ],
+   "rang": 179
+  },
+  {
+   "id": "qp-red-vf-cul-009",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "vf",
+   "categorie": "cg-mythes",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Ath%C3%A9na",
+     "constat": "Non consulté. Héphaïstos aurait fendu le crâne de Zeus d’un coup de hache pour la libérer."
+    }
+   ],
+   "rang": 180
+  },
+  {
+   "id": "qp-red-fil-585",
+   "theme": "films",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "fi-comedies",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Big_(film)",
+     "constat": "Non consulté. Il y joue « Heart and Soul » sur un piano géant au sol d’un magasin de jouets."
+    }
+   ],
+   "rang": 181
+  },
+  {
+   "id": "qp-red-cul-138",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "cg-livres",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Capitaine_Nemo",
+     "constat": "Non consulté. Son nom signifie « personne » en latin ; on découvre son passé de prince indien dans un roman ultérieur."
+    }
+   ],
+   "rang": 182
+  },
+  {
+   "id": "qp-whc-1705",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/1705/",
+     "constat": "Fiche UNESCO 1705. Inscription : 2024. Pays : Allemagne."
+    }
+   ],
+   "rang": 183
+  },
+  {
+   "id": "qp-whc-17",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/17/",
+     "constat": "Fiche UNESCO 17. Inscription : 1980. Pays : Éthiopie."
+    }
+   ],
+   "rang": 184
+  },
+  {
+   "id": "qp-culture-giro-1949",
+   "theme": "sport",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "sp-velo-palmares",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=List_of_Giro_d%27Italia_general_classification_winners&oldid=1384376746#mwBDs",
+     "constat": "Fausto Coppi a remporté le classement général du Giro d’Italia en 1949."
+    }
+   ],
+   "rang": 185
+  },
+  {
+   "id": "qp-red-ins-420",
+   "theme": "insolite",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "in-lieux",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Matera",
+     "constat": "Non consulté. Ses quartiers des Sassi ont été capitale européenne de la culture en 2019."
+    }
+   ],
+   "rang": 186
+  },
+  {
+   "id": "qp-red-fil-179",
+   "theme": "films",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "fi-classiques",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Platoon_(film)",
+     "constat": "Non consulté. Oliver Stone s’est inspiré de sa propre expérience de soldat ; le film reçoit l’Oscar du meilleur film."
+    }
+   ],
+   "rang": 187
+  },
+  {
+   "id": "qp-nobel-che-1986",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sn-nobel",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/chemistry/1986/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/che/1986. ID du lauréat retenu 264. Lauréats de ce prix : 264, 265, 266."
+    }
+   ],
+   "rang": 188
+  },
+  {
+   "id": "qp-whc-704",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/704/",
+     "constat": "Fiche UNESCO 704. Inscription : 1994. Pays : Chine."
+    }
+   ],
+   "rang": 189
+  },
+  {
+   "id": "qp-red-sci-099",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sn-corps",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9latonine",
+     "constat": "Non consulté. La mélatonine est surtout produite la nuit ; la lumière, notamment celle des écrans, freine sa sécrétion."
+    }
+   ],
+   "rang": 190
+  },
+  {
+   "id": "qp-red-sci-269",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "sn-animaux",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Husky_sib%C3%A9rien",
+     "constat": "Non consulté. En 1925, des attelages de huskies ont apporté un sérum contre la diphtérie à Nome, en Alaska."
+    }
+   ],
+   "rang": 191
+  },
+  {
+   "id": "qp-red-ser-449",
+   "theme": "series-tv",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "st-europe",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Cillian_Murphy",
+     "constat": "Non consulté. Il a ensuite reçu l’Oscar du meilleur acteur pour « Oppenheimer »."
+    }
+   ],
+   "rang": 192
+  },
+  {
+   "id": "qp-oqh-70-26",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-grece-rome",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://www.openquizzdb.org/",
+     "constat": "Non consulté. Référence indiquée par OpenQuizzDB pour ce fait."
+    }
+   ],
+   "rang": 193
+  },
+  {
+   "id": "qp-nobel-lit-1950",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-prix",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/literature/1950/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/lit/1950. ID du lauréat retenu 621. Lauréats de ce prix : 621."
+    }
+   ],
+   "rang": 194
+  },
+  {
+   "id": "qp-nobel-che-2007",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sn-nobel",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/chemistry/2007/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/che/2007. ID du lauréat retenu 816. Lauréats de ce prix : 816."
+    }
+   ],
+   "rang": 195
+  },
+  {
+   "id": "qp-whc-822",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "vf",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/822/",
+     "constat": "Fiche UNESCO 822. Inscription : 1997. Pays : Estonie."
+    }
+   ],
+   "rang": 196
+  },
+  {
+   "id": "qp-red-ser-336",
+   "theme": "series-tv",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "st-imaginaire",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Outlander",
+     "constat": "Non consulté. Claire Randall y tombe amoureuse du guerrier écossais Jamie Fraser."
+    }
+   ],
+   "rang": 197
+  },
+  {
+   "id": "qp-whc-95",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/95/",
+     "constat": "Fiche UNESCO 95. Inscription : 1979. Pays : Croatie."
+    }
+   ],
+   "rang": 198
+  },
+  {
+   "id": "qp-red-spo-339",
+   "theme": "sport",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sp-moteur",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Charles_Leclerc",
+     "constat": "Non consulté. Il a gagné le Grand Prix de Monaco, chez lui, en 2024."
+    }
+   ],
+   "rang": 199
+  },
+  {
+   "id": "qp-ig-chips",
+   "theme": "insolite",
+   "niveau": 2,
+   "type": "vf",
+   "categorie": "in-traditions",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=List_of_Ig_Nobel_Prize_winners&oldid=1391367583#2008",
+     "constat": "Les chercheurs ont modifié le son entendu lorsqu’on croque une chips pour étudier le croustillant perçu."
+    },
+    {
+     "url": "https://improbable.com/ig/winners/#ig2008",
+     "constat": "Les chercheurs ont modifié le son entendu lorsqu’on croque une chips pour étudier le croustillant perçu."
+    }
+   ],
+   "rang": 200
+  },
+  {
+   "id": "qp-palmares-drama-2015",
+   "theme": "series-tv",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "st-palmares",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=Primetime_Emmy_Award_for_Outstanding_Drama_Series&oldid=1388044668",
+     "constat": "Palmarès secondaire concordant pour le gagnant et les trois nominations."
+    },
+    {
+     "url": "https://www.televisionacademy.com/awards/nominees-winners/2015/outstanding-drama-series",
+     "constat": "Palmarès drama, édition 2015, gagnant : Game of Thrones."
+    }
+   ],
+   "rang": 201
+  },
+  {
+   "id": "qp-oqh-11-29",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-cuisine",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://www.openquizzdb.org/",
+     "constat": "Non consulté. Référence indiquée par OpenQuizzDB pour ce fait."
+    }
+   ],
+   "rang": 202
+  },
+  {
+   "id": "qp-red-ser-124",
+   "theme": "series-tv",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "st-jeunesse",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Les_Pierrafeu",
+     "constat": "Non consulté. Fred Pierrafeu et sa famille vivent à Bedrock depuis 1960 ; Les Jetson en sont la version futuriste."
+    }
+   ],
+   "rang": 203
+  },
+  {
+   "id": "qp-whc-1623",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/1623/",
+     "constat": "Fiche UNESCO 1623. Inscription : 2021. Pays : Italie."
+    }
+   ],
+   "rang": 204
+  },
+  {
+   "id": "qp-red-fil-572",
+   "theme": "films",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "fi-stars",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Robert_De_Niro",
+     "constat": "Non consulté. Il a reçu l’Oscar du meilleur second rôle pour ce rôle presque entièrement en italien."
+    }
+   ],
+   "rang": 205
+  },
+  {
+   "id": "qp-nobel-che-2009",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sn-nobel",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/chemistry/2009/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/che/2009. ID du lauréat retenu 841. Lauréats de ce prix : 841, 842, 843."
+    }
+   ],
+   "rang": 206
+  },
+  {
+   "id": "qp-red-ser-168",
+   "theme": "series-tv",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "st-europe",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Capitaine_Marleau",
+     "constat": "Non consulté. Reconnaissable à sa chapka, l’héroïne enquête depuis 2015 sur France 3."
+    }
+   ],
+   "rang": 207
+  },
+  {
+   "id": "qp-red-hge-145",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-grece-rome",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Constantin_Ier_(empereur_romain)",
+     "constat": "Non consulté. Cette décision est connue sous le nom d’édit de Milan."
+    }
+   ],
+   "rang": 208
+  },
+  {
+   "id": "qp-red-ser-110",
+   "theme": "series-tv",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "st-imaginaire",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Maisie_Williams",
+     "constat": "Non consulté. Sophie Turner joue sa sœur Sansa ; Maisie Williams avait douze ans au début du tournage."
+    }
+   ],
+   "rang": 209
+  },
+  {
+   "id": "qp-red-hge-597",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-republiques",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Paul_Doumer",
+     "constat": "Non consulté. Il est abattu lors d’une vente de livres d’écrivains anciens combattants, moins d’un an après son élection."
+    }
+   ],
+   "rang": 210
+  },
+  {
+   "id": "qp-met-art-437053",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-met",
+   "source": "met-openaccess",
+   "preuves": [
+    {
+     "url": "https://www.metmuseum.org/art/collection/search/437053",
+     "constat": "Sélection de la ligne ou notice : met-artiste-oeuvre-437053. Solution : Luis Meléndez."
+    }
+   ],
+   "rang": 211
+  },
+  {
+   "id": "qp-red-mus-397",
+   "theme": "musique",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "mu-jazz",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/John_Coltrane",
+     "constat": "Non consulté. Cette suite en quatre parties est une méditation spirituelle."
+    }
+   ],
+   "rang": 212
+  },
+  {
+   "id": "qp-red-cul-048",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-jeux",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Go_(jeu)",
+     "constat": "Non consulté. Apparu en Chine il y a plus de deux millénaires, le go s’est ensuite répandu au Japon et en Corée."
+    }
+   ],
+   "rang": 213
+  },
+  {
+   "id": "qp-culture-bafta-2005",
+   "theme": "series-tv",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "st-palmares",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=British_Academy_Television_Award_for_Best_Drama_Series&oldid=1391156514#mwBvs",
+     "constat": "« Shameless » a remporté le BAFTA de la meilleure série dramatique en 2005."
+    }
+   ],
+   "rang": 214
+  },
+  {
+   "id": "qp-oq-77-1",
+   "theme": "musique",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "mu-chanson",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://aznavourfoundation.org/en/charles_aznavour/biography",
+     "constat": "La Fondation Aznavour décrit le séisme arménien et l’aide organisée par Charles Aznavour."
+    }
+   ],
+   "rang": 215
+  },
+  {
+   "id": "qp-oqh-124-26",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-bd",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://www.openquizzdb.org/",
+     "constat": "Non consulté. Référence indiquée par OpenQuizzDB pour ce fait."
+    }
+   ],
+   "rang": 216
+  },
+  {
+   "id": "qp-red-sci-623",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "sn-techniques",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Roland_Moreno",
+     "constat": "Non consulté. Il l’a d’abord imaginée sous la forme d’une bague."
+    }
+   ],
+   "rang": 217
+  },
+  {
+   "id": "qp-oqh-114-1",
+   "theme": "series-tv",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "st-jeunesse",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://www.openquizzdb.org/",
+     "constat": "Non consulté. Référence indiquée par OpenQuizzDB pour ce fait."
+    }
+   ],
+   "rang": 218
+  },
+  {
+   "id": "qp-whc-714",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "vf",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/714/",
+     "constat": "Fiche UNESCO 714. Inscription : 1993. Pays : Mexique."
+    }
+   ],
+   "rang": 219
+  },
+  {
+   "id": "qp-si-unit-kilogramme",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "sn-physique",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Système_international_d%27unités&oldid=241881869",
+     "constat": "Sélection de la ligne ou notice : si-unite-kilogramme. Solution : kilogramme."
+    },
+    {
+     "url": "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-FR.pdf/bb7be5ff-4b2f-3834-f46a-5b4af3669870?version=7.0",
+     "constat": "Table ou notice de référence associée au résultat."
+    }
+   ],
+   "rang": 220
+  },
+  {
+   "id": "qp-red-mus-311",
+   "theme": "musique",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "mu-groove",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Dalida",
+     "constat": "Non consulté. Elle a pris le virage du disco avec plusieurs succès à la fin des années 1970."
+    }
+   ],
+   "rang": 221
+  },
+  {
+   "id": "qp-red-sci-511",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sn-planete",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Montagne_Pel%C3%A9e",
+     "constat": "Non consulté. L’éruption a fait environ 28 000 morts."
+    }
+   ],
+   "rang": 222
+  },
+  {
+   "id": "qp-red-cul-120",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "cg-contes",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Cendrillon",
+     "constat": "Non consulté. Les souris deviennent des chevaux et un gros rat devient le cocher."
+    }
+   ],
+   "rang": 223
+  },
+  {
+   "id": "qp-oqh-39-12",
+   "theme": "musique",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "mu-instruments",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://www.openquizzdb.org/",
+     "constat": "Non consulté. Référence indiquée par OpenQuizzDB pour ce fait."
+    }
+   ],
+   "rang": 224
+  },
+  {
+   "id": "qp-whc-1585",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/1585/",
+     "constat": "Fiche UNESCO 1585. Inscription : 2021. Pays : Iran."
+    }
+   ],
+   "rang": 225
+  },
+  {
+   "id": "qp-whc-199",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-unesco-nature",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/199/",
+     "constat": "Fiche UNESCO 199. Inscription : 1982. Pays : Tanzanie."
+    }
+   ],
+   "rang": 226
+  },
+  {
+   "id": "qp-red-fil-631",
+   "theme": "films",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "fi-sagas",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Brendan_Fraser",
+     "constat": "Non consulté. Il a reçu l’Oscar du meilleur acteur en 2023 pour The Whale."
+    }
+   ],
+   "rang": 227
+  },
+  {
+   "id": "qp-culture-tour-1965",
+   "theme": "sport",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sp-velo-palmares",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Palmar%C3%A8s_du_Tour_de_France&oldid=242317816#mwBzc",
+     "constat": "Felice Gimondi a remporté le classement général du Tour de France en 1965."
+    }
+   ],
+   "rang": 228
+  },
+  {
+   "id": "qp-red-hge-852",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-france",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Festival_international_de_la_bande_dessin%C3%A9e_d%E2%80%99Angoul%C3%AAme",
+     "constat": "Non consulté. Le Grand Prix y récompense un auteur pour l’ensemble de son œuvre."
+    }
+   ],
+   "rang": 229
+  },
+  {
+   "id": "qp-oq-405-2",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-peinture",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://musee.louvre.fr/decouvrir/le-palais/lumiere-sur-la-sculpture",
+     "constat": "Les notices des deux cours du Louvre décrivent les œuvres sculptées."
+    }
+   ],
+   "rang": 230
+  },
+  {
+   "id": "qp-red-mus-334",
+   "theme": "musique",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "mu-groove",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Techno",
+     "constat": "Non consulté. Juan Atkins, Derrick May et Kevin Saunderson en sont les pionniers."
+    }
+   ],
+   "rang": 231
+  },
+  {
+   "id": "qp-red-hge-544",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "hg-paris",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Louvre",
+     "constat": "Non consulté. Il a accueilli près de 9 millions de visiteurs en 2024 ; Philippe Auguste y avait fait bâtir une forteresse."
+    }
+   ],
+   "rang": 232
+  },
+  {
+   "id": "qp-red-ser-060",
+   "theme": "series-tv",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "st-imaginaire",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Gene_Roddenberry",
+     "constat": "Non consulté. Gene Roddenberry crée Star Trek, diffusée à partir de 1966 sur la chaîne NBC."
+    }
+   ],
+   "rang": 233
+  },
+  {
+   "id": "qp-oqh-114-11",
+   "theme": "series-tv",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "st-jeunesse",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://www.openquizzdb.org/",
+     "constat": "Non consulté. Référence indiquée par OpenQuizzDB pour ce fait."
+    }
+   ],
+   "rang": 234
+  },
+  {
+   "id": "qp-red-hge-1209",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "hg-asie",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Yangzi_Jiang",
+     "constat": "Non consulté. C’est le troisième plus long fleuve du monde."
+    }
+   ],
+   "rang": 235
+  },
+  {
+   "id": "qp-palmares-rgf-2014",
+   "theme": "sport",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sp-roland",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=List_of_French_Open_women%27s_singles_champions&oldid=1387263765",
+     "constat": "Palmarès rgf, édition 2014, gagnant : Maria Sharapova."
+    }
+   ],
+   "rang": 236
+  },
+  {
+   "id": "qp-red-fil-218",
+   "theme": "films",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "fi-famille",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Maman,_j'ai_rat%C3%A9_l'avion_%21",
+     "constat": "Non consulté. Le film devient la comédie la plus rentable de son époque."
+    }
+   ],
+   "rang": 237
+  },
+  {
+   "id": "qp-whc-813",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/813/",
+     "constat": "Fiche UNESCO 813. Inscription : 1997. Pays : Chine."
+    }
+   ],
+   "rang": 238
+  },
+  {
+   "id": "qp-red-sci-421",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sn-savants",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Johannes_Kepler",
+     "constat": "Non consulté. Il a montré que les planètes décrivent des ellipses, et non des cercles parfaits."
+    }
+   ],
+   "rang": 239
+  },
+  {
+   "id": "qp-red-hge-207",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "hg-republiques",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Cinqui%C3%A8me_R%C3%A9publique",
+     "constat": "Non consulté. La Constitution de la Ve République a été adoptée par référendum le 28 septembre 1958."
+    }
+   ],
+   "rang": 240
+  },
+  {
+   "id": "qp-red-spo-305",
+   "theme": "sport",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "sp-eau",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Natation_artistique",
+     "constat": "Non consulté. La fédération internationale a changé ce nom pour moderniser l’image du sport."
+    }
+   ],
+   "rang": 241
+  },
+  {
+   "id": "qp-nobel-pea-1912",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-nobel",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/peace/1912/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/pea/1912. ID du lauréat retenu 480. Lauréats de ce prix : 480."
+    }
+   ],
+   "rang": 242
+  },
+  {
+   "id": "qp-red-hge-349",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "hg-relief",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Rhin",
+     "constat": "Non consulté. Il prend sa source dans les Alpes suisses et se jette dans la mer du Nord aux Pays-Bas."
+    }
+   ],
+   "rang": 243
+  },
+  {
+   "id": "qp-red-ser-290",
+   "theme": "series-tv",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "st-drames",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Les_Tudors",
+     "constat": "Non consulté. Jonathan Rhys-Meyers l’incarne, sans son embonpoint légendaire."
+    }
+   ],
+   "rang": 244
+  },
+  {
+   "id": "qp-red-spo-164",
+   "theme": "sport",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sp-hiver",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Saint-Moritz",
+     "constat": "Non consulté. Cette station des Grisons accueille aussi des courses de chevaux sur son lac gelé."
+    }
+   ],
+   "rang": 245
+  },
+  {
+   "id": "qp-red-mus-467",
+   "theme": "musique",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "mu-rap-rock-fr",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Starshooter",
+     "constat": "Non consulté. Kent a ensuite mené une carrière solo de chanteur et dessinateur."
+    }
+   ],
+   "rang": 246
+  },
+  {
+   "id": "qp-oqp-504-4",
+   "theme": "insolite",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "in-marques",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Dr_Pepper",
+     "constat": "Non consulté. Référence indiquée par OpenQuizzDB pour ce fait."
+    }
+   ],
+   "rang": 247
+  },
+  {
+   "id": "qp-red-hge-687",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-revolution",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Wagram",
+     "constat": "Non consulté. Elle a mobilisé plus de 300 000 soldats."
+    }
+   ],
+   "rang": 248
+  },
+  {
+   "id": "qp-ig-araignees",
+   "theme": "insolite",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "in-animaux",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=List_of_Ig_Nobel_Prize_winners&oldid=1391367583#2023",
+     "constat": "Le projet d’ingénierie mécanique utilisait des araignées mortes comme petites pinces."
+    },
+    {
+     "url": "https://improbable.com/ig/winners/#ig2023",
+     "constat": "Le projet d’ingénierie mécanique utilisait des araignées mortes comme petites pinces."
+    }
+   ],
+   "rang": 249
+  },
+  {
+   "id": "qp-red-ins-314",
+   "theme": "insolite",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "in-records",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Radiesth%C3%A9sie",
+     "constat": "Non consulté. Son efficacité n’a jamais été démontrée par une étude scientifique."
+    }
+   ],
+   "rang": 250
+  },
+  {
+   "id": "qp-red-hge-896",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-capitales",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Drapeau_de_l%E2%80%99Ukraine",
+     "constat": "Non consulté. Les couleurs évoqueraient le ciel au-dessus des champs de blé."
+    }
+   ],
+   "rang": 251
+  },
+  {
+   "id": "qp-red-fil-459",
+   "theme": "films",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "fi-france",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Lino_Ventura",
+     "constat": "Non consulté. Avant le cinéma, il avait été champion d’Europe de lutte gréco-romaine."
+    }
+   ],
+   "rang": 252
+  },
+  {
+   "id": "qp-element-65",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sn-chimie",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Liste_des_éléments_chimiques&oldid=236403091",
+     "constat": "Sélection de la ligne ou notice : element-symbole-atome-65. Solution : Tb."
+    },
+    {
+     "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+     "constat": "Table ou notice de référence associée au résultat."
+    }
+   ],
+   "rang": 253
+  },
+  {
+   "id": "qp-oqh-405-6",
+   "theme": "insolite",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "in-traditions",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://www.japan.travel/en/uk/inspiration/origami-how-to-beginners/",
+     "constat": "L’Office du tourisme distingue la grue, associée à la longévité, et la carpe, associée au courage."
+    }
+   ],
+   "rang": 254
+  },
+  {
+   "id": "qp-whc-1746",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "vf",
+   "categorie": "hg-unesco-nature",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/1746/",
+     "constat": "Fiche UNESCO 1746. Inscription : 2025. Pays : Sierra Leone."
+    }
+   ],
+   "rang": 255
+  },
+  {
+   "id": "qp-palmares-wc-1962",
+   "theme": "sport",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sp-bleus",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=List_of_FIFA_World_Cup_finals&oldid=1378907506",
+     "constat": "Palmarès wc, édition 1962, gagnant : Brésil."
+    }
+   ],
+   "rang": 256
+  },
+  {
+   "id": "qp-whc-454",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "vf",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/454/",
+     "constat": "Fiche UNESCO 454. Inscription : 1988. Pays : Grèce."
+    }
+   ],
+   "rang": 257
+  },
+  {
+   "id": "qp-red-spo-113",
+   "theme": "sport",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sp-divers",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Matt_Biondi",
+     "constat": "Non consulté. Il avait déjà remporté un titre olympique en relais quatre ans plus tôt."
+    }
+   ],
+   "rang": 258
+  },
+  {
+   "id": "qp-red-ser-230",
+   "theme": "series-tv",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "st-tele",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Fort_Boyard_(jeu_t%C3%A9l%C3%A9vis%C3%A9)",
+     "constat": "Non consulté. Le fort, construit au XIXe siècle, n’a jamais servi à sa fonction militaire."
+    }
+   ],
+   "rang": 259
+  },
+  {
+   "id": "qp-red-cul-106",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-mythes",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Midas",
+     "constat": "Non consulté. Il ne s’en délivre qu’en se baignant dans le Pactole, fleuve réputé depuis pour charrier de l’or."
+    }
+   ],
+   "rang": 260
+  },
+  {
+   "id": "qp-oq-23-2",
+   "theme": "films",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "fi-sagas",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://www.007.com/focus-week-world-not-enough-boat-chase/",
+     "constat": "Le site officiel de 007 associe Pierce Brosnan au rôle de Bond dans ce film."
+    }
+   ],
+   "rang": 261
+  },
+  {
+   "id": "qp-nps-voyageurs",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-ameriques",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=List_of_national_parks_of_the_United_States&oldid=1385124391#mwB3w",
+     "constat": "Parc Voyageurs. État confirmé par le NPS : Minnesota."
+    },
+    {
+     "url": "https://www.nps.gov/state/mn/index.htm",
+     "constat": "Parc Voyageurs. État confirmé par le NPS : Minnesota."
+    }
+   ],
+   "rang": 262
+  },
+  {
+   "id": "qp-red-vf-hge-001",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "type": "vf",
+   "categorie": "hg-republiques",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Vatican",
+     "constat": "Non consulté. Avec moins d’un demi-kilomètre carré, l’État de la Cité du Vatican est enclavé dans Rome."
+    }
+   ],
+   "rang": 263
+  },
+  {
+   "id": "qp-red-ser-209",
+   "theme": "series-tv",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "st-epoques",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Cosby_Show",
+     "constat": "Non consulté. Cliff Huxtable est médecin et son épouse Clair est avocate."
+    }
+   ],
+   "rang": 264
+  },
+  {
+   "id": "qp-oqh-59-24",
+   "theme": "films",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "fi-comedies",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://www.openquizzdb.org/",
+     "constat": "Non consulté. Référence indiquée par OpenQuizzDB pour ce fait."
+    }
+   ],
+   "rang": 265
+  },
+  {
+   "id": "qp-oqh-159-20",
+   "theme": "musique",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "mu-chanson",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://www.openquizzdb.org/",
+     "constat": "Non consulté. Référence indiquée par OpenQuizzDB pour ce fait."
+    }
+   ],
+   "rang": 266
+  },
+  {
+   "id": "qp-whc-1386",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "vf",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/1386/",
+     "constat": "Fiche UNESCO 1386. Inscription : 2012. Pays : Palaos."
+    }
+   ],
+   "rang": 267
+  },
+  {
+   "id": "qp-palmares-euro-1978",
+   "theme": "musique",
+   "niveau": 3,
+   "type": "vf",
+   "categorie": "mu-eurovision",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Vainqueurs_du_Concours_Eurovision_de_la_chanson&oldid=240606171",
+     "constat": "Palmarès euro, édition 1978, gagnant : Israël."
+    }
+   ],
+   "rang": 268
+  },
+  {
+   "id": "qp-nobel-lit-1986",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-prix",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/literature/1986/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/lit/1986. ID du lauréat retenu 663. Lauréats de ce prix : 663."
+    }
+   ],
+   "rang": 269
+  },
+  {
+   "id": "qp-whc-1620",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/1620/",
+     "constat": "Fiche UNESCO 1620. Inscription : 2021. Pays : Brésil."
+    }
+   ],
+   "rang": 270
+  },
+  {
+   "id": "qp-red-ins-142",
+   "theme": "insolite",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "in-marques",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Puma_(entreprise)",
+     "constat": "Non consulté. Les deux frères avaient fondé ensemble une fabrique de chaussures dans la ville bavaroise de Herzogenaurach."
+    }
+   ],
+   "rang": 271
+  },
+  {
+   "id": "qp-red-sci-328",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "sn-physique",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lectricit%C3%A9_de_France",
+     "constat": "Non consulté. Elle est née de la nationalisation de plus d’un millier de petites sociétés."
+    }
+   ],
+   "rang": 272
+  },
+  {
+   "id": "qp-red-hge-1248",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-asie",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Suharto",
+     "constat": "Non consulté. Son régime, appelé « l’Ordre nouveau », a pris fin après de grandes manifestations."
+    }
+   ],
+   "rang": 273
+  },
+  {
+   "id": "qp-cog-cheflieu-34",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "hg-departements",
+   "source": "insee-cog",
+   "preuves": [
+    {
+     "url": "https://www.insee.fr/fr/information/8740222",
+     "constat": "CHEFLIEU=34172, LIBELLE commune=Montpellier, DEP=34."
+    }
+   ],
+   "rang": 274
+  },
+  {
+   "id": "qp-red-cul-906",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-langue",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/La_D%C3%A9p%C3%AAche_du_Midi",
+     "constat": "Non consulté. Il est dirigé par la famille Baylet depuis des décennies."
+    }
+   ],
+   "rang": 275
+  },
+  {
+   "id": "qp-red-mus-409",
+   "theme": "musique",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "mu-jazz",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/The_K%C3%B6ln_Concert",
+     "constat": "Non consulté. Il a été joué sur un piano en mauvais état, à la suite d’une erreur d’organisation."
+    }
+   ],
+   "rang": 276
+  },
+  {
+   "id": "qp-whc-546",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "vf",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/546/",
+     "constat": "Fiche UNESCO 546. Inscription : 1993. Pays : Allemagne."
+    }
+   ],
+   "rang": 277
+  },
+  {
+   "id": "qp-culture-giro-1988",
+   "theme": "sport",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sp-velo-palmares",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=List_of_Giro_d%27Italia_general_classification_winners&oldid=1384376746#mwBy4",
+     "constat": "Andrew Hampsten a remporté le classement général du Giro d’Italia en 1988."
+    }
+   ],
+   "rang": 278
+  },
+  {
+   "id": "qp-red-hge-998",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "hg-ameriques",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Chutes_du_Niagara",
+     "constat": "Non consulté. Le fer à cheval canadien est la plus spectaculaire des trois chutes."
+    }
+   ],
+   "rang": 279
+  },
+  {
+   "id": "qp-red-hge-918",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-relief",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Mad%C3%A8re",
+     "constat": "Non consulté. Cristiano Ronaldo y est né."
+    }
+   ],
+   "rang": 280
+  },
+  {
+   "id": "qp-red-fil-067",
+   "theme": "films",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "fi-sf",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Spider-Man",
+     "constat": "Non consulté. Mordu par une araignée, le jeune New-Yorkais Peter Parker devient Spider-Man."
+    }
+   ],
+   "rang": 281
+  },
+  {
+   "id": "qp-red-sci-377",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sn-insectes",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Miel",
+     "constat": "Non consulté. Il produit environ un quart du miel mondial ; une partie est soupçonnée d’être coupée avec du sirop."
+    }
+   ],
+   "rang": 282
+  },
+  {
+   "id": "qp-oqh-145-2",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sn-animaux",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://www.openquizzdb.org/",
+     "constat": "Non consulté. Référence indiquée par OpenQuizzDB pour ce fait."
+    }
+   ],
+   "rang": 283
+  },
+  {
+   "id": "qp-red-fil-238",
+   "theme": "films",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "fi-famille",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Klaus_(film)",
+     "constat": "Non consulté. Ce film espagnol de Netflix a été nommé à l’Oscar du meilleur film d’animation."
+    }
+   ],
+   "rang": 284
+  },
+  {
+   "id": "qp-red-fil-473",
+   "theme": "films",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "fi-france",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Vincent_Cassel",
+     "constat": "Non consulté. Ce rôle lui a valu le César du meilleur acteur en 2009."
+    }
+   ],
+   "rang": 285
+  },
+  {
+   "id": "qp-whc-1372",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/1372/",
+     "constat": "Fiche UNESCO 1372. Inscription : 2011. Pays : Iran."
+    }
+   ],
+   "rang": 286
+  },
+  {
+   "id": "qp-red-spo-197",
+   "theme": "sport",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sp-tennis",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7oise_D%C3%BCrr",
+     "constat": "Non consulté. Elle a aussi remporté de nombreux titres en double."
+    }
+   ],
+   "rang": 287
+  },
+  {
+   "id": "qp-cog-cheflieu-89",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-departements",
+   "source": "insee-cog",
+   "preuves": [
+    {
+     "url": "https://www.insee.fr/fr/information/8740222",
+     "constat": "CHEFLIEU=89024, LIBELLE commune=Auxerre, DEP=89."
+    }
+   ],
+   "rang": 288
+  },
+  {
+   "id": "qp-red-sci-645",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sn-techniques",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/John_Logie_Baird",
+     "constat": "Non consulté. Il utilisait un disque rotatif perforé."
+    }
+   ],
+   "rang": 289
+  },
+  {
+   "id": "qp-red-fil-060",
+   "theme": "films",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "fi-sf",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/2001_%3A_L'Odyss%C3%A9e_de_l'espace",
+     "constat": "Non consulté. HAL 9000, l’ordinateur du vaisseau Discovery One, refuse d’obéir à l’astronaute Dave Bowman."
+    }
+   ],
+   "rang": 290
+  },
+  {
+   "id": "qp-oq-375-4",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sn-chimie",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+     "constat": "Le tableau IUPAC donne B pour le bore, Br pour le brome, Bi pour le bismuth et Be pour le béryllium."
+    }
+   ],
+   "rang": 291
+  },
+  {
+   "id": "qp-culture-tour-1904",
+   "theme": "sport",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sp-velo-palmares",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Palmar%C3%A8s_du_Tour_de_France&oldid=242317816#mwZw",
+     "constat": "Henri Cornet a remporté le classement général du Tour de France en 1904."
+    }
+   ],
+   "rang": 292
+  },
+  {
+   "id": "qp-red-spo-213",
+   "theme": "sport",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "sp-rugby",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Antoine_Dupont",
+     "constat": "Non consulté. Il a aussi été champion olympique de rugby à sept à Paris, en 2024."
+    }
+   ],
+   "rang": 293
+  },
+  {
+   "id": "qp-red-cul-223",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-peinture",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Saint_Jean-Baptiste_(L%C3%A9onard_de_Vinci)",
+     "constat": "Non consulté. Ce tableau du Louvre, peint vers 1513, est l’une de ses dernières œuvres."
+    }
+   ],
+   "rang": 294
+  },
+  {
+   "id": "qp-red-hge-724",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "hg-guerres",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Organisation_du_trait%C3%A9_de_l%E2%80%99Atlantique_nord",
+     "constat": "Non consulté. Son siège se trouve aujourd’hui à Bruxelles."
+    }
+   ],
+   "rang": 295
+  },
+  {
+   "id": "qp-red-sci-249",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sn-mer",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Globic%C3%A9phale",
+     "constat": "Non consulté. Très liés entre eux, les membres d’un groupe suivent parfois un individu malade jusqu’à la côte."
+    }
+   ],
+   "rang": 296
+  },
+  {
+   "id": "qp-red-fil-038",
+   "theme": "films",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "fi-comedies",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Trois_hommes_et_un_couffin",
+     "constat": "Non consulté. Le succès du film a donné lieu à un remake américain, Trois hommes et un bébé, en 1987."
+    }
+   ],
+   "rang": 297
+  },
+  {
+   "id": "qp-red-cul-095",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-cuisine",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8me_br%C3%BBl%C3%A9e",
+     "constat": "Non consulté. On caramélise le sucre au chalumeau ou sous le gril juste avant de servir."
+    }
+   ],
+   "rang": 298
+  },
+  {
+   "id": "qp-red-spo-192",
+   "theme": "sport",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sp-tennis",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Set_(tennis)",
+     "constat": "Non consulté. Un match peut donc durer cinq sets ; chez les femmes, deux sets gagnants suffisent."
+    }
+   ],
+   "rang": 299
+  },
+  {
+   "id": "qp-ich-1207",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "cg-mode",
+   "source": "unesco-ich",
+   "preuves": [
+    {
+     "url": "https://ich.unesco.org/fr/RL/01207",
+     "constat": "UNESCO 1207, 2018 : Les savoir-faire liés au parfum en Pays de Grasse : la culture de la plante à parfum, la connaissance des matières premières naturelles et leur transformation, l'art de composer le parfum."
+    }
+   ],
+   "rang": 300
+  },
+  {
+   "id": "qp-red-vf-sci-032",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "vf",
+   "categorie": "sn-animaux",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Ornithorynque",
+     "constat": "Non consulté. Situé sur ses pattes arrière, il injecte un venin très douloureux."
+    }
+   ],
+   "rang": 301
+  },
+  {
+   "id": "qp-red-spo-424",
+   "theme": "sport",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "sp-combat",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Boxe_tha%C3%AFe",
+     "constat": "Non consulté. Il est surnommé « l’art des huit membres »."
+    }
+   ],
+   "rang": 302
+  },
+  {
+   "id": "qp-element-80",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "type": "vf",
+   "categorie": "sn-chimie",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Liste_des_éléments_chimiques&oldid=236403091",
+     "constat": "Sélection de la ligne ou notice : element-symbole-atome-80. Valeur attestée : Hg."
+    },
+    {
+     "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+     "constat": "Table ou notice de référence associée au résultat."
+    }
+   ],
+   "rang": 303
+  },
+  {
+   "id": "qp-red-fil-055",
+   "theme": "films",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "fi-sagas",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Harry_Potter_et_le_Prisonnier_d'Azkaban_(film)",
+     "constat": "Non consulté. Le Mexicain Alfonso Cuarón a succédé à Chris Columbus pour le troisième film de la saga."
+    }
+   ],
+   "rang": 304
+  },
+  {
+   "id": "qp-nobel-pea-1927",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-nobel",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/peace/1927/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/pea/1927. ID du lauréat retenu 492. Lauréats de ce prix : 492, 493."
+    }
+   ],
+   "rang": 305
+  },
+  {
+   "id": "qp-red-cul-549",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-jeux",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Doom_(jeu_vid%C3%A9o,_1993)",
+     "constat": "Non consulté. Il a été porté sur des appareils improbables, des calculatrices aux tests de grossesse."
+    }
+   ],
+   "rang": 306
+  },
+  {
+   "id": "qp-culture-palme-1962",
+   "theme": "films",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "fi-cesar-cannes",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Palme_d%27or&oldid=240584259#mwA_E",
+     "constat": "« La Parole donnée » a remporté la Palme d’or à Cannes en 1962."
+    }
+   ],
+   "rang": 307
+  },
+  {
+   "id": "qp-whc-181",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/181/",
+     "constat": "Fiche UNESCO 181. Inscription : 1982. Pays : Australie."
+    }
+   ],
+   "rang": 308
+  },
+  {
+   "id": "qp-red-spo-427",
+   "theme": "sport",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sp-combat",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/A%C3%AFkido",
+     "constat": "Non consulté. Il ne comporte pas de compétition officielle."
+    }
+   ],
+   "rang": 309
+  },
+  {
+   "id": "qp-red-mus-297",
+   "theme": "musique",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "mu-groove",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Bee_Gees",
+     "constat": "Non consulté. Barry, Robin et Maurice Gibb étaient célèbres pour leurs voix aiguës en falsetto."
+    }
+   ],
+   "rang": 310
+  },
+  {
+   "id": "qp-litt-8f3e79d7574e",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-livres",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Les_cent_livres_du_siècle&oldid=228224410",
+     "constat": "Sélection de la ligne ou notice : livre-auteur-8f3e79d7574e19b4. Solution : Francis Scott Fitzgerald."
+    }
+   ],
+   "rang": 311
+  },
+  {
+   "id": "qp-red-hge-925",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-relief",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Hiva_Oa",
+     "constat": "Non consulté. Jacques Brel est enterré dans le même cimetière."
+    }
+   ],
+   "rang": 312
+  },
+  {
+   "id": "qp-red-cul-430",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-cuisine",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Quetsche",
+     "constat": "Non consulté. Elle sert aux tartes et à une eau-de-vie, tandis que la mirabelle est jaune."
+    }
+   ],
+   "rang": 313
+  },
+  {
+   "id": "qp-whc-143",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/143/",
+     "constat": "Fiche UNESCO 143. Inscription : 1981. Pays : Pakistan."
+    }
+   ],
+   "rang": 314
+  },
+  {
+   "id": "qp-red-mus-359",
+   "theme": "musique",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "mu-classique",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Maria_Callas",
+     "constat": "Non consulté. Née à New York, elle a fait carrière en Italie et à Paris."
+    }
+   ],
+   "rang": 315
+  },
+  {
+   "id": "qp-red-mus-383",
+   "theme": "musique",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "mu-classique",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Richard_Strauss",
+     "constat": "Non consulté. Il ne faut pas le confondre avec les Strauss viennois, rois de la valse."
+    }
+   ],
+   "rang": 316
+  },
+  {
+   "id": "qp-red-cul-802",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "cg-douceurs",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/B%C3%BBche_de_No%C3%ABl",
+     "constat": "Non consulté. Il rappelle la grosse bûche qu’on faisait brûler dans l’âtre pendant les fêtes."
+    }
+   ],
+   "rang": 317
+  },
+  {
+   "id": "qp-red-mus-164",
+   "theme": "musique",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "mu-scene",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/The_Greatest_Showman",
+     "constat": "Non consulté. La chanson « This Is Me » a été nommée à l’Oscar de la meilleure chanson."
+    }
+   ],
+   "rang": 318
+  },
+  {
+   "id": "qp-goncourt100-2008",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-prix",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Prix_Goncourt_des_lycéens&oldid=241702312",
+     "constat": "Sélection de la ligne ou notice : palmares-goncourt100-2008. Solution : Un brillant avenir."
+    }
+   ],
+   "rang": 319
+  },
+  {
+   "id": "qp-red-ser-095",
+   "theme": "series-tv",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "st-epoques",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/MacGyver",
+     "constat": "Non consulté. Richard Dean Anderson incarne MacGyver de 1985 à 1992."
+    }
+   ],
+   "rang": 320
+  },
+  {
+   "id": "qp-red-sci-482",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sn-compagnie",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Berger_belge",
+     "constat": "Non consulté. Il porte le nom de la ville de Malines."
+    }
+   ],
+   "rang": 321
+  },
+  {
+   "id": "qp-red-hge-538",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-relief",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Pont_Saint-Ange",
+     "constat": "Non consulté. Le mausolée transformé en forteresse, le château Saint-Ange, a servi de refuge aux papes."
+    }
+   ],
+   "rang": 322
+  },
+  {
+   "id": "qp-palmares-drama-1978",
+   "theme": "series-tv",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "st-palmares",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=Primetime_Emmy_Award_for_Outstanding_Drama_Series&oldid=1388044668",
+     "constat": "Palmarès secondaire concordant pour le gagnant et les trois nominations."
+    },
+    {
+     "url": "https://www.televisionacademy.com/awards/nominees-winners/1978/outstanding-drama-series",
+     "constat": "Palmarès drama, édition 1978, gagnant : The Rockford Files."
+    }
+   ],
+   "rang": 323
+  },
+  {
+   "id": "qp-palmares-osc-75",
+   "theme": "films",
+   "niveau": 2,
+   "type": "vf",
+   "categorie": "fi-oscars",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Oscar_du_meilleur_film&oldid=241778697",
+     "constat": "Palmarès osc, édition 75, gagnant : Chicago."
+    }
+   ],
+   "rang": 324
+  },
+  {
+   "id": "qp-red-hge-665",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "hg-revolution",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Waterloo",
+     "constat": "Non consulté. Il y a affronté les armées de Wellington et de Blücher."
+    }
+   ],
+   "rang": 325
+  },
+  {
+   "id": "qp-red-hge-1115",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "hg-afrique-oceanie",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Nigeria",
+     "constat": "Non consulté. Il compte plus de 200 millions d’habitants."
+    }
+   ],
+   "rang": 326
+  },
+  {
+   "id": "qp-red-spo-434",
+   "theme": "sport",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sp-combat",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Ciryl_Gane",
+     "constat": "Non consulté. Il a d’abord été champion dans une autre discipline de combat."
+    }
+   ],
+   "rang": 327
+  },
+  {
+   "id": "qp-red-fil-155",
+   "theme": "films",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "fi-sagas",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ration_Tonnerre_(film)",
+     "constat": "Non consulté. Le méchant Emilio Largo, numéro 2 du SPECTRE, y vole deux bombes atomiques."
+    }
+   ],
+   "rang": 328
+  },
+  {
+   "id": "qp-red-sci-113",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sn-animaux",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Koala",
+     "constat": "Non consulté. Son alimentation, très pauvre en énergie, l’oblige à économiser ses forces."
+    }
+   ],
+   "rang": 329
+  },
+  {
+   "id": "qp-oqh-41-27",
+   "theme": "series-tv",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "st-imaginaire",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://www.openquizzdb.org/",
+     "constat": "Non consulté. Référence indiquée par OpenQuizzDB pour ce fait."
+    }
+   ],
+   "rang": 330
+  },
+  {
+   "id": "qp-whc-710",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "vf",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/710/",
+     "constat": "Fiche UNESCO 710. Inscription : 1994. Pays : Géorgie."
+    }
+   ],
+   "rang": 331
+  },
+  {
+   "id": "qp-whc-982",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "vf",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/982/",
+     "constat": "Fiche UNESCO 982. Inscription : 2000. Pays : Russie."
+    }
+   ],
+   "rang": 332
+  },
+  {
+   "id": "qp-red-cul-115",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-mythes",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Cassandre",
+     "constat": "Non consulté. Apollon lui avait accordé ce don, puis l’avait maudite pour s’être refusée à lui."
+    }
+   ],
+   "rang": 333
+  },
+  {
+   "id": "qp-red-hge-447",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-france",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Maryse_Cond%C3%A9",
+     "constat": "Non consulté. Ce prix de la Nouvelle Académie a été décerné l’année où le Nobel de littérature fut reporté."
+    }
+   ],
+   "rang": 334
+  },
+  {
+   "id": "qp-red-mus-123",
+   "theme": "musique",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "mu-pop-rock",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Fleetwood_Mac",
+     "constat": "Non consulté. Il a été enregistré alors que les couples du groupe se séparaient, ce qui a nourri ses chansons."
+    }
+   ],
+   "rang": 335
+  },
+  {
+   "id": "qp-litt-6f68e21c13c4",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-livres",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Les_100_meilleurs_livres_de_tous_les_temps_selon_le_Cercle_norvégien_du_livre&oldid=239725257",
+     "constat": "Sélection de la ligne ou notice : livre-auteur-6f68e21c13c4dd6e. Solution : Léon Tolstoï."
+    }
+   ],
+   "rang": 336
+  },
+  {
+   "id": "qp-red-cul-473",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "cg-mode",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Semaine_de_la_mode_de_Paris",
+     "constat": "Non consulté. Ce rendez-vous existe aussi à New York, Londres et dans une grande ville italienne."
+    }
+   ],
+   "rang": 337
+  },
+  {
+   "id": "qp-whc-543",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/543/",
+     "constat": "Fiche UNESCO 543. Inscription : 1990. Pays : Ouzbékistan."
+    }
+   ],
+   "rang": 338
+  },
+  {
+   "id": "qp-element-72",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sn-chimie",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Liste_des_éléments_chimiques&oldid=236403091",
+     "constat": "Sélection de la ligne ou notice : element-symbole-atome-72. Solution : Hafnium."
+    },
+    {
+     "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+     "constat": "Table ou notice de référence associée au résultat."
+    }
+   ],
+   "rang": 339
+  },
+  {
+   "id": "qp-red-hge-023",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-republiques",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Versailles",
+     "constat": "Non consulté. Le traité est signé dans la galerie des Glaces ; l’armistice de 1918, lui, avait été signé à Rethondes."
+    }
+   ],
+   "rang": 340
+  },
+  {
+   "id": "qp-oqh-120-13",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-egypte",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://www.openquizzdb.org/",
+     "constat": "Non consulté. Référence indiquée par OpenQuizzDB pour ce fait."
+    }
+   ],
+   "rang": 341
+  },
+  {
+   "id": "qp-red-fil-514",
+   "theme": "films",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "fi-coulisses",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9line_Sciamma",
+     "constat": "Non consulté. Le film a reçu le prix du scénario à Cannes en 2019."
+    }
+   ],
+   "rang": 342
+  },
+  {
+   "id": "qp-red-spo-416",
+   "theme": "sport",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "sp-combat",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Judo",
+     "constat": "Non consulté. Il a été créé en 1882 par un professeur d’éducation physique."
+    }
+   ],
+   "rang": 343
+  },
+  {
+   "id": "qp-red-ins-082",
+   "theme": "insolite",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "in-corps",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Arachnophobie",
+     "constat": "Non consulté. L’agoraphobie concerne les espaces publics, la claustrophobie les lieux clos et l’acrophobie les hauteurs."
+    }
+   ],
+   "rang": 344
+  },
+  {
+   "id": "qp-palmares-eurofoot-2008",
+   "theme": "sport",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sp-bleus",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=List_of_UEFA_European_Championship_finals&oldid=1383464417",
+     "constat": "Palmarès eurofoot, édition 2008, gagnant : Espagne."
+    }
+   ],
+   "rang": 345
+  },
+  {
+   "id": "qp-red-ins-350",
+   "theme": "insolite",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "in-lieux",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Pau-brasil",
+     "constat": "Non consulté. Ce bois tinctorial était exporté vers l’Europe pour teindre les tissus."
+    }
+   ],
+   "rang": 346
+  },
+  {
+   "id": "qp-red-ser-450",
+   "theme": "series-tv",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "st-europe",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Killing_Eve",
+     "constat": "Non consulté. Elle est jouée par Jodie Comer, face à Sandra Oh."
+    }
+   ],
+   "rang": 347
+  },
+  {
+   "id": "qp-red-mus-282",
+   "theme": "musique",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "mu-chanson",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Christophe_(chanteur)",
+     "constat": "Non consulté. Ce tube a été écrit, selon la légende, en quelques minutes."
+    }
+   ],
+   "rang": 348
+  },
+  {
+   "id": "qp-red-hge-175",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "hg-monde",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Marco_Polo",
+     "constat": "Non consulté. Son récit, Le Devisement du monde, est dicté vers 1298."
+    }
+   ],
+   "rang": 349
+  },
+  {
+   "id": "qp-red-cul-569",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-livres",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/%C3%87a_(roman)",
+     "constat": "Non consulté. Bill, Ben, Beverly, Richie, Eddie, Mike et Stan se retrouvent unis par leur statut de souffre-douleur."
+    }
+   ],
+   "rang": 350
+  },
+  {
+   "id": "qp-oqh-41-28",
+   "theme": "series-tv",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "st-imaginaire",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://www.openquizzdb.org/",
+     "constat": "Non consulté. Référence indiquée par OpenQuizzDB pour ce fait."
+    }
+   ],
+   "rang": 351
+  },
+  {
+   "id": "qp-red-sci-282",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sn-animaux",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Manchot_%C3%A0_jugulaire",
+     "constat": "Non consulté. Ce trait lui donne l’air de porter un casque attaché sous le menton."
+    }
+   ],
+   "rang": 352
+  },
+  {
+   "id": "qp-red-spo-074",
+   "theme": "sport",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sp-foot",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Coup_du_chapeau",
+     "constat": "Non consulté. L’expression vient du cricket, où l’on offrait un chapeau au lanceur qui éliminait trois batteurs de suite."
+    }
+   ],
+   "rang": 353
+  },
+  {
+   "id": "qp-met-art-266121",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-met",
+   "source": "met-openaccess",
+   "preuves": [
+    {
+     "url": "https://www.metmuseum.org/art/collection/search/266121",
+     "constat": "Sélection de la ligne ou notice : met-artiste-oeuvre-266121. Solution : John Beasley Greene."
+    }
+   ],
+   "rang": 354
+  },
+  {
+   "id": "qp-palmares-osc-5",
+   "theme": "films",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "fi-oscars",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Oscar_du_meilleur_film&oldid=241778697",
+     "constat": "Palmarès osc, édition 5, gagnant : Grand Hotel."
+    }
+   ],
+   "rang": 355
+  },
+  {
+   "id": "qp-oqh-136-1",
+   "theme": "musique",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "mu-pop-rock",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://www.openquizzdb.org/",
+     "constat": "Non consulté. Référence indiquée par OpenQuizzDB pour ce fait."
+    }
+   ],
+   "rang": 356
+  },
+  {
+   "id": "qp-whc-707",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/707/",
+     "constat": "Fiche UNESCO 707. Inscription : 1994. Pays : Chine."
+    }
+   ],
+   "rang": 357
+  },
+  {
+   "id": "qp-litt-21a8abb6d3e2",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-livres",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Les_cent_livres_du_siècle&oldid=228224410",
+     "constat": "Sélection de la ligne ou notice : livre-auteur-21a8abb6d3e2c798. Solution : J. R. R. Tolkien."
+    }
+   ],
+   "rang": 358
+  },
+  {
+   "id": "qp-red-cul-303",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-theatre",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Paul_Val%C3%A9ry",
+     "constat": "Non consulté. Il repose justement dans ce cimetière qui domine la Méditerranée."
+    }
+   ],
+   "rang": 359
+  },
+  {
+   "id": "qp-whc-1537",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/1537/",
+     "constat": "Fiche UNESCO 1537. Inscription : 2018. Pays : Oman."
+    }
+   ],
+   "rang": 360
+  },
+  {
+   "id": "qp-whc-159",
+   "theme": "histoire-geo",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "hg-unesco-nature",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/159/",
+     "constat": "Fiche UNESCO 159. Inscription : 1981. Pays : Panama."
+    }
+   ],
+   "rang": 361
+  },
+  {
+   "id": "qp-red-cul-003",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "cg-bd",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Lucky_Luke",
+     "constat": "Non consulté. Créé par Morris en 1946, Lucky Luke parcourt l’Ouest sur son cheval Jolly Jumper."
+    }
+   ],
+   "rang": 362
+  },
+  {
+   "id": "qp-red-hge-368",
+   "theme": "histoire-geo",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "hg-grece-rome",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Forum_Romanum",
+     "constat": "Non consulté. On y trouvait temples, tribunes et basiliques ; c’était le centre politique et commercial de la ville."
+    }
+   ],
+   "rang": 363
+  },
+  {
+   "id": "qp-red-ins-337",
+   "theme": "insolite",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "in-lieux",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Costa_Rica",
+     "constat": "Non consulté. Les Espagnols pensaient y trouver beaucoup d’or."
+    }
+   ],
+   "rang": 364
+  },
+  {
+   "id": "qp-red-spo-286",
+   "theme": "sport",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sp-velo",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Julian_Alaphilippe",
+     "constat": "Non consulté. Il a finalement terminé cinquième de l’épreuve."
+    }
+   ],
+   "rang": 365
+  },
+  {
+   "id": "qp-red-cul-141",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "cg-livres",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/De_la_Terre_%C3%A0_la_Lune",
+     "constat": "Non consulté. Le canon est installé en Floride, non loin de l’actuel centre spatial de Cap Canaveral."
+    }
+   ],
+   "rang": 366
+  },
+  {
+   "id": "qp-red-sci-138",
+   "theme": "sciences-nature",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "sn-espace",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Neptune_(plan%C3%A8te)",
+     "constat": "Non consulté. Découverte en 1846 grâce aux calculs d’Urbain Le Verrier, elle met 165 ans à faire le tour du Soleil."
+    }
+   ],
+   "rang": 367
+  },
+  {
+   "id": "qp-oqh-219-27",
+   "theme": "insolite",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "in-mots",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://www.openquizzdb.org/",
+     "constat": "Non consulté. Référence indiquée par OpenQuizzDB pour ce fait."
+    }
+   ],
+   "rang": 368
+  },
+  {
+   "id": "qp-whc-1334",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "vf",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/1334/",
+     "constat": "Fiche UNESCO 1334. Inscription : 2011. Pays : Chine."
+    }
+   ],
+   "rang": 369
+  },
+  {
+   "id": "qp-red-vf-ins-031",
+   "theme": "insolite",
+   "niveau": 3,
+   "type": "vf",
+   "categorie": "in-animaux",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Chaton",
+     "constat": "Non consulté. Ses yeux s’ouvrent généralement entre 7 et 10 jours après la naissance."
+    }
+   ],
+   "rang": 370
+  },
+  {
+   "id": "qp-litt-7884318792ba",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "cg-livres",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Les_100_meilleurs_livres_de_tous_les_temps_selon_le_Cercle_norvégien_du_livre&oldid=239725257",
+     "constat": "Sélection de la ligne ou notice : livre-auteur-7884318792babbfd. Solution : Stendhal."
+    }
+   ],
+   "rang": 371
+  },
+  {
+   "id": "qp-red-vf-ser-004",
+   "theme": "series-tv",
+   "niveau": 1,
+   "type": "vf",
+   "categorie": "st-enquetes",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Kaamelott",
+     "constat": "Non consulté. Créée par Alexandre Astier, elle revisite avec humour les chevaliers de la Table ronde."
+    }
+   ],
+   "rang": 372
+  },
+  {
+   "id": "qp-red-vf-spo-014",
+   "theme": "sport",
+   "niveau": 1,
+   "type": "vf",
+   "categorie": "sp-velo",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Maillot_jaune",
+     "constat": "Non consulté. La couleur rappellerait celle du papier du journal L’Auto, organisateur de la course."
+    }
+   ],
+   "rang": 373
+  },
+  {
+   "id": "qp-met-art-437344",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-met",
+   "source": "met-openaccess",
+   "preuves": [
+    {
+     "url": "https://www.metmuseum.org/art/collection/search/437344",
+     "constat": "Sélection de la ligne ou notice : met-artiste-oeuvre-437344. Solution : Pierre Puvis de Chavannes."
+    }
+   ],
+   "rang": 374
+  },
+  {
+   "id": "qp-red-hge-743",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-guerres",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Julius_et_Ethel_Rosenberg",
+     "constat": "Non consulté. Ils étaient accusés d’avoir transmis des secrets sur la bombe atomique."
+    }
+   ],
+   "rang": 375
+  },
+  {
+   "id": "qp-culture-cesar-2006",
+   "theme": "films",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "fi-cesar-cannes",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=C%C3%A9sar_du_meilleur_film&oldid=241940597#mwBHw",
+     "constat": "« De battre mon cœur s'est arrêté » a remporté le César du meilleur film en 2006."
+    }
+   ],
+   "rang": 376
+  },
+  {
+   "id": "qp-red-cul-536",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-jeux",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Ubisoft",
+     "constat": "Non consulté. Les frères Guillemot sont originaires de Carentoir, dans le Morbihan."
+    }
+   ],
+   "rang": 377
+  },
+  {
+   "id": "qp-red-fil-242",
+   "theme": "films",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "fi-famille",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/No%C3%ABl_blanc",
+     "constat": "Non consulté. Premier film sorti en VistaVision, il a été le plus gros succès de l’année aux États-Unis."
+    }
+   ],
+   "rang": 378
+  },
+  {
+   "id": "qp-met-art-39936",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-met",
+   "source": "met-openaccess",
+   "preuves": [
+    {
+     "url": "https://www.metmuseum.org/art/collection/search/39936",
+     "constat": "Sélection de la ligne ou notice : met-artiste-oeuvre-39936. Solution : Emperor Huizong."
+    }
+   ],
+   "rang": 379
+  },
+  {
+   "id": "qp-palmares-osc-9",
+   "theme": "films",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "fi-oscars",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Oscar_du_meilleur_film&oldid=241778697",
+     "constat": "Palmarès osc, édition 9, gagnant : Le Grand Ziegfeld."
+    }
+   ],
+   "rang": 380
+  },
+  {
+   "id": "qp-red-fil-045",
+   "theme": "films",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "fi-sagas",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Poudlard",
+     "constat": "Non consulté. Le Choixpeau hésite à l’envoyer à Serpentard, mais Harry est finalement réparti à Gryffondor."
+    }
+   ],
+   "rang": 381
+  },
+  {
+   "id": "qp-met-art-436964",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "cg-met",
+   "source": "met-openaccess",
+   "preuves": [
+    {
+     "url": "https://www.metmuseum.org/art/collection/search/436964",
+     "constat": "Sélection de la ligne ou notice : met-artiste-oeuvre-436964. Solution : Edouard Manet."
+    }
+   ],
+   "rang": 382
+  },
+  {
+   "id": "qp-red-cul-440",
+   "theme": "culture-generale",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "cg-fetes",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Rudolph_le_renne_au_nez_rouge",
+     "constat": "Non consulté. Ce personnage a été inventé en 1939 pour un livret publicitaire d’un grand magasin américain."
+    }
+   ],
+   "rang": 383
+  },
+  {
+   "id": "qp-red-ins-011",
+   "theme": "insolite",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "in-mots",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wiktionary.org/wiki/ramener_sa_fraise",
+     "constat": "Non consulté. « Ramener sa fraise » est une expression familière qui signifie intervenir mal à propos."
+    }
+   ],
+   "rang": 384
+  },
+  {
+   "id": "qp-red-sci-040",
+   "theme": "sciences-nature",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sn-espace",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Olympus_Mons",
+     "constat": "Non consulté. Olympus Mons s’élève à plus de 20 km au-dessus des plaines martiennes."
+    }
+   ],
+   "rang": 385
+  },
+  {
+   "id": "qp-ig-pizza",
+   "theme": "insolite",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "in-traditions",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=List_of_Ig_Nobel_Prize_winners&oldid=1391367583#2025",
+     "constat": "Le prix de nutrition a distingué une étude sur les préférences des lézards entre différentes pizzas."
+    },
+    {
+     "url": "https://improbable.com/ig/winners/#ig2025",
+     "constat": "Le prix de nutrition a distingué une étude sur les préférences des lézards entre différentes pizzas."
+    }
+   ],
+   "rang": 386
+  },
+  {
+   "id": "qp-litt-453968337f56",
+   "theme": "culture-generale",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "cg-livres",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Les_100_meilleurs_livres_de_tous_les_temps_selon_le_Cercle_norvégien_du_livre&oldid=239725257",
+     "constat": "Sélection de la ligne ou notice : livre-auteur-453968337f56ec5c. Solution : Walt Whitman."
+    }
+   ],
+   "rang": 387
+  },
+  {
+   "id": "qp-nobel-phy-1982",
+   "theme": "sciences-nature",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "sn-nobel",
+   "source": "nobel",
+   "preuves": [
+    {
+     "url": "https://www.nobelprize.org/prizes/physics/1982/summary/",
+     "constat": "API https://api.nobelprize.org/2/nobelPrize/phy/1982. ID du lauréat retenu 121. Lauréats de ce prix : 121."
+    }
+   ],
+   "rang": 388
+  },
+  {
+   "id": "qp-cog-region-2b",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "vf",
+   "categorie": "hg-departements",
+   "source": "insee-cog",
+   "preuves": [
+    {
+     "url": "https://www.insee.fr/fr/information/8740222",
+     "constat": "DEP=2B est rattaché à REG=94, libellé Corse."
+    }
+   ],
+   "rang": 389
+  },
+  {
+   "id": "qp-red-cul-665",
+   "theme": "culture-generale",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "cg-mythes",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9div%C3%A8re",
+     "constat": "Non consulté. Il hésite deux fois avant d’obéir ; une main sort alors de l’eau pour saisir l’épée."
+    }
+   ],
+   "rang": 390
+  },
+  {
+   "id": "qp-red-ins-329",
+   "theme": "insolite",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "in-records",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Lapidaire",
+     "constat": "Non consulté. Dans le Jura, le village de Septmoncel a été un haut lieu de ce métier."
+    }
+   ],
+   "rang": 391
+  },
+  {
+   "id": "qp-red-hge-302",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-monde",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9-Robert_Cavelier_de_La_Salle",
+     "constat": "Non consulté. Il prend possession du bassin du fleuve au nom de Louis XIV et le baptise Louisiane."
+    }
+   ],
+   "rang": 392
+  },
+  {
+   "id": "qp-culture-chanson-2010",
+   "theme": "musique",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "mu-chanson",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Victoire_de_la_chanson_originale&oldid=233280562#mwAQQ",
+     "constat": "« Comme des enfants » a remporté la Victoire de la chanson originale en 2010."
+    }
+   ],
+   "rang": 393
+  },
+  {
+   "id": "qp-red-ser-300",
+   "theme": "series-tv",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "st-drames",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/The_Last_Kingdom",
+     "constat": "Non consulté. Elle adapte les romans historiques de Bernard Cornwell."
+    }
+   ],
+   "rang": 394
+  },
+  {
+   "id": "qp-oqh-246-14",
+   "theme": "insolite",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "in-superstitions",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://www.bnf.fr/sites/default/files/2026-04/Cartes-imaginaires_Mode-emploi-Livret-visite._College.pdf#page=1",
+     "constat": "Le livret de la BnF rattache le mythe de l’Atlantide aux deux dialogues."
+    }
+   ],
+   "rang": 395
+  },
+  {
+   "id": "qp-oqh-3-23",
+   "theme": "films",
+   "niveau": 2,
+   "type": "qcm",
+   "categorie": "fi-sagas",
+   "source": "openquizzdb",
+   "preuves": [
+    {
+     "url": "https://www.openquizzdb.org/",
+     "constat": "Non consulté. Référence indiquée par OpenQuizzDB pour ce fait."
+    }
+   ],
+   "rang": 396
+  },
+  {
+   "id": "qp-red-spo-259",
+   "theme": "sport",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "sp-foot",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Club_Atl%C3%A9tico_River_Plate",
+     "constat": "Non consulté. Ses joueurs sont surnommés « los Millonarios »."
+    }
+   ],
+   "rang": 397
+  },
+  {
+   "id": "qp-red-ins-002",
+   "theme": "insolite",
+   "niveau": 1,
+   "type": "qcm",
+   "categorie": "in-mots",
+   "source": "quiz-party",
+   "preuves": [
+    {
+     "url": "https://fr.wiktionary.org/wiki/cafard",
+     "constat": "Non consulté. Baudelaire a contribué à populariser ce sens du mot « cafard » au XIXe siècle."
+    }
+   ],
+   "rang": 398
+  },
+  {
+   "id": "qp-whc-211",
+   "theme": "histoire-geo",
+   "niveau": 3,
+   "type": "qcm",
+   "categorie": "hg-unesco",
+   "source": "unesco-whc",
+   "preuves": [
+    {
+     "url": "https://whc.unesco.org/fr/list/211/",
+     "constat": "Fiche UNESCO 211. Inscription : 2002. Pays : Afghanistan."
+    }
+   ],
+   "rang": 399
+  },
+  {
+   "id": "qp-culture-chanson-1994",
+   "theme": "musique",
+   "niveau": 1,
+   "type": "vf",
+   "categorie": "mu-chanson",
+   "source": "wikipedia",
+   "preuves": [
+    {
+     "url": "https://fr.wikipedia.org/w/index.php?title=Victoire_de_la_chanson_originale&oldid=233280562#mwUQ",
+     "constat": "« Foule sentimentale » a remporté la Victoire de la chanson originale en 1994."
+    }
+   ],
+   "rang": 400
+  }
+ ]
+}

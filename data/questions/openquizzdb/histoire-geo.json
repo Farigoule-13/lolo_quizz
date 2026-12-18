@@ -1,0 +1,2299 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "openquizzdb-histoire-geo",
+    "nom": "histoire-geo",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC-BY-SA-4.0",
+    "attribution": "OpenQuizzDB (Philippe Bresoux), questions adaptées pour Quiz Party. OpenQuizzDB, Philippe Bresoux. Texte adapté. https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://www.openquizzdb.org/",
+    "importeLe": "2026-12-14"
+  },
+  "questions": [
+    {
+      "id": "qp-oq-518-3",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Histoire de France",
+      "explication": "Jeanne d’Arc a séjourné à Orléans lors du siège de 1429, levé au mois de mai.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-518:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Au siège de quelle ville Jeanne d’Arc a-t-elle participé en 1429 ?",
+      "choix": [
+        "Angers",
+        "Orléans",
+        "Tours",
+        "Le Mans"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oq-421-4",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Géographie mondiale",
+      "explication": "Tokyo se trouve dans la région du Kantō, sur l’île de Honshū.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-421:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Sur quelle île, la plus grande du Japon, se situe Tokyo ?",
+      "choix": [
+        "Shikoku",
+        "Hokkaidō",
+        "Honshū",
+        "Kyūshū"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oq-421-2-vf",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Géographie mondiale",
+      "explication": "Tokyo est la capitale japonaise. La ville appartient à la région du Kantō.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-421:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "affirmation": "Tokyo est la capitale du Japon.",
+      "solution": true
+    },
+    {
+      "id": "qp-oq-634-2-vf",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Géographie mondiale",
+      "explication": "Les moaï font partie du patrimoine de Rapa Nui, autre nom de l’île de Pâques.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-634:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "affirmation": "Les statues de pierre appelées moaï sont associées à l’île de Pâques.",
+      "solution": true
+    },
+    {
+      "id": "qp-oq-518-1",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "sousTheme": "Histoire de France",
+      "niveau": 2,
+      "question": "Quelle ville française a accueilli la cour des papes au XIVe siècle ?",
+      "choix": [
+        "Tours",
+        "Avignon",
+        "Metz",
+        "Nantes"
+      ],
+      "solution": 1,
+      "explication": "Au XIVe siècle, Avignon est devenue le siège de la papauté et s’est dotée du Palais des papes.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-518:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-120-3",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Égypte ancienne",
+      "explication": "C'est une dessiccation naturelle dans une grotte sépulcrale qui est à l'origine de la plus ancienne momie attestée : la momie de Fallon.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-120:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Comment appelle-t-on un corps préservé de la putréfaction par l’embaumement ?",
+      "choix": [
+        "Un squelette",
+        "Une momie",
+        "Un fossile",
+        "Un sarcophage"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Momie"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-120-6",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Égypte ancienne",
+      "explication": "Les pyramides abritaient la sépulture du pharaon, reliée à des couloirs et à des chambres.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-120:6",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle était la première fonction des monumentales pyramides d'Égypte ?",
+      "choix": [
+        "Un temple",
+        "Une tombe",
+        "Un observatoire",
+        "Un grenier à blé"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Tombe",
+        "Tombeau"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-120-5",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Égypte ancienne",
+      "explication": "Le sarcophage abrite le ou les cercueils emboîtés du défunt.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-120:5",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Comment appelle-t-on la cuve, souvent en pierre, qui contient le cercueil et la momie d’un pharaon ?",
+      "choix": [
+        "Le canope",
+        "L’obélisque",
+        "Le mastaba",
+        "Le sarcophage"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Sarcophage"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-120-9",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Égypte ancienne",
+      "explication": "Dans Stargate, une porte découverte à Gizeh permet de voyager vers une planète gouvernée par un faux dieu Râ.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-120:9",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film de 1994, suivi d’une série, mêle science-fiction et mythologie égyptienne ?",
+      "choix": [
+        "The Shield",
+        "Doctor Who",
+        "Stargate",
+        "The Flash"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Stargate, la porte des étoiles"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-120-4",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Égypte ancienne",
+      "explication": "Le tourisme de masse, initié en Égypte par l'agence Cook en 1869, développe cette égyptomanie.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-120:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel mot désigne la fascination pour la culture et l’histoire de l’Égypte antique ?",
+      "choix": [
+        "Cleptomanie",
+        "Égyptomanie",
+        "Potomanie",
+        "Pyromanie"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Égyptomanie"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-120-7",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Égypte ancienne",
+      "explication": "Le film a donné lieu à deux suites, Le Retour de la momie (2001) et La Momie : La Tombe de l’empereur Dragon (2008).",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-120:7",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film américain de 1999 a pour personnage principal un prêtre égyptien maudit, revenu à la vie ?",
+      "choix": [
+        "La Momie",
+        "Matrix",
+        "Intrusion",
+        "Oxygen"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "The Mummy"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqp-199-3",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Égypte ancienne",
+      "explication": "Incrusté de pierres et de pâte de verre, le masque en or pèse plus de dix kilos.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-199:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quelle matière est fait le masque funéraire de Toutânkhamon ?",
+      "choix": [
+        "Le bronze",
+        "Le plâtre",
+        "L’argent",
+        "L’or"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Or"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-120-11",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Égypte ancienne",
+      "explication": "Le nez du Sphinx, large d’environ un mètre, a disparu depuis plusieurs siècles.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-120:11",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle partie du visage manque au Grand Sphinx de Gizeh ?",
+      "choix": [
+        "Une oreille",
+        "Un œil",
+        "Le nez",
+        "Le menton"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Nez"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqp-453-4",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Égypte ancienne",
+      "explication": "La nécropole se trouve sur la rive ouest du Nil, face à l’ancienne Thèbes, aujourd’hui Louxor.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-453:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Près de quelle grande ville actuelle se trouve la Vallée des Rois ?",
+      "choix": [
+        "Assiout",
+        "Gizeh",
+        "Louxor",
+        "El-Minia"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Louxor",
+        "Thèbes"
+      ],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-120-13",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Égypte ancienne",
+      "explication": "Créé au Caire en 1871, Aïda est l’un des opéras les plus joués au monde.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-120:13",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel opéra de Verdi met en scène l’amour d’une esclave éthiopienne et d’un officier égyptien ?",
+      "choix": [
+        "La Walkyrie",
+        "Aïda",
+        "Carmen",
+        "Nabucco"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Aida"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-8-15",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Égypte ancienne",
+      "explication": "Lord Carnarvon meurt en 1923, peu après la découverte, ce qui alimente la légende de la « malédiction du pharaon ».",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-8:15",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel aristocrate anglais a financé les fouilles qui ont mené à la tombe de Toutânkhamon ?",
+      "choix": [
+        "Lord Carnarvon",
+        "Harry Burton",
+        "Geoffrey Martin",
+        "Thomas Young"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Carnarvon"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-120-26",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Égypte ancienne",
+      "explication": "Foie, poumons, estomac et intestins y étaient conservés séparément.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-120:26",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Que contenaient les quatre vases canopes déposés près de la momie ?",
+      "choix": [
+        "Les viscères",
+        "Le sang",
+        "Les yeux",
+        "Les cheveux"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Organes",
+        "Viscères"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-8-28",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Égypte ancienne",
+      "explication": "Le corps était recouvert de natron pendant une quarantaine de jours.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-8:28",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel sel naturel les embaumeurs égyptiens utilisaient-ils pour dessécher les corps ?",
+      "choix": [
+        "Le natron",
+        "Le sel gemme",
+        "La chaux",
+        "Le soufre"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Natron"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-120-22",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Égypte ancienne",
+      "explication": "Bastet était vénérée à Bubastis, dans le delta du Nil, où l’on a retrouvé de nombreuses momies de chats.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-120:22",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle déesse égyptienne à tête de chat est associée à la maternité et à la protection du foyer ?",
+      "choix": [
+        "Bastet",
+        "Isis",
+        "Hathor",
+        "Sekhmet"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Bastet"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-120-20",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Égypte ancienne",
+      "explication": "Déesse guerrière, Sekhmet est l’instrument de la vengeance du dieu solaire Rê.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-120:20",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel dieu envoie la déesse lionne Sekhmet châtier les humains qui complotent contre lui ?",
+      "choix": [
+        "Rê",
+        "Geb",
+        "Apophis",
+        "Chou"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Re",
+        "Râ"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-8-18",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Égypte ancienne",
+      "explication": "Lors de sa découverte, l’antichambre de la tombe contenait plus de 700 objets entassés.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-8:18",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Comment la première pièce de la tombe de Toutânkhamon a-t-elle été appelée ?",
+      "choix": [
+        "Antichambre",
+        "Vestibule",
+        "Réserve",
+        "Dortoir"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Antichambre"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-8-24",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Égypte ancienne",
+      "explication": "On le voit notamment sur le masque de Toutânkhamon et sur le Grand Sphinx.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-8:24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel nom porte la coiffe de tissu rayé emblématique des pharaons ?",
+      "choix": [
+        "La kippa",
+        "Le pakol",
+        "Le némès",
+        "La causia"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Némès"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-120-24",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Égypte ancienne",
+      "explication": "Son nom égyptien, sekhemty, signifie « les deux puissantes ».",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-120:24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel nom grec donne-t-on à la double couronne des pharaons, réunissant la Haute et la Basse-Égypte ?",
+      "choix": [
+        "Le némès",
+        "Le khépresh",
+        "L’atef",
+        "Le pschent"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Pschent"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-8-22",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Égypte ancienne",
+      "explication": "KV signifie « King’s Valley », la Vallée des Rois ; la tombe est la 62e répertoriée.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-8:22",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle désignation les égyptologues donnent-ils à la tombe de Toutânkhamon ?",
+      "choix": [
+        "DS36",
+        "MC23",
+        "ZX44",
+        "KV62"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "KV 62"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-120-28",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Égypte ancienne",
+      "explication": "Chaque nuit, Apophis tente d’arrêter la barque du Soleil dans le monde souterrain.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-120:28",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Sous quelle forme animale représente-t-on Apophis, dieu du chaos ?",
+      "choix": [
+        "Une vache",
+        "Un lion",
+        "Un aigle",
+        "Un serpent"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Serpent"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-160-4",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Histoire de France",
+      "explication": "Il bat Valéry Giscard d’Estaing au second tour, avec 51,76 % des voix.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-160:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "En quelle année François Mitterrand est-il élu président de la République pour la première fois ?",
+      "choix": [
+        "1974",
+        "1986",
+        "1988",
+        "1981"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-160-14",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Histoire de France",
+      "explication": "La Chanson de Roland, écrite vers la fin du XIe siècle, fait de Ganelon l’archétype du traître.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-160:14",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel chevalier de Charlemagne, trahi par Ganelon, meurt au col de Roncevaux ?",
+      "choix": [
+        "Perceval",
+        "Roland",
+        "Gauvain",
+        "Marsile"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-160-9",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Histoire de France",
+      "explication": "L’affaire a pesé sur la campagne présidentielle de Valéry Giscard d’Estaing en 1981.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-160:9",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel journal satirique a révélé en 1979 l’affaire des diamants de Bokassa ?",
+      "choix": [
+        "Charlie Hebdo",
+        "Minute",
+        "Le Canard enchaîné",
+        "Paris Match"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Canard enchaîné"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-160-11",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Histoire de France",
+      "explication": "Il quitte Paris le 7 octobre 1870 pour organiser la défense nationale depuis Tours.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-160:11",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle ville assiégée Léon Gambetta quitte-t-il en ballon en octobre 1870 ?",
+      "choix": [
+        "Paris",
+        "Lyon",
+        "Rouen",
+        "Toulouse"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-160-12",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Histoire de France",
+      "explication": "L’édit de Fontainebleau provoque l’exil de nombreux protestants hors du royaume.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-160:12",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel roi révoque en 1685 l’édit de Nantes, qui accordait aux protestants la liberté de culte ?",
+      "choix": [
+        "Charles IX",
+        "Louis XIII",
+        "Henri IV",
+        "Louis XIV"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Louis 14"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-160-13",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Histoire de France",
+      "explication": "Napoléon II meurt à Vienne à 21 ans ; Edmond Rostand lui consacre une pièce en 1900.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-160:13",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel surnom donnait-on au fils de Napoléon Ier et de Marie-Louise ?",
+      "choix": [
+        "Le Corsaire",
+        "L’Aiglon",
+        "L’Incapable",
+        "Le Mal-Aimé"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Aiglon"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-160-16",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Histoire de France",
+      "explication": "L’étiquette fixe le rang de chacun et règle les gestes du lever au coucher du roi.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-160:16",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel ensemble de règles régit la vie de la cour de Louis XIV à Versailles ?",
+      "choix": [
+        "Le Code noir",
+        "Le Concordat",
+        "L’étiquette",
+        "La Pragmatique Sanction"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Étiquette"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-160-3",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Histoire de France",
+      "explication": "Les joailliers Boehmer et Bassange réclament à la reine 1,6 million de livres pour un collier qu’elle n’a jamais commandé.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-160:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle reine de France est compromise malgré elle dans l’affaire du collier, en 1785 ?",
+      "choix": [
+        "Marie-Louise",
+        "Marie-Josèphe de Saxe",
+        "Marie-Thérèse",
+        "Marie-Antoinette"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Marie Antoinette"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-160-23",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Histoire de France",
+      "explication": "Charles Philipon et Honoré Daumier popularisent cette caricature dans les années 1830.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-160:23",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "À quel fruit les caricaturistes comparaient-ils la tête du roi Louis-Philippe ?",
+      "choix": [
+        "Une poire",
+        "Une fraise",
+        "Une banane",
+        "Un citron"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Poire"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-160-25",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Histoire de France",
+      "explication": "Sully redresse les finances du royaume et développe l’agriculture : « Labourage et pâturage sont les deux mamelles de la France ».",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-160:25",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quel roi de France le duc de Sully est-il le ministre ?",
+      "choix": [
+        "Louis XIV",
+        "Henri IV",
+        "Louis XIII",
+        "Charles IX"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Henri 4"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-160-26",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Histoire de France",
+      "explication": "La chanson enfantine « Le bon roi Dagobert » met en scène le roi et son conseiller.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-160:26",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel roi mérovingien est conseillé par saint Éloi ?",
+      "choix": [
+        "Caribert",
+        "Dagobert",
+        "Sigebert",
+        "Childebert"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Dagobert Ier"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-160-21",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Histoire de France",
+      "explication": "Supprimé sous la Restauration, le divorce n’est rétabli qu’en 1884, et seulement pour faute.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-160:21",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel droit, créé en 1792 puis supprimé en 1816, est rétabli par la loi Naquet en 1884 ?",
+      "choix": [
+        "Le droit de vote",
+        "Le droit de grève",
+        "Le droit au divorce",
+        "Le droit de réunion"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Divorce"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-160-22",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Histoire de France",
+      "explication": "L’idée revient à Renouard de Villayer, qui organise une « petite poste » dans la capitale.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-160:22",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Sous quel roi installe-t-on, en 1653, les premières boîtes aux lettres de Paris ?",
+      "choix": [
+        "Louis XIV",
+        "Henri IV",
+        "Louis XIII",
+        "Louis XV"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Louis 14"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-160-24",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Histoire de France",
+      "explication": "La croix de Lorraine était, elle, l’emblème de la France libre.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-160:24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel était l’emblème du régime de Vichy ?",
+      "choix": [
+        "La cosse de genêt",
+        "La fleur de lys",
+        "La francisque",
+        "La croix de Lorraine"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Francisque"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-160-27",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Histoire de France",
+      "explication": "Parmi eux figuraient quatre faussaires, deux malades mentaux et un noble enfermé à la demande de sa famille.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-160:27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Combien de prisonniers étaient détenus à la Bastille le 14 juillet 1789 ?",
+      "choix": [
+        "47",
+        "1 257",
+        "167",
+        "7"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Sept"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-160-28",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Histoire de France",
+      "explication": "Capucin vêtu de gris, le père Joseph exerçait une influence discrète mais réelle sur le cardinal.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-160:28",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle expression est née à propos du père Joseph, conseiller de Richelieu ?",
+      "choix": [
+        "Bras droit",
+        "Âme damnée",
+        "Homme de paille",
+        "Éminence grise"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Éminence grise"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-160-29",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Histoire de France",
+      "explication": "Charles X, frère de Louis XVI et de Louis XVIII, est renversé par la révolution de juillet 1830.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-160:29",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel roi, auparavant comte d’Artois, succède à Louis XVIII en 1824 ?",
+      "choix": [
+        "Louis-Philippe",
+        "Charles X",
+        "Louis XVII",
+        "Henri V"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Charles 10"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-70-4",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Seconde Guerre mondiale",
+      "explication": "Elle porte le nom d’André Maginot, ministre de la Guerre ; l’armée allemande est passée par les Ardennes et la Belgique.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-70:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle ligne de fortifications françaises les Allemands ont-ils contournée en 1940 ?",
+      "choix": [
+        "La ligne Maginot",
+        "La ligne Siegfried",
+        "La ligne Daladier",
+        "La ligne Weygand"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Ligne Maginot"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-70-9",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Seconde Guerre mondiale",
+      "explication": "Évadé de France, il gagne Londres en 1943 et y signe de nombreux textes satiriques contre l’occupant.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-70:9",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel humoriste a été l’une des voix de la France libre sur Radio Londres, en 1943 et 1944 ?",
+      "choix": [
+        "Fernand Raynaud",
+        "Francis Blanche",
+        "Fernandel",
+        "Pierre Dac"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Dac"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-70-21",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Seconde Guerre mondiale",
+      "explication": "Arromanches, où fut installé un port artificiel, se trouve dans ce secteur ; Juno Beach était confiée aux Canadiens.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-70:21",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Sur quelle plage les troupes britanniques débarquent-elles le 6 juin 1944, avant de libérer Bayeux le lendemain ?",
+      "choix": [
+        "Utah Beach",
+        "Omaha Beach",
+        "Gold Beach",
+        "Juno Beach"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Gold"
+      ],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-70-13",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Seconde Guerre mondiale",
+      "explication": "Fait prisonnier, il passe le reste de sa vie en détention et meurt dans la prison berlinoise de Spandau en 1987.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-70:13",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel dignitaire nazi s’envole seul vers l’Écosse en mai 1941 pour tenter de négocier la paix ?",
+      "choix": [
+        "Hermann Göring",
+        "Rudolf Hess",
+        "Joachim von Ribbentrop",
+        "Heinrich Himmler"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Hess"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqp-394-2",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Seconde Guerre mondiale",
+      "explication": "Le tribunal militaire international y a mis en accusation 24 responsables du Troisième Reich.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-394:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quelle ville se tient, en 1945 et 1946, le grand procès des dirigeants nazis ?",
+      "choix": [
+        "Munich",
+        "Nuremberg",
+        "Berlin",
+        "Hambourg"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Nuremberg"
+      ],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-98-3",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Seconde Guerre mondiale",
+      "explication": "Le 1er septembre 1939, l’Allemagne envahit la Pologne ; la France et le Royaume-Uni lui déclarent la guerre deux jours plus tard.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-98:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "En quelle année la Seconde Guerre mondiale a-t-elle commencé ?",
+      "choix": [
+        "1939",
+        "1914",
+        "1938",
+        "1940"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Mille neuf cent trente-neuf"
+      ],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-70-17",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Première Guerre mondiale",
+      "explication": "Blessé en Champagne en 1915, il a raconté cette épreuve dans La Main coupée.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-70:17",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel écrivain, engagé volontaire, a perdu le bras droit pendant la Première Guerre mondiale ?",
+      "choix": [
+        "Louis Aragon",
+        "Guillaume Apollinaire",
+        "Blaise Cendrars",
+        "Max Jacob"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Cendrars"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-70-28",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Première Guerre mondiale",
+      "explication": "Il a convaincu l’état-major de créer une artillerie d’assaut blindée, engagée pour la première fois en 1917.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-70:28",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel officier français est surnommé le « père des chars » ?",
+      "choix": [
+        "Charles Mangin",
+        "Jean-Baptiste Estienne",
+        "Joseph Gallieni",
+        "Édouard de Castelnau"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Estienne",
+        "Général Estienne"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-98-26",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Première Guerre mondiale",
+      "explication": "Le tsar et sa famille sont tués en juillet à Iekaterinbourg ; Guillaume II abdique en novembre, juste avant l’armistice.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-98:26",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "En quelle année l’empereur Guillaume II abdique-t-il et le tsar Nicolas II est-il exécuté ?",
+      "choix": [
+        "1917",
+        "1919",
+        "1918",
+        "1916"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Mille neuf cent dix-huit"
+      ],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-98-1",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Histoire de France",
+      "explication": "Votés sous le gouvernement de Front populaire de Léon Blum, ils accordent deux semaines de vacances par an.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-98:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "En quelle année les Français obtiennent-ils leurs premiers congés payés ?",
+      "choix": [
+        "1926",
+        "1946",
+        "1956",
+        "1936"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Mille neuf cent trente-six"
+      ],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-98-7",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Histoire de France",
+      "explication": "Il s’éteint le 9 novembre 1970 à Colombey-les-Deux-Églises, un an et demi après avoir quitté le pouvoir.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-98:7",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "En quelle année est mort le général qui avait lancé l’appel du 18 juin 1940 ?",
+      "choix": [
+        "1960",
+        "1969",
+        "1970",
+        "1974"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Mille neuf cent soixante-dix"
+      ],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-98-8",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Histoire de France",
+      "explication": "Ils sont signés quelques semaines après la défaite française de Diên Biên Phu.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-98:8",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "En quelle année les accords de Genève mettent-ils fin à la guerre d’Indochine ?",
+      "choix": [
+        "1946",
+        "1962",
+        "1975",
+        "1954"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Mille neuf cent cinquante-quatre"
+      ],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-70-23",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Histoire de France",
+      "explication": "Libéré après le traité de Madrid, en 1526, le roi doit laisser ses deux fils en otages en Espagne.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-70:23",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "En quelle année le roi de France est-il fait prisonnier par les troupes de Charles Quint, à Pavie ?",
+      "choix": [
+        "1515",
+        "1547",
+        "1559",
+        "1525"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Mille cinq cent vingt-cinq"
+      ],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-70-30",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Histoire de France",
+      "explication": "Son arrivée renverse le cours de la bataille ; le même jour, Kléber est assassiné au Caire.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-70:30",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel général, venu au secours de Bonaparte, est tué à la bataille de Marengo en 1800 ?",
+      "choix": [
+        "Jean-Baptiste Kléber",
+        "Louis Desaix",
+        "Lazare Hoche",
+        "Jean-Andoche Junot"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Desaix"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-160-20",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Histoire de France",
+      "explication": "Anobli par Louis XIV, il remporte en 1696 la bataille du Dogger Bank contre les Hollandais.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-160:20",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel corsaire dunkerquois s’évade d’Angleterre en 1689 et regagne la France à la rame ?",
+      "choix": [
+        "Robert Surcouf",
+        "René Duguay-Trouin",
+        "Jean Bart",
+        "Jacques Cassard"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Bart"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-98-10",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Histoire mondiale",
+      "explication": "Le « jeudi noir », 24 octobre 1929, marque le début de l’effondrement de la Bourse de New York.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-98:10",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "En quelle année le krach de Wall Street déclenche-t-il la Grande Dépression ?",
+      "choix": [
+        "1919",
+        "1939",
+        "1929",
+        "1949"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Mille neuf cent vingt-neuf"
+      ],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-98-6",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Histoire mondiale",
+      "explication": "Le président américain est abattu le 22 novembre 1963 lors d’un défilé en voiture décapotable.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-98:6",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "En quelle année John F. Kennedy est-il assassiné à Dallas ?",
+      "choix": [
+        "1963",
+        "1961",
+        "1968",
+        "1973"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Mille neuf cent soixante-trois"
+      ],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-98-21",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Histoire mondiale",
+      "explication": "Nommé le 30 janvier 1933, il obtient les pleins pouvoirs dès le mois de mars.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-98:21",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "En quelle année Adolf Hitler est-il nommé chancelier d’Allemagne ?",
+      "choix": [
+        "1923",
+        "1929",
+        "1933",
+        "1939"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Mille neuf cent trente-trois"
+      ],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-98-12",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Histoire mondiale",
+      "explication": "Annoncé par le secrétaire d’État George Marshall, le programme a distribué environ 13 milliards de dollars, surtout sous forme de dons.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-98:12",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "En quelle année les États-Unis annoncent-ils le plan Marshall d’aide à la reconstruction de l’Europe ?",
+      "choix": [
+        "1945",
+        "1950",
+        "1947",
+        "1957"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Mille neuf cent quarante-sept"
+      ],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-98-13",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Histoire mondiale",
+      "explication": "Juan Carlos devient roi deux jours après la mort du dictateur, survenue le 20 novembre 1975.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-98:13",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "En quelle année la mort de Franco ouvre-t-elle la voie au retour de la démocratie en Espagne ?",
+      "choix": [
+        "1965",
+        "1975",
+        "1982",
+        "1992"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Mille neuf cent soixante-quinze"
+      ],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-98-19",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Histoire mondiale",
+      "explication": "Il meurt le 11 septembre 1973 dans le palais de la Moneda, bombardé par l’armée.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-98:19",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "En quelle année le président chilien Salvador Allende meurt-il lors du coup d’État du général Pinochet ?",
+      "choix": [
+        "1963",
+        "1968",
+        "1980",
+        "1973"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Mille neuf cent soixante-treize"
+      ],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-98-20",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Histoire mondiale",
+      "explication": "Batista s’enfuit le 1er janvier 1959 ; Fidel Castro dirige ensuite Cuba jusqu’en 2008.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-98:20",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "En quelle année Fidel Castro prend-il le pouvoir à Cuba en renversant Batista ?",
+      "choix": [
+        "1949",
+        "1959",
+        "1962",
+        "1968"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Mille neuf cent cinquante-neuf"
+      ],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-98-28",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Histoire mondiale",
+      "explication": "L’indépendance, proclamée le 15 août 1947, s’accompagne de la partition avec le Pakistan.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-98:28",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "En quelle année l’Inde accède-t-elle à l’indépendance ?",
+      "choix": [
+        "1937",
+        "1947",
+        "1950",
+        "1962"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Mille neuf cent quarante-sept"
+      ],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-98-29",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Histoire mondiale",
+      "explication": "La proclamation a lieu le 1er octobre 1949, place Tian’anmen, à Pékin.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-98:29",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "En quelle année Mao Zedong proclame-t-il la République populaire de Chine ?",
+      "choix": [
+        "1919",
+        "1937",
+        "1966",
+        "1949"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Mille neuf cent quarante-neuf"
+      ],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-98-15",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Histoire mondiale",
+      "explication": "Six pays les signent : la France, l’Allemagne de l’Ouest, l’Italie, la Belgique, les Pays-Bas et le Luxembourg.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-98:15",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "En quelle année les traités de Rome créent-ils la Communauté économique européenne ?",
+      "choix": [
+        "1947",
+        "1957",
+        "1967",
+        "1992"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Mille neuf cent cinquante-sept"
+      ],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-98-22",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Histoire mondiale",
+      "explication": "Cette victoire navale décide de l’issue de la guerre russo-japonaise de 1904-1905.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-98:22",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "En quelle année la flotte japonaise écrase-t-elle la flotte russe à Tsushima ?",
+      "choix": [
+        "1895",
+        "1914",
+        "1905",
+        "1925"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Mille neuf cent cinq"
+      ],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-98-23",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Histoire mondiale",
+      "explication": "Cette visite rompt plus de vingt ans d’isolement diplomatique entre les deux pays.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-98:23",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "En quelle année le président Richard Nixon se rend-il en visite officielle en Chine ?",
+      "choix": [
+        "1972",
+        "1962",
+        "1979",
+        "1989"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Mille neuf cent soixante-douze"
+      ],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-98-25",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Histoire mondiale",
+      "explication": "Vingt-neuf pays, dont beaucoup récemment décolonisés, s’y retrouvent en Indonésie.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-98:25",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "En quelle année la conférence de Bandung réunit-elle des pays d’Asie et d’Afrique ?",
+      "choix": [
+        "1945",
+        "1955",
+        "1962",
+        "1975"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Mille neuf cent cinquante-cinq"
+      ],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-98-27",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Histoire mondiale",
+      "explication": "Après son échec, il est emprisonné et rédige Mein Kampf.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-98:27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "En quelle année Hitler tente-t-il un coup d’État à Munich, le « putsch de la Brasserie » ?",
+      "choix": [
+        "1923",
+        "1913",
+        "1929",
+        "1933"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Mille neuf cent vingt-trois"
+      ],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-70-15",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Histoire mondiale",
+      "explication": "Le siège de Sébastopol en est l’épisode majeur ; le pont de l’Alma, à Paris, rappelle une victoire de 1854.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-70:15",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "À quelle guerre la France participe-t-elle de 1853 à 1856, aux côtés du Royaume-Uni et de l’Empire ottoman ?",
+      "choix": [
+        "La guerre de Sécession",
+        "La guerre du Mexique",
+        "La guerre franco-prussienne",
+        "La guerre de Crimée"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Crimée",
+        "Guerre de Crimée"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-70-14",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Grèce antique",
+      "explication": "Son frère Agamemnon, roi de Mycènes, commande l’armée grecque.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-70:14",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel roi de Sparte déclenche la guerre de Troie pour reprendre sa femme Hélène ?",
+      "choix": [
+        "Ménélas",
+        "Agamemnon",
+        "Diomède",
+        "Égée"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Ménélas"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqp-25-4",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Grèce antique",
+      "explication": "Il enseignait à Alexandrie vers 300 av. J.-C. ; ses Éléments ont servi de manuel pendant plus de deux mille ans.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-25:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel mathématicien grec a posé les fondements de la géométrie dans ses Éléments ?",
+      "choix": [
+        "Épicure",
+        "Euclide",
+        "Aristote",
+        "Plutarque"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Euclide"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-70-26",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Rome antique",
+      "explication": "Son temple, hors de l’enceinte de Rome, accueillait le Sénat pour les déclarations de guerre.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-70:26",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle déesse romaine personnifie la guerre ?",
+      "choix": [
+        "Bellone",
+        "Junon",
+        "Cérès",
+        "Vesta"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Bellone"
+      ],
+      "typeReponse": "personne"
+    }
+  ]
+}

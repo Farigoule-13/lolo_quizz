@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "quiz-party/questions/v1",
+  "title": "Paquet de questions Quiz Party (format 1)",
+  "description": "Documentation formelle du format. La validation réelle est faite par js/questions/validator.js (mêmes règles).",
+  "type": "object",
+  "required": ["format", "formatVersion", "paquet", "questions"],
+  "properties": {
+    "format": { "const": "quiz-party/questions" },
+    "formatVersion": { "const": 1 },
+    "paquet": {
+      "type": "object",
+      "required": ["id"],
+      "properties": {
+        "id": { "type": "string" }, "nom": { "type": "string" }, "langue": { "type": "string" },
+        "version": { "type": "string" }, "prive": { "type": "boolean" },
+        "licence": { "type": ["string", "null"], "description": "Identifiant SPDX, ex. CC-BY-SA-4.0" },
+        "attribution": { "type": ["string", "null"] }, "sourceUrl": { "type": ["string", "null"] }, "importeLe": { "type": "string" }
+      }
+    },
+    "questions": { "type": "array", "items": { "$ref": "#/$defs/question" } }
+  },
+  "$defs": {
+    "question": {
+      "type": "object",
+      "required": ["id", "theme", "niveau", "explication"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]{3,60}$" },
+        "type": { "enum": ["qcm", "vf"], "default": "qcm" },
+        "theme": { "type": "string" },
+        "sousTheme": { "type": "string", "maxLength": 40 },
+        "niveau": { "enum": [1, 2, 3] },
+        "question": { "type": "string", "description": "QCM : énoncé" },
+        "choix": { "type": "array", "items": { "type": "string" }, "minItems": 4, "maxItems": 4, "description": "QCM : quatre propositions distinctes" },
+        "affirmation": { "type": "string", "description": "Vrai/Faux : affirmation" },
+        "solution": { "description": "QCM : index 0 à 3 ; Vrai/Faux : true ou false" },
+        "explication": { "type": "string" },
+        "variantes": { "type": "array", "items": { "type": "string" } },
+        "typeReponse": { "enum": ["date", "nombre", "lieu", "personne", "titre", "mot", "autre"] },
+        "oralOk": { "type": "boolean" },
+        "origine": { "type": "object", "properties": { "source": { "type": "string" }, "ref": { "type": "string" }, "modifie": { "type": "boolean" } } },
+        "source": { "type": "string" },
+        "verifieLe": { "type": "string" },
+        "tags": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

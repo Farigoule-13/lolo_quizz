@@ -1,0 +1,1164 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "openquizzdb-sciences-nature",
+    "nom": "sciences-nature",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC-BY-SA-4.0",
+    "attribution": "OpenQuizzDB (Catherine De Smeytere; Philippe Bresoux), questions adaptées pour Quiz Party. OpenQuizzDB, Philippe Bresoux. Texte adapté. https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://www.openquizzdb.org/",
+    "importeLe": "2026-12-14"
+  },
+  "questions": [
+    {
+      "id": "qp-oq-63-3",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Astronomie",
+      "explication": "Ganymède, qui orbite autour de Jupiter, dépasse même la planète Mercure en diamètre.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-63:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quel est le plus grand satellite naturel du système solaire ?",
+      "choix": [
+        "Titan",
+        "Umbriel",
+        "La Lune",
+        "Ganymède"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oq-375-1",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Chimie",
+      "explication": "Dans le tableau périodique, le sodium porte le symbole Na.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-375:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quel est le symbole chimique du sodium ?",
+      "choix": [
+        "Na",
+        "S",
+        "N",
+        "Nd"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oq-375-4",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Chimie",
+      "explication": "Le bore est représenté par B. Les symboles du brome et du bismuth sont Br et Bi.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-375:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quel élément chimique a pour symbole B ?",
+      "choix": [
+        "Bismuth",
+        "Bore",
+        "Béryllium",
+        "Brome"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oq-63-1-vf",
+      "type": "vf",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Astronomie",
+      "explication": "La Lune exerce l’influence principale sur les marées, auxquelles le Soleil contribue aussi.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-63:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "affirmation": "La Lune est le principal astre à l’origine des marées terrestres.",
+      "solution": true
+    },
+    {
+      "id": "qp-oq-375-3-vf",
+      "type": "vf",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Chimie",
+      "explication": "Le potassium a pour symbole K. La lettre P désigne le phosphore.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-375:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "affirmation": "Le symbole chimique du potassium est P.",
+      "solution": false
+    },
+    {
+      "id": "qp-oq-63-2-vf",
+      "type": "vf",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Astronomie",
+      "explication": "Phobos est l’une des deux lunes de Mars, avec Déimos.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-63:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "affirmation": "Phobos est un satellite naturel de Jupiter.",
+      "solution": false
+    },
+    {
+      "id": "qp-oq-57-1",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Astronomie",
+      "explication": "La Terre met un peu plus de 365 jours pour accomplir un tour autour du Soleil.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-57:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Combien de jours environ la Terre met-elle pour faire le tour du Soleil ?",
+      "choix": [
+        "365 jours",
+        "30 jours",
+        "180 jours",
+        "730 jours"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "365",
+        "Un an"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-118-9",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Corps humain",
+      "explication": "Avec le sternum et les vertèbres thoraciques, les côtes forment la cage thoracique.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-118:9",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Combien de paires de côtes compte habituellement le squelette humain ?",
+      "choix": [
+        "24",
+        "6",
+        "12",
+        "32"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Douze"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-118-8",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Corps humain",
+      "explication": "Elles tombent à partir de six ans environ et sont remplacées par les dents définitives.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-118:8",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Combien de dents de lait compte un enfant ?",
+      "choix": [
+        "20",
+        "14",
+        "26",
+        "32"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Vingt"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-118-4",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Corps humain",
+      "explication": "Le pavillon de l’oreille et le bout du nez sont soutenus par du cartilage.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-118:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Combien d’os trouve-t-on dans le pavillon de l’oreille ?",
+      "choix": [
+        "Trois",
+        "Aucun",
+        "Six",
+        "Neuf"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Aucun",
+        "Zéro"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-118-13",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Corps humain",
+      "explication": "Les globules rouges usés sont détruits notamment dans la rate et le foie.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-118:13",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Combien de temps vit en moyenne un globule rouge ?",
+      "choix": [
+        "3 semaines",
+        "2 jours",
+        "1 an",
+        "Environ 4 mois"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "120 jours",
+        "4 mois"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-118-28",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Corps humain",
+      "explication": "Le chiffre varie selon la façon de compter, mais il dépasse en général 600.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-118:28",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Combien de muscles squelettiques compte environ le corps humain ?",
+      "choix": [
+        "Environ 200",
+        "Environ 400",
+        "Environ 1 000",
+        "Environ 600"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "600"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-118-29",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Corps humain",
+      "explication": "À 70 battements par minute, cela fait plus de 100 000 battements par jour.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-118:29",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Combien de fois environ un cœur humain bat-il au cours d’une vie ?",
+      "choix": [
+        "500 millions",
+        "300 000",
+        "30 milliards",
+        "3 milliards"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "3 milliards"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-118-5",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Corps humain",
+      "explication": "Les vertèbres thoraciques étaient autrefois appelées vertèbres dorsales.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-118:5",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Combien de vertèbres thoraciques s’articulent avec les côtes ?",
+      "choix": [
+        "6",
+        "18",
+        "24",
+        "12"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Douze"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-118-6",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Corps humain",
+      "explication": "Le grand droit, l’oblique externe, l’oblique interne et le transverse forment la paroi de l’abdomen.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-118:6",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De combien de muscles différents la sangle abdominale est-elle formée de chaque côté ?",
+      "choix": [
+        "Deux",
+        "Quatre",
+        "Six",
+        "Dix"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "4",
+        "Quatre"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-118-19",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Corps humain",
+      "explication": "Chaque cheveu suit un cycle de croissance de plusieurs années avant de tomber et d’être remplacé.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-118:19",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Combien de cheveux perd-on en moyenne chaque jour ?",
+      "choix": [
+        "Entre 1 et 5",
+        "Entre 500 et 1 000",
+        "Entre 50 et 100",
+        "Entre 5 000 et 10 000"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-118-23",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Corps humain",
+      "explication": "Appelé aussi muscle couturier, il permet de s’asseoir en tailleur.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-118:23",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel très long muscle de la cuisse va de la hanche à la face interne du genou ?",
+      "choix": [
+        "Le sartorius",
+        "Le biceps fémoral",
+        "Le tibial antérieur",
+        "Le droit fémoral"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Couturier",
+        "Sartorius"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-118-24",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Corps humain",
+      "explication": "Au repos, le cœur pompe environ 5 litres de sang par minute, soit tout le volume sanguin.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-118:24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "En combien de temps environ un globule rouge fait-il le tour complet du corps ?",
+      "choix": [
+        "1 seconde",
+        "1 heure",
+        "1 jour",
+        "1 minute"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Une minute"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-118-25",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Corps humain",
+      "explication": "La salive humidifie la bouche et commence la digestion des aliments.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-118:25",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle quantité de salive produit-on environ chaque jour ?",
+      "choix": [
+        "1 verre",
+        "3 à 4 litres",
+        "1 à 1,5 litre",
+        "6 litres"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "1,5 litre"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-118-26",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Corps humain",
+      "explication": "Il amortit les vibrations de l’étrier face aux sons trop forts.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-118:26",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel muscle de l’oreille moyenne, long d’environ un millimètre, est le plus petit du corps ?",
+      "choix": [
+        "Le muscle stapédien",
+        "Le temporal",
+        "L’orbiculaire",
+        "Le zygomatique"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Stapédien"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-118-27",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Corps humain",
+      "explication": "Il effectue environ douze à seize respirations d’un demi-litre chacune.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-118:27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Au repos, combien de litres d’air un adulte respire-t-il environ par minute ?",
+      "choix": [
+        "1",
+        "6",
+        "20",
+        "60"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "6 litres"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-118-22",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Corps humain",
+      "explication": "Cette production compense la destruction des globules rouges usés, qui vivent environ quatre mois.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-118:22",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Combien de globules rouges environ la moelle osseuse produit-elle chaque seconde ?",
+      "choix": [
+        "Environ 900",
+        "Environ 2 millions",
+        "Environ 10 000",
+        "Environ 2 milliards"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-118-21",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Corps humain",
+      "explication": "Plusieurs os se soudent pendant la croissance, pour n’en laisser que 206 environ chez l’adulte.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-118:21",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Combien d’os environ compte le squelette d’un nouveau-né ?",
+      "choix": [
+        "Environ 300",
+        "Environ 100",
+        "Environ 206",
+        "Environ 600"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [
+        "300"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-10-1",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Animaux",
+      "explication": "Ce sont des poissons cartilagineux : leur squelette n’est pas fait d’os.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-10:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "À quel groupe d’animaux appartiennent les requins ?",
+      "choix": [
+        "Les mammifères",
+        "Les reptiles",
+        "Les poissons",
+        "Les cétacés"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Poisson"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-10-3",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Animaux",
+      "explication": "Le mot « squale » vient du latin squalus.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-10:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel autre nom donne-t-on aux requins ?",
+      "choix": [
+        "Les mulets",
+        "Les rascasses",
+        "Les squales",
+        "Les grondins"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Squale"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-10-7",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Animaux",
+      "explication": "De nouvelles rangées de dents remplacent en permanence celles qui tombent.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-10:7",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle partie du corps du requin se renouvelle sans cesse ?",
+      "choix": [
+        "Les yeux",
+        "Les dents",
+        "Les branchies",
+        "Les nageoires"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Dents"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-145-4",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Animaux",
+      "explication": "Le jeune coucou éjecte souvent les œufs de ses hôtes.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-145:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel oiseau pond ses œufs dans le nid d’autres espèces ?",
+      "choix": [
+        "La mésange",
+        "Le merle",
+        "Le coucou",
+        "Le faisan"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Coucou"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-145-8",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Animaux",
+      "explication": "Sa couleur vient des crevettes et des algues dont il se nourrit.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-145:8",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel grand oiseau rose est l’emblème de la Camargue ?",
+      "choix": [
+        "Le flamant rose",
+        "Le busard",
+        "L’autruche",
+        "La cigogne"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Flamant",
+        "Flamant rose"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-145-5",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Animaux",
+      "explication": "La plupart des oiseaux muent au moins une fois par an.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-145:5",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Comment appelle-t-on le renouvellement du plumage d’un oiseau ?",
+      "choix": [
+        "La tombée",
+        "La plumée",
+        "La mue",
+        "L’éclosion"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Mue"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-10-20",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Animaux",
+      "explication": "Il profite des restes de repas du requin et se fait transporter.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-10:20",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel poisson se fixe aux requins grâce à une ventouse placée sur sa tête ?",
+      "choix": [
+        "La murène",
+        "Le poisson-clown",
+        "Le rémora",
+        "Le poisson-lune"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Rémora"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-10-23",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Animaux",
+      "explication": "On l’a observé à des milliers de kilomètres en amont de l’Amazone.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-10:23",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel requin peut remonter les fleuves et vivre en eau douce ?",
+      "choix": [
+        "Le requin-citron",
+        "Le requin-bouledogue",
+        "Le requin-tigre",
+        "Le requin pèlerin"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Bouledogue"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-145-2",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Animaux",
+      "explication": "Le mot « édredon » vient du suédois et signifie « duvet d’eider ».",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-145:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel canard marin fournit le duvet des édredons ?",
+      "choix": [
+        "La sarcelle",
+        "Le colvert",
+        "L’eider",
+        "Le harle"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Eider"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-145-19",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Animaux",
+      "explication": "Le guano des îles du Pérou a fait l’objet d’un commerce intense au XIXe siècle.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-145:19",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Comment appelle-t-on les excréments accumulés d’oiseaux marins ou de chauves-souris, utilisés comme engrais ?",
+      "choix": [
+        "Le purin",
+        "Le guano",
+        "Le lisier",
+        "Le compost"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Guano"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-145-21",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Animaux",
+      "explication": "Il est devenu un symbole des espèces éteintes par l’action humaine.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-145:21",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel oiseau incapable de voler, endémique de l’île Maurice, a disparu au XVIIe siècle ?",
+      "choix": [
+        "Le kiwi",
+        "Le dodo",
+        "Le kakapo",
+        "Le casoar"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Dronte"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-145-22",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Animaux",
+      "explication": "Il a donné son nom à la monnaie du Guatemala.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-145:22",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel oiseau vert métallique était sacré chez les Aztèques et les Mayas ?",
+      "choix": [
+        "Le toucan",
+        "Le colibri",
+        "Le quetzal",
+        "Le perroquet ara"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Quetzal"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-145-28",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Animaux",
+      "explication": "Son chant peut porter à plusieurs kilomètres.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-145:28",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel oiseau des roselières émet un cri grave qui ressemble à un mugissement ?",
+      "choix": [
+        "Le cochevis",
+        "Le butor étoilé",
+        "Le fulmar",
+        "Le guêpier"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Butor"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-10-30",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Animaux",
+      "explication": "Les requins existent depuis plus de 400 millions d’années, bien avant les dinosaures.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-10:30",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Pendant quelle période géologique les premiers requins sont-ils apparus ?",
+      "choix": [
+        "Le Jurassique",
+        "Le Crétacé",
+        "Le Dévonien",
+        "Le Quaternaire"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqp-419-4",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Unités de mesure",
+      "explication": "Elle doit son nom au physicien allemand Heinrich Hertz.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-419:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle unité du Système international mesure une fréquence ?",
+      "choix": [
+        "Le hertz",
+        "Le joule",
+        "Le becquerel",
+        "Le pascal"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Hz"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqp-419-2",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’échelle de Richter mesure l’énergie libérée par un séisme.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-419:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel sismologue a créé en 1935 l’échelle de magnitude des séismes qui porte son nom ?",
+      "choix": [
+        "Linus Pauling",
+        "Charles Richter",
+        "William Rankine",
+        "Ferdinand Monoyer"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    }
+  ]
+}

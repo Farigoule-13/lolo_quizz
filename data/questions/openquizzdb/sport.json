@@ -1,0 +1,780 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "openquizzdb-sport",
+    "nom": "sport",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC-BY-SA-4.0",
+    "attribution": "OpenQuizzDB (Philippe Bresoux), questions adaptées pour Quiz Party. OpenQuizzDB, Philippe Bresoux. Texte adapté. https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://www.openquizzdb.org/",
+    "importeLe": "2026-12-14"
+  },
+  "questions": [
+    {
+      "id": "qp-oq-261-2",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 1,
+      "sousTheme": "Jeux olympiques",
+      "explication": "L’édition d’été de 2016 a eu lieu à Rio de Janeiro, au Brésil.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-261:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quelle ville a accueilli les Jeux olympiques d’été de 2016 ?",
+      "choix": [
+        "Rio de Janeiro",
+        "Tokyo",
+        "Londres",
+        "Pékin"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Rio"
+      ],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oq-87-1",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 2,
+      "sousTheme": "Football",
+      "explication": "Le trophée utilisé depuis 1974 représente deux figures humaines qui soulèvent la Terre.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-87:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Que soulèvent les deux silhouettes du trophée de la Coupe du monde de football introduit en 1974 ?",
+      "choix": [
+        "Flamme",
+        "Globe terrestre",
+        "Sifflet",
+        "Chaussure"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "La Terre",
+        "Un globe"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oq-87-2",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 3,
+      "sousTheme": "Football",
+      "explication": "Marcel Desailly a reçu un deuxième carton jaune en seconde période de la finale.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-87:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quel joueur français a été expulsé en finale de la Coupe du monde de football en 1998 ?",
+      "choix": [
+        "Thierry Henry",
+        "Laurent Blanc",
+        "Franck Leboeuf",
+        "Marcel Desailly"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Desailly"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oq-261-3-vf",
+      "type": "vf",
+      "theme": "sport",
+      "niveau": 2,
+      "sousTheme": "Jeux olympiques",
+      "explication": "Le CIO a procédé à ce choix lors de sa session à Copenhague en 2009.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-261:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "affirmation": "Le CIO a choisi la ville hôte des Jeux olympiques d’été de 2016 lors d’une session à Copenhague.",
+      "solution": true
+    },
+    {
+      "id": "qp-oq-87-4",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 1,
+      "sousTheme": "Football",
+      "explication": "Les vuvuzelas sont de longues trompettes dont le son a marqué les matchs du Mondial 2010.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-87:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quel instrument des tribunes a marqué la Coupe du monde de football 2010 en Afrique du Sud ?",
+      "choix": [
+        "Cornemuse",
+        "Saxophone",
+        "Harmonica",
+        "Vuvuzela"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Une vuvuzela",
+        "Vuvuzelas"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oq-165-2",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 1,
+      "sousTheme": "Rugby à XV",
+      "explication": "L’essai vaut cinq points et sa transformation réussie en ajoute deux.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-165:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Combien de points rapporte un essai suivi d’une transformation réussie au rugby à XV ?",
+      "choix": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oq-463-3",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 2,
+      "sousTheme": "Cyclisme",
+      "explication": "Le premier des cinq Tours de France remportés par Merckx date de 1969.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-463:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "En quelle année Eddy Merckx a-t-il remporté son premier Tour de France ?",
+      "choix": [
+        "1964",
+        "1973",
+        "1978",
+        "1969"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-26-9",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 1,
+      "sousTheme": "Jeux olympiques",
+      "explication": "Les cinq anneaux bleu, jaune, noir, vert et rouge se détachent sur un fond blanc.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-26:9",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle est la couleur de fond du drapeau olympique ?",
+      "choix": [
+        "Blanc",
+        "Vert",
+        "Bleu",
+        "Jaune"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Blanc"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-211-2",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 1,
+      "sousTheme": "Jeux olympiques",
+      "explication": "Les épreuves se sont déroulées dans la province de Gangwon, entre montagne et littoral.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-211:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle ville sud-coréenne a accueilli les Jeux olympiques d’hiver de 2018 ?",
+      "choix": [
+        "Sapporo",
+        "Nagano",
+        "PyeongChang",
+        "Pékin"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Pyeongchang"
+      ],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-108-4",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 1,
+      "sousTheme": "Jeux olympiques",
+      "explication": "Prévus en 2020, les Jeux de Tokyo ont été reportés d’un an en raison de la pandémie de Covid-19.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-108:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle ville a accueilli les Jeux olympiques d’été qui ont suivi ceux de Rio 2016 ?",
+      "choix": [
+        "Lima",
+        "Paris",
+        "Tokyo",
+        "Mexico"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-26-5",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 1,
+      "sousTheme": "Jeux olympiques",
+      "explication": "L’arrivée dans le stade olympique est l’un des moments forts de la course.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-26:5",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle épreuve olympique d’athlétisme commence hors du stade et se termine à l’intérieur ?",
+      "choix": [
+        "Le marathon",
+        "Le cross-country",
+        "Le 10 000 m",
+        "Le trail"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Marathon"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-26-6",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 2,
+      "sousTheme": "Jeux olympiques",
+      "explication": "De gauche à droite, les anneaux sont bleu, jaune, noir, vert et rouge.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-26:6",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle est la couleur de l’anneau olympique placé le plus à gauche, côté mât ?",
+      "choix": [
+        "Le vert",
+        "Le jaune",
+        "Le bleu",
+        "Le rouge"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Bleu"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-26-12",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 2,
+      "sousTheme": "Jeux olympiques",
+      "explication": "Le biathlon, lui, associe le ski de fond et le tir à la carabine.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-26:12",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle discipline olympique associe le saut à ski et le ski de fond ?",
+      "choix": [
+        "Le snowboard",
+        "Le combiné nordique",
+        "Le curling",
+        "Le biathlon"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Combiné nordique"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-26-14",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 2,
+      "sousTheme": "Jeux olympiques",
+      "explication": "De 1984 à 2008, elle remporte quatre médailles olympiques, dont l’or sur route en 1996.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-26:14",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle cycliste française a participé à sept éditions des Jeux olympiques ?",
+      "choix": [
+        "Marion Rousse",
+        "Pauline Ferrand-Prévot",
+        "Félicia Ballanger",
+        "Jeannie Longo"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Longo"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-26-20",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 2,
+      "sousTheme": "Jeux olympiques",
+      "explication": "À Atlanta, Carl Lewis remporte sa neuvième et dernière médaille d’or olympique.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-26:20",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel athlète a été champion olympique du saut en longueur à Atlanta en 1996 ?",
+      "choix": [
+        "Dwight Phillips",
+        "Linford Christie",
+        "Michael Johnson",
+        "Carl Lewis"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Lewis"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-26-24",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 2,
+      "sousTheme": "Jeux olympiques",
+      "explication": "Londres a accueilli les Jeux en 1908, 1948 et 2012.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-26:24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle ville a été la première à accueillir trois fois les Jeux olympiques d’été ?",
+      "choix": [
+        "Londres",
+        "Los Angeles",
+        "Athènes",
+        "Paris"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-26-28",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 2,
+      "sousTheme": "Jeux olympiques",
+      "explication": "L’ourson Misha a été dessiné par l’illustrateur Victor Tchijikov.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-26:28",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel animal était la mascotte des Jeux olympiques de Moscou, en 1980 ?",
+      "choix": [
+        "Un ours",
+        "Un loup",
+        "Un élan",
+        "Un renne"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Misha",
+        "Ours"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-26-2",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 2,
+      "sousTheme": "Jeux olympiques",
+      "explication": "Le bassin de 50 mètres compte dix couloirs, dont seuls les huit centraux sont utilisés en finale.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-26:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Combien de couloirs compte une piscine olympique homologuée pour les grandes compétitions ?",
+      "choix": [
+        "12",
+        "10",
+        "14",
+        "6"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Dix"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-211-4",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 2,
+      "sousTheme": "Jeux olympiques",
+      "explication": "La suspension fait suite à la révélation d’un dopage organisé lors des Jeux de Sotchi, en 2014.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-211:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel pays a été suspendu des Jeux d’hiver de 2018, ses sportifs autorisés concourant sous bannière neutre ?",
+      "choix": [
+        "Le Nigeria",
+        "La Jamaïque",
+        "La Malaisie",
+        "La Russie"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-26-15",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 3,
+      "sousTheme": "Jeux olympiques",
+      "explication": "Le lancer du marteau féminin fait son entrée au programme olympique à Sydney.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-26:15",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel engin les athlètes féminines ne lancent-elles aux Jeux olympiques que depuis 2000 ?",
+      "choix": [
+        "Le disque",
+        "Le poids",
+        "Le javelot",
+        "Le marteau"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Marteau"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-26-16",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 3,
+      "sousTheme": "Jeux olympiques",
+      "explication": "Dans les relais, le témoin doit être transmis dans une zone délimitée.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-26:16",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel accessoire d’athlétisme doit peser au moins 50 grammes ?",
+      "choix": [
+        "Le sifflet",
+        "Le témoin",
+        "Le disque",
+        "Le javelot"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Témoin"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-211-12",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 3,
+      "sousTheme": "Jeux olympiques",
+      "explication": "Le tigre blanc est un animal protecteur dans la tradition coréenne ; Hodori était la mascotte de Séoul 1988.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-211:12",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Comment s’appelait le tigre blanc, mascotte des Jeux olympiques d’hiver de 2018 ?",
+      "choix": [
+        "Hodori",
+        "Roni",
+        "Soohorang",
+        "Fuwa"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-26-23",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 3,
+      "sousTheme": "Jeux olympiques",
+      "explication": "Ancien skipper olympique, il préside le CIO jusqu’en 2013.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-26:23",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel chirurgien orthopédiste belge est élu président du Comité international olympique en 2001 ?",
+      "choix": [
+        "Thomas Bach",
+        "Juan Antonio Samaranch",
+        "Jean-Claude Killy",
+        "Jacques Rogge"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Rogge"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-26-27",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 3,
+      "sousTheme": "Jeux olympiques",
+      "explication": "Surnommé « Éric l’anguille », il découvrait le bassin olympique de 50 mètres.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-26:27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel nageur de Guinée équatoriale est devenu célèbre en nageant très lentement un 100 m à Sydney, en 2000 ?",
+      "choix": [
+        "Éric Moussambani",
+        "Bill Kirby",
+        "Ian Thorpe",
+        "Jens Kruppa"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Moussambani"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-26-22",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 3,
+      "sousTheme": "Jeux olympiques",
+      "explication": "Le pentathlon moderne associe escrime, natation, équitation et une épreuve combinée de course et de tir.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-26:22",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Lequel de ces sports ne fait pas partie du pentathlon moderne ?",
+      "choix": [
+        "La natation",
+        "L’escrime",
+        "Le cyclisme",
+        "Le tir au pistolet"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-70-2",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 2,
+      "sousTheme": "Jeux olympiques",
+      "explication": "Les Jeux reprennent à Londres en 1948 ; ceux de 1916 avaient déjà été annulés pendant la Première Guerre mondiale.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-70:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelles éditions des Jeux olympiques d’été ont été annulées à cause de la Seconde Guerre mondiale ?",
+      "choix": [
+        "1936 et 1940",
+        "1944 et 1948",
+        "1940 et 1944",
+        "1932 et 1936"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "1940 et 1944"
+      ],
+      "typeReponse": "date"
+    }
+  ]
+}

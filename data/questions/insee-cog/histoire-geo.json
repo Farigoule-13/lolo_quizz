@@ -1,0 +1,4764 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "insee-cog-histoire-geo",
+    "nom": "histoire-geo",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "Etalab-2.0",
+    "attribution": "Source : Insee (Insee), questions adaptées pour Quiz Party. Source : Insee, Code officiel géographique au 1er janvier 2026. Questions adaptées.",
+    "sourceUrl": "https://www.insee.fr/fr/information/8740222",
+    "importeLe": "2026-12-14"
+  },
+  "questions": [
+    {
+      "id": "qp-cog-cheflieu-01",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Bourg-en-Bresse comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 01, CHEFLIEU 01053",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Ain » ?",
+      "choix": [
+        "Moulins",
+        "Bourg-en-Bresse",
+        "Privas",
+        "Aurillac"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-01",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Ain » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 01, REG 84",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Ain » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-02",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Laon comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 02, CHEFLIEU 02408",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Aisne » ?",
+      "choix": [
+        "Lille",
+        "Beauvais",
+        "Laon",
+        "Arras"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-02",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Aisne » relevait de la région « Hauts-de-France ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 02, REG 32",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Aisne » relevait de la région « Pays de la Loire ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-03",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Moulins comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 03, CHEFLIEU 03190",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Allier » ?",
+      "choix": [
+        "Bourg-en-Bresse",
+        "Moulins",
+        "Privas",
+        "Aurillac"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-03",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Allier » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 03, REG 84",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Allier » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-04",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Digne-les-Bains comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 04, CHEFLIEU 04070",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Alpes-de-Haute-Provence » ?",
+      "choix": [
+        "Gap",
+        "Digne-les-Bains",
+        "Nice",
+        "Marseille"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-04",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Alpes-de-Haute-Provence » relevait de la région « Provence-Alpes-Côte d'Azur ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 04, REG 93",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Alpes-de-Haute-Provence » relevait de la région « Bourgogne-Franche-Comté ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-05",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Gap comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 05, CHEFLIEU 05061",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Hautes-Alpes » ?",
+      "choix": [
+        "Gap",
+        "Digne-les-Bains",
+        "Nice",
+        "Marseille"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-05",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Hautes-Alpes » relevait de la région « Provence-Alpes-Côte d'Azur ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 05, REG 93",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Hautes-Alpes » relevait de la région « Provence-Alpes-Côte d'Azur ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-06",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Nice comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 06, CHEFLIEU 06088",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Alpes-Maritimes » ?",
+      "choix": [
+        "Gap",
+        "Digne-les-Bains",
+        "Nice",
+        "Marseille"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-06",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Alpes-Maritimes » relevait de la région « Provence-Alpes-Côte d'Azur ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 06, REG 93",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Alpes-Maritimes » relevait de la région « Bourgogne-Franche-Comté ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-07",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Privas comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 07, CHEFLIEU 07186",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Ardèche » ?",
+      "choix": [
+        "Moulins",
+        "Bourg-en-Bresse",
+        "Aurillac",
+        "Privas"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-07",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Ardèche » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 07, REG 84",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Ardèche » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-08",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Charleville-Mézières comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 08, CHEFLIEU 08105",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Ardennes » ?",
+      "choix": [
+        "Troyes",
+        "Châlons-en-Champagne",
+        "Chaumont",
+        "Charleville-Mézières"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-08",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Ardennes » relevait de la région « Grand Est ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 08, REG 44",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Ardennes » relevait de la région « Occitanie ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-09",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Foix comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 09, CHEFLIEU 09122",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Ariège » ?",
+      "choix": [
+        "Carcassonne",
+        "Rodez",
+        "Foix",
+        "Nîmes"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-09",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Ariège » relevait de la région « Occitanie ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 09, REG 76",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Ariège » relevait de la région « Occitanie ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-10",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Troyes comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 10, CHEFLIEU 10387",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Aube » ?",
+      "choix": [
+        "Troyes",
+        "Charleville-Mézières",
+        "Châlons-en-Champagne",
+        "Chaumont"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-10",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Aube » relevait de la région « Grand Est ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 10, REG 44",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Aube » relevait de la région « Occitanie ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-11",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Carcassonne comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 11, CHEFLIEU 11069",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Aude » ?",
+      "choix": [
+        "Rodez",
+        "Carcassonne",
+        "Foix",
+        "Nîmes"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-11",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Aude » relevait de la région « Occitanie ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 11, REG 76",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Aude » relevait de la région « Occitanie ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-12",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Rodez comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 12, CHEFLIEU 12202",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Aveyron » ?",
+      "choix": [
+        "Carcassonne",
+        "Foix",
+        "Nîmes",
+        "Rodez"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-12",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Aveyron » relevait de la région « Occitanie ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 12, REG 76",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Aveyron » relevait de la région « Grand Est ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-13",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Marseille comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 13, CHEFLIEU 13055",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Bouches-du-Rhône » ?",
+      "choix": [
+        "Nice",
+        "Gap",
+        "Digne-les-Bains",
+        "Marseille"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-13",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Bouches-du-Rhône » relevait de la région « Provence-Alpes-Côte d'Azur ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 13, REG 93",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Bouches-du-Rhône » relevait de la région « Provence-Alpes-Côte d'Azur ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-14",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Caen comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 14, CHEFLIEU 14118",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Calvados » ?",
+      "choix": [
+        "Évreux",
+        "Caen",
+        "Saint-Lô",
+        "Alençon"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-14",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Calvados » relevait de la région « Normandie ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 14, REG 28",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Calvados » relevait de la région « Occitanie ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-15",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Aurillac comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 15, CHEFLIEU 15014",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Cantal » ?",
+      "choix": [
+        "Privas",
+        "Valence",
+        "Aurillac",
+        "Moulins"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-15",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Cantal » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 15, REG 84",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Cantal » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-16",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Angoulême comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 16, CHEFLIEU 16015",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Charente » ?",
+      "choix": [
+        "Angoulême",
+        "La Rochelle",
+        "Tulle",
+        "Guéret"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-16",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Charente » relevait de la région « Nouvelle-Aquitaine ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 16, REG 75",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Charente » relevait de la région « Centre-Val de Loire ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-17",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne La Rochelle comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 17, CHEFLIEU 17300",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Charente-Maritime » ?",
+      "choix": [
+        "Angoulême",
+        "Tulle",
+        "Guéret",
+        "La Rochelle"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-17",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Charente-Maritime » relevait de la région « Nouvelle-Aquitaine ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 17, REG 75",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Charente-Maritime » relevait de la région « Nouvelle-Aquitaine ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-18",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Bourges comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 18, CHEFLIEU 18033",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Cher » ?",
+      "choix": [
+        "Chartres",
+        "Bourges",
+        "Châteauroux",
+        "Tours"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-18",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Cher » relevait de la région « Centre-Val de Loire ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 18, REG 24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Cher » relevait de la région « Nouvelle-Aquitaine ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-19",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Tulle comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 19, CHEFLIEU 19272",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Corrèze » ?",
+      "choix": [
+        "La Rochelle",
+        "Tulle",
+        "Angoulême",
+        "Guéret"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-19",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Corrèze » relevait de la région « Nouvelle-Aquitaine ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 19, REG 75",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Corrèze » relevait de la région « Nouvelle-Aquitaine ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-21",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Dijon comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 21, CHEFLIEU 21231",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Côte-d'Or » ?",
+      "choix": [
+        "Besançon",
+        "Lons-le-Saunier",
+        "Nevers",
+        "Dijon"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-21",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Côte-d'Or » relevait de la région « Bourgogne-Franche-Comté ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 21, REG 27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Côte-d'Or » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-22",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Saint-Brieuc comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 22, CHEFLIEU 22278",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Côtes-d'Armor » ?",
+      "choix": [
+        "Saint-Brieuc",
+        "Quimper",
+        "Rennes",
+        "Vannes"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-22",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Côtes-d'Armor » relevait de la région « Bretagne ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 22, REG 53",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Côtes-d'Armor » relevait de la région « Bretagne ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-23",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Guéret comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 23, CHEFLIEU 23096",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Creuse » ?",
+      "choix": [
+        "Périgueux",
+        "Tulle",
+        "La Rochelle",
+        "Guéret"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-23",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Creuse » relevait de la région « Nouvelle-Aquitaine ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 23, REG 75",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Creuse » relevait de la région « Centre-Val de Loire ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-24",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Périgueux comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 24, CHEFLIEU 24322",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Dordogne » ?",
+      "choix": [
+        "Guéret",
+        "Périgueux",
+        "Tulle",
+        "La Rochelle"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-24",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Dordogne » relevait de la région « Nouvelle-Aquitaine ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 24, REG 75",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Dordogne » relevait de la région « Nouvelle-Aquitaine ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-25",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Besançon comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 25, CHEFLIEU 25056",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Doubs » ?",
+      "choix": [
+        "Besançon",
+        "Dijon",
+        "Lons-le-Saunier",
+        "Nevers"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-25",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Doubs » relevait de la région « Bourgogne-Franche-Comté ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 25, REG 27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Doubs » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-26",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Valence comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 26, CHEFLIEU 26362",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Drôme » ?",
+      "choix": [
+        "Aurillac",
+        "Valence",
+        "Grenoble",
+        "Saint-Étienne"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-26",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Drôme » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 26, REG 84",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Drôme » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-27",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Évreux comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 27, CHEFLIEU 27229",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Eure » ?",
+      "choix": [
+        "Évreux",
+        "Caen",
+        "Saint-Lô",
+        "Alençon"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-27",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Eure » relevait de la région « Normandie ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 27, REG 28",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Eure » relevait de la région « Occitanie ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-28",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Chartres comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 28, CHEFLIEU 28085",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Eure-et-Loir » ?",
+      "choix": [
+        "Châteauroux",
+        "Chartres",
+        "Tours",
+        "Bourges"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-28",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Eure-et-Loir » relevait de la région « Centre-Val de Loire ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 28, REG 24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Eure-et-Loir » relevait de la région « Centre-Val de Loire ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-29",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Quimper comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 29, CHEFLIEU 29232",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Finistère » ?",
+      "choix": [
+        "Quimper",
+        "Rennes",
+        "Saint-Brieuc",
+        "Vannes"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-29",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Finistère » relevait de la région « Bretagne ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 29, REG 53",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Finistère » relevait de la région « Occitanie ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-2a",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Ajaccio comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 2A, CHEFLIEU 2A004",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Corse-du-Sud » ?",
+      "choix": [
+        "Bastia",
+        "Tulle",
+        "Dijon",
+        "Ajaccio"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-2a",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Corse-du-Sud » relevait de la région « Corse ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 2A, REG 94",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Corse-du-Sud » relevait de la région « Corse ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-2b",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Bastia comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 2B, CHEFLIEU 2B033",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Haute-Corse » ?",
+      "choix": [
+        "Ajaccio",
+        "Bastia",
+        "Tulle",
+        "Dijon"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-2b",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Haute-Corse » relevait de la région « Corse ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 2B, REG 94",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Haute-Corse » relevait de la région « Guyane ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-30",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Nîmes comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 30, CHEFLIEU 30189",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Gard » ?",
+      "choix": [
+        "Toulouse",
+        "Nîmes",
+        "Auch",
+        "Montpellier"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-30",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Gard » relevait de la région « Occitanie ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 30, REG 76",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Gard » relevait de la région « Occitanie ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-31",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Toulouse comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 31, CHEFLIEU 31555",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Haute-Garonne » ?",
+      "choix": [
+        "Nîmes",
+        "Auch",
+        "Montpellier",
+        "Toulouse"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-31",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Haute-Garonne » relevait de la région « Occitanie ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 31, REG 76",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Haute-Garonne » relevait de la région « Normandie ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-32",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Auch comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 32, CHEFLIEU 32013",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Gers » ?",
+      "choix": [
+        "Toulouse",
+        "Auch",
+        "Nîmes",
+        "Montpellier"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-32",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Gers » relevait de la région « Occitanie ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 32, REG 76",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Gers » relevait de la région « Occitanie ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-33",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Bordeaux comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 33, CHEFLIEU 33063",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Gironde » ?",
+      "choix": [
+        "Mont-de-Marsan",
+        "Périgueux",
+        "Bordeaux",
+        "Guéret"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-33",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Gironde » relevait de la région « Nouvelle-Aquitaine ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 33, REG 75",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Gironde » relevait de la région « Centre-Val de Loire ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-34",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Montpellier comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 34, CHEFLIEU 34172",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Hérault » ?",
+      "choix": [
+        "Auch",
+        "Montpellier",
+        "Toulouse",
+        "Nîmes"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-34",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Hérault » relevait de la région « Occitanie ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 34, REG 76",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Hérault » relevait de la région « Occitanie ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-35",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Rennes comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 35, CHEFLIEU 35238",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Ille-et-Vilaine » ?",
+      "choix": [
+        "Rennes",
+        "Quimper",
+        "Saint-Brieuc",
+        "Vannes"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-35",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Ille-et-Vilaine » relevait de la région « Bretagne ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 35, REG 53",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Ille-et-Vilaine » relevait de la région « Occitanie ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-36",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Châteauroux comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 36, CHEFLIEU 36044",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Indre » ?",
+      "choix": [
+        "Tours",
+        "Châteauroux",
+        "Blois",
+        "Chartres"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-36",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Indre » relevait de la région « Centre-Val de Loire ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 36, REG 24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Indre » relevait de la région « Centre-Val de Loire ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-37",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Tours comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 37, CHEFLIEU 37261",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Indre-et-Loire » ?",
+      "choix": [
+        "Tours",
+        "Châteauroux",
+        "Blois",
+        "Orléans"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-37",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Indre-et-Loire » relevait de la région « Centre-Val de Loire ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 37, REG 24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Indre-et-Loire » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-38",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Grenoble comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 38, CHEFLIEU 38185",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Isère » ?",
+      "choix": [
+        "Saint-Étienne",
+        "Le Puy-en-Velay",
+        "Valence",
+        "Grenoble"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-38",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Isère » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 38, REG 84",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Isère » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-39",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Lons-le-Saunier comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 39, CHEFLIEU 39300",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Jura » ?",
+      "choix": [
+        "Besançon",
+        "Dijon",
+        "Lons-le-Saunier",
+        "Nevers"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-39",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Jura » relevait de la région « Bourgogne-Franche-Comté ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 39, REG 27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Jura » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-40",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Mont-de-Marsan comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 40, CHEFLIEU 40192",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Landes » ?",
+      "choix": [
+        "Bordeaux",
+        "Mont-de-Marsan",
+        "Agen",
+        "Périgueux"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-40",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Landes » relevait de la région « Nouvelle-Aquitaine ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 40, REG 75",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Landes » relevait de la région « Nouvelle-Aquitaine ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-41",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Blois comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 41, CHEFLIEU 41018",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Loir-et-Cher » ?",
+      "choix": [
+        "Tours",
+        "Orléans",
+        "Blois",
+        "Châteauroux"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-41",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Loir-et-Cher » relevait de la région « Centre-Val de Loire ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 41, REG 24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Loir-et-Cher » relevait de la région « Nouvelle-Aquitaine ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-42",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Saint-Étienne comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 42, CHEFLIEU 42218",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Loire » ?",
+      "choix": [
+        "Le Puy-en-Velay",
+        "Grenoble",
+        "Valence",
+        "Saint-Étienne"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-42",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Loire » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 42, REG 84",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Loire » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-43",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Le Puy-en-Velay comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 43, CHEFLIEU 43157",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Haute-Loire » ?",
+      "choix": [
+        "Saint-Étienne",
+        "Le Puy-en-Velay",
+        "Grenoble",
+        "Valence"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-43",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Haute-Loire » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 43, REG 84",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Haute-Loire » relevait de la région « Centre-Val de Loire ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-44",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Nantes comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 44, CHEFLIEU 44109",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Loire-Atlantique » ?",
+      "choix": [
+        "Nantes",
+        "Angers",
+        "Laval",
+        "Le Mans"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-44",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Loire-Atlantique » relevait de la région « Pays de la Loire ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 44, REG 52",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Loire-Atlantique » relevait de la région « Pays de la Loire ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-45",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Orléans comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 45, CHEFLIEU 45234",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Loiret » ?",
+      "choix": [
+        "Orléans",
+        "Blois",
+        "Tours",
+        "Châteauroux"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-45",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Loiret » relevait de la région « Centre-Val de Loire ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 45, REG 24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Loiret » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-46",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Cahors comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 46, CHEFLIEU 46042",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Lot » ?",
+      "choix": [
+        "Mende",
+        "Montpellier",
+        "Auch",
+        "Cahors"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-46",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Lot » relevait de la région « Occitanie ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 46, REG 76",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Lot » relevait de la région « Occitanie ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-47",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Agen comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 47, CHEFLIEU 47001",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Lot-et-Garonne » ?",
+      "choix": [
+        "Mont-de-Marsan",
+        "Bordeaux",
+        "Agen",
+        "Pau"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-47",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Lot-et-Garonne » relevait de la région « Nouvelle-Aquitaine ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 47, REG 75",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Lot-et-Garonne » relevait de la région « Centre-Val de Loire ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-48",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Mende comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 48, CHEFLIEU 48095",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Lozère » ?",
+      "choix": [
+        "Cahors",
+        "Montpellier",
+        "Mende",
+        "Auch"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-48",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Lozère » relevait de la région « Occitanie ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 48, REG 76",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Lozère » relevait de la région « Occitanie ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-49",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Angers comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 49, CHEFLIEU 49007",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Maine-et-Loire » ?",
+      "choix": [
+        "Laval",
+        "Nantes",
+        "Angers",
+        "Le Mans"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-49",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Maine-et-Loire » relevait de la région « Pays de la Loire ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 49, REG 52",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Maine-et-Loire » relevait de la région « Hauts-de-France ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-50",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Saint-Lô comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 50, CHEFLIEU 50502",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Manche » ?",
+      "choix": [
+        "Saint-Lô",
+        "Alençon",
+        "Évreux",
+        "Rouen"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-50",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Manche » relevait de la région « Normandie ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 50, REG 28",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Manche » relevait de la région « Normandie ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-51",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Châlons-en-Champagne comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 51, CHEFLIEU 51108",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Marne » ?",
+      "choix": [
+        "Chaumont",
+        "Châlons-en-Champagne",
+        "Nancy",
+        "Bar-le-Duc"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-51",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Marne » relevait de la région « Grand Est ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 51, REG 44",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Marne » relevait de la région « Normandie ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-52",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Chaumont comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 52, CHEFLIEU 52121",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Haute-Marne » ?",
+      "choix": [
+        "Châlons-en-Champagne",
+        "Nancy",
+        "Chaumont",
+        "Bar-le-Duc"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-52",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Haute-Marne » relevait de la région « Grand Est ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 52, REG 44",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Haute-Marne » relevait de la région « Grand Est ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-53",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Laval comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 53, CHEFLIEU 53130",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Mayenne » ?",
+      "choix": [
+        "Angers",
+        "Laval",
+        "Nantes",
+        "Le Mans"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-53",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Mayenne » relevait de la région « Pays de la Loire ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 53, REG 52",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Mayenne » relevait de la région « Hauts-de-France ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-54",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Nancy comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 54, CHEFLIEU 54395",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Meurthe-et-Moselle » ?",
+      "choix": [
+        "Bar-le-Duc",
+        "Nancy",
+        "Chaumont",
+        "Châlons-en-Champagne"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-54",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Meurthe-et-Moselle » relevait de la région « Grand Est ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 54, REG 44",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Meurthe-et-Moselle » relevait de la région « Grand Est ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-55",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Bar-le-Duc comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 55, CHEFLIEU 55029",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Meuse » ?",
+      "choix": [
+        "Nancy",
+        "Metz",
+        "Bar-le-Duc",
+        "Chaumont"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-55",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Meuse » relevait de la région « Grand Est ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 55, REG 44",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Meuse » relevait de la région « Normandie ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-56",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Vannes comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 56, CHEFLIEU 56260",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Morbihan » ?",
+      "choix": [
+        "Rennes",
+        "Vannes",
+        "Quimper",
+        "Saint-Brieuc"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-56",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Morbihan » relevait de la région « Bretagne ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 56, REG 53",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Morbihan » relevait de la région « Bretagne ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-57",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Metz comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 57, CHEFLIEU 57463",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Moselle » ?",
+      "choix": [
+        "Metz",
+        "Bar-le-Duc",
+        "Nancy",
+        "Chaumont"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-57",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Moselle » relevait de la région « Grand Est ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 57, REG 44",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Moselle » relevait de la région « Normandie ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-58",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Nevers comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 58, CHEFLIEU 58194",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Nièvre » ?",
+      "choix": [
+        "Nevers",
+        "Vesoul",
+        "Mâcon",
+        "Lons-le-Saunier"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-58",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Nièvre » relevait de la région « Bourgogne-Franche-Comté ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 58, REG 27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Nièvre » relevait de la région « Bourgogne-Franche-Comté ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-59",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Lille comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 59, CHEFLIEU 59350",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Nord » ?",
+      "choix": [
+        "Beauvais",
+        "Arras",
+        "Lille",
+        "Amiens"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-59",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Nord » relevait de la région « Hauts-de-France ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 59, REG 32",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Nord » relevait de la région « Pays de la Loire ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-60",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Beauvais comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 60, CHEFLIEU 60057",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Oise » ?",
+      "choix": [
+        "Beauvais",
+        "Lille",
+        "Arras",
+        "Amiens"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-60",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Oise » relevait de la région « Hauts-de-France ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 60, REG 32",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Oise » relevait de la région « Hauts-de-France ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-61",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Alençon comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 61, CHEFLIEU 61001",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Orne » ?",
+      "choix": [
+        "Saint-Lô",
+        "Rouen",
+        "Alençon",
+        "Évreux"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-61",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Orne » relevait de la région « Normandie ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 61, REG 28",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Orne » relevait de la région « Grand Est ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-62",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Arras comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 62, CHEFLIEU 62041",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Pas-de-Calais » ?",
+      "choix": [
+        "Arras",
+        "Beauvais",
+        "Lille",
+        "Amiens"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-62",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Pas-de-Calais » relevait de la région « Hauts-de-France ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 62, REG 32",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Pas-de-Calais » relevait de la région « Hauts-de-France ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-63",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Clermont-Ferrand comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 63, CHEFLIEU 63113",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Puy-de-Dôme » ?",
+      "choix": [
+        "Lyon",
+        "Clermont-Ferrand",
+        "Chambéry",
+        "Annecy"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-63",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Puy-de-Dôme » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 63, REG 84",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Puy-de-Dôme » relevait de la région « Centre-Val de Loire ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-64",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Pau comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 64, CHEFLIEU 64445",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Pyrénées-Atlantiques » ?",
+      "choix": [
+        "Pau",
+        "Niort",
+        "Agen",
+        "Poitiers"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-64",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Pyrénées-Atlantiques » relevait de la région « Nouvelle-Aquitaine ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 64, REG 75",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Pyrénées-Atlantiques » relevait de la région « Nouvelle-Aquitaine ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-65",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Tarbes comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 65, CHEFLIEU 65440",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Hautes-Pyrénées » ?",
+      "choix": [
+        "Perpignan",
+        "Albi",
+        "Mende",
+        "Tarbes"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-65",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Hautes-Pyrénées » relevait de la région « Occitanie ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 65, REG 76",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Hautes-Pyrénées » relevait de la région « Grand Est ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-66",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Perpignan comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 66, CHEFLIEU 66136",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Pyrénées-Orientales » ?",
+      "choix": [
+        "Perpignan",
+        "Tarbes",
+        "Albi",
+        "Montauban"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-66",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Pyrénées-Orientales » relevait de la région « Occitanie ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 66, REG 76",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Pyrénées-Orientales » relevait de la région « Occitanie ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-67",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Strasbourg comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 67, CHEFLIEU 67482",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Bas-Rhin » ?",
+      "choix": [
+        "Colmar",
+        "Strasbourg",
+        "Metz",
+        "Bar-le-Duc"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-67",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Bas-Rhin » relevait de la région « Grand Est ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 67, REG 44",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Bas-Rhin » relevait de la région « Occitanie ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-68",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Colmar comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 68, CHEFLIEU 68066",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Haut-Rhin » ?",
+      "choix": [
+        "Colmar",
+        "Strasbourg",
+        "Metz",
+        "Bar-le-Duc"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-68",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Haut-Rhin » relevait de la région « Grand Est ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 68, REG 44",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Haut-Rhin » relevait de la région « Grand Est ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-69",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Lyon comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 69, CHEFLIEU 69123",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Rhône » ?",
+      "choix": [
+        "Chambéry",
+        "Annecy",
+        "Clermont-Ferrand",
+        "Lyon"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-69",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Rhône » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 69, REG 84",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Rhône » relevait de la région « Centre-Val de Loire ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-70",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Vesoul comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 70, CHEFLIEU 70550",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Haute-Saône » ?",
+      "choix": [
+        "Mâcon",
+        "Nevers",
+        "Vesoul",
+        "Auxerre"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-70",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Haute-Saône » relevait de la région « Bourgogne-Franche-Comté ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 70, REG 27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Haute-Saône » relevait de la région « Bourgogne-Franche-Comté ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-71",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Mâcon comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 71, CHEFLIEU 71270",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Saône-et-Loire » ?",
+      "choix": [
+        "Vesoul",
+        "Nevers",
+        "Auxerre",
+        "Mâcon"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-71",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Saône-et-Loire » relevait de la région « Bourgogne-Franche-Comté ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 71, REG 27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Saône-et-Loire » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-72",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Le Mans comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 72, CHEFLIEU 72181",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Sarthe » ?",
+      "choix": [
+        "La Roche-sur-Yon",
+        "Laval",
+        "Angers",
+        "Le Mans"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-72",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Sarthe » relevait de la région « Pays de la Loire ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 72, REG 52",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Sarthe » relevait de la région « Pays de la Loire ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-73",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Chambéry comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 73, CHEFLIEU 73065",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Savoie » ?",
+      "choix": [
+        "Annecy",
+        "Lyon",
+        "Clermont-Ferrand",
+        "Chambéry"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-73",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Savoie » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 73, REG 84",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Savoie » relevait de la région « Centre-Val de Loire ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-74",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Annecy comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 74, CHEFLIEU 74010",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Haute-Savoie » ?",
+      "choix": [
+        "Chambéry",
+        "Annecy",
+        "Lyon",
+        "Clermont-Ferrand"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-74",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Haute-Savoie » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 74, REG 84",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Haute-Savoie » relevait de la région « Auvergne-Rhône-Alpes ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-75",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Paris comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 75, CHEFLIEU 75056",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Paris » ?",
+      "choix": [
+        "Melun",
+        "Versailles",
+        "Paris",
+        "Évry-Courcouronnes"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-75",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Paris » relevait de la région « Île-de-France ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 75, REG 11",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Paris » relevait de la région « Hauts-de-France ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-76",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Rouen comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 76, CHEFLIEU 76540",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Seine-Maritime » ?",
+      "choix": [
+        "Alençon",
+        "Rouen",
+        "Saint-Lô",
+        "Évreux"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-76",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Seine-Maritime » relevait de la région « Normandie ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 76, REG 28",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Seine-Maritime » relevait de la région « Normandie ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-77",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Melun comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 77, CHEFLIEU 77288",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Seine-et-Marne » ?",
+      "choix": [
+        "Versailles",
+        "Melun",
+        "Paris",
+        "Évry-Courcouronnes"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-77",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Seine-et-Marne » relevait de la région « Île-de-France ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 77, REG 11",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Seine-et-Marne » relevait de la région « Hauts-de-France ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-78",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Versailles comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 78, CHEFLIEU 78646",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Yvelines » ?",
+      "choix": [
+        "Versailles",
+        "Melun",
+        "Paris",
+        "Évry-Courcouronnes"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-78",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Yvelines » relevait de la région « Île-de-France ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 78, REG 11",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Yvelines » relevait de la région « Île-de-France ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-79",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Niort comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 79, CHEFLIEU 79191",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Deux-Sèvres » ?",
+      "choix": [
+        "Poitiers",
+        "Limoges",
+        "Pau",
+        "Niort"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-79",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Deux-Sèvres » relevait de la région « Nouvelle-Aquitaine ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 79, REG 75",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Deux-Sèvres » relevait de la région « Centre-Val de Loire ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-80",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Amiens comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 80, CHEFLIEU 80021",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Somme » ?",
+      "choix": [
+        "Arras",
+        "Beauvais",
+        "Lille",
+        "Amiens"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-80",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Somme » relevait de la région « Hauts-de-France ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 80, REG 32",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Somme » relevait de la région « Hauts-de-France ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-81",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Albi comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 81, CHEFLIEU 81004",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Tarn » ?",
+      "choix": [
+        "Albi",
+        "Montauban",
+        "Perpignan",
+        "Tarbes"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-81",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Tarn » relevait de la région « Occitanie ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 81, REG 76",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Tarn » relevait de la région « Normandie ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-82",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Montauban comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 82, CHEFLIEU 82121",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Tarn-et-Garonne » ?",
+      "choix": [
+        "Albi",
+        "Perpignan",
+        "Montauban",
+        "Tarbes"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-82",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Tarn-et-Garonne » relevait de la région « Occitanie ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 82, REG 76",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Tarn-et-Garonne » relevait de la région « Occitanie ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-83",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Toulon comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 83, CHEFLIEU 83137",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Var » ?",
+      "choix": [
+        "Avignon",
+        "Toulon",
+        "Marseille",
+        "Nice"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-83",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Var » relevait de la région « Provence-Alpes-Côte d'Azur ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 83, REG 93",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Var » relevait de la région « Bourgogne-Franche-Comté ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-84",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Avignon comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 84, CHEFLIEU 84007",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Vaucluse » ?",
+      "choix": [
+        "Avignon",
+        "Toulon",
+        "Marseille",
+        "Nice"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-84",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Vaucluse » relevait de la région « Provence-Alpes-Côte d'Azur ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 84, REG 93",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Vaucluse » relevait de la région « Provence-Alpes-Côte d'Azur ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-85",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne La Roche-sur-Yon comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 85, CHEFLIEU 85191",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Vendée » ?",
+      "choix": [
+        "Le Mans",
+        "Laval",
+        "Angers",
+        "La Roche-sur-Yon"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-85",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Vendée » relevait de la région « Pays de la Loire ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 85, REG 52",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Vendée » relevait de la région « Hauts-de-France ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-86",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Poitiers comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 86, CHEFLIEU 86194",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Vienne » ?",
+      "choix": [
+        "Limoges",
+        "Poitiers",
+        "Niort",
+        "Pau"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-86",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Vienne » relevait de la région « Nouvelle-Aquitaine ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 86, REG 75",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Vienne » relevait de la région « Nouvelle-Aquitaine ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-87",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Limoges comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 87, CHEFLIEU 87085",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Haute-Vienne » ?",
+      "choix": [
+        "Poitiers",
+        "Niort",
+        "Pau",
+        "Limoges"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-87",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Haute-Vienne » relevait de la région « Nouvelle-Aquitaine ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 87, REG 75",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Haute-Vienne » relevait de la région « Centre-Val de Loire ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-88",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Épinal comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 88, CHEFLIEU 88160",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Vosges » ?",
+      "choix": [
+        "Épinal",
+        "Colmar",
+        "Strasbourg",
+        "Metz"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-88",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Vosges » relevait de la région « Grand Est ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 88, REG 44",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Vosges » relevait de la région « Grand Est ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-89",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Auxerre comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 89, CHEFLIEU 89024",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Yonne » ?",
+      "choix": [
+        "Belfort",
+        "Auxerre",
+        "Mâcon",
+        "Vesoul"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-89",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Yonne » relevait de la région « Bourgogne-Franche-Comté ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 89, REG 27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Yonne » relevait de la région « Provence-Alpes-Côte d'Azur ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-90",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Belfort comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 90, CHEFLIEU 90010",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Territoire de Belfort » ?",
+      "choix": [
+        "Auxerre",
+        "Belfort",
+        "Mâcon",
+        "Vesoul"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-90",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Territoire de Belfort » relevait de la région « Bourgogne-Franche-Comté ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 90, REG 27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Territoire de Belfort » relevait de la région « Bourgogne-Franche-Comté ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-91",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Évry-Courcouronnes comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 91, CHEFLIEU 91228",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Essonne » ?",
+      "choix": [
+        "Évry-Courcouronnes",
+        "Nanterre",
+        "Bobigny",
+        "Créteil"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-91",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Essonne » relevait de la région « Île-de-France ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 91, REG 11",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Essonne » relevait de la région « Hauts-de-France ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-92",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Nanterre comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 92, CHEFLIEU 92050",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Hauts-de-Seine » ?",
+      "choix": [
+        "Nanterre",
+        "Évry-Courcouronnes",
+        "Bobigny",
+        "Créteil"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-92",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Hauts-de-Seine » relevait de la région « Île-de-France ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 92, REG 11",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Hauts-de-Seine » relevait de la région « Île-de-France ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-93",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Bobigny comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 93, CHEFLIEU 93008",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Seine-Saint-Denis » ?",
+      "choix": [
+        "Nanterre",
+        "Créteil",
+        "Évry-Courcouronnes",
+        "Bobigny"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-93",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Seine-Saint-Denis » relevait de la région « Île-de-France ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 93, REG 11",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Seine-Saint-Denis » relevait de la région « Hauts-de-France ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-94",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Créteil comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 94, CHEFLIEU 94028",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Val-de-Marne » ?",
+      "choix": [
+        "Bobigny",
+        "Créteil",
+        "Pontoise",
+        "Nanterre"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-94",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Val-de-Marne » relevait de la région « Île-de-France ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 94, REG 11",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Val-de-Marne » relevait de la région « Île-de-France ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-95",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Pontoise comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 95, CHEFLIEU 95500",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Val-d'Oise » ?",
+      "choix": [
+        "Créteil",
+        "Pontoise",
+        "Bobigny",
+        "Nanterre"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-95",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Val-d'Oise » relevait de la région « Île-de-France ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 95, REG 11",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Val-d'Oise » relevait de la région « Hauts-de-France ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-971",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Basse-Terre comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 971, CHEFLIEU 97105",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Guadeloupe » ?",
+      "choix": [
+        "Fort-de-France",
+        "Cayenne",
+        "Basse-Terre",
+        "Saint-Denis"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-971",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Guadeloupe » relevait de la région « Guadeloupe ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 971, REG 01",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Guadeloupe » relevait de la région « Guadeloupe ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-972",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Fort-de-France comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 972, CHEFLIEU 97209",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Martinique » ?",
+      "choix": [
+        "Fort-de-France",
+        "Basse-Terre",
+        "Cayenne",
+        "Saint-Denis"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-972",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Martinique » relevait de la région « Martinique ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 972, REG 02",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Martinique » relevait de la région « Guadeloupe ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-973",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Cayenne comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 973, CHEFLIEU 97302",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Guyane » ?",
+      "choix": [
+        "Fort-de-France",
+        "Cayenne",
+        "Saint-Denis",
+        "Basse-Terre"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-973",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Guyane » relevait de la région « Guyane ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 973, REG 03",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Guyane » relevait de la région « Guyane ».",
+      "solution": true
+    },
+    {
+      "id": "qp-cog-cheflieu-974",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Saint-Denis comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 974, CHEFLIEU 97411",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « La Réunion » ?",
+      "choix": [
+        "Cayenne",
+        "Saint-Denis",
+        "Fort-de-France",
+        "Mamoudzou"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-974",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « La Réunion » relevait de la région « La Réunion ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 974, REG 04",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « La Réunion » relevait de la région « Martinique ».",
+      "solution": false
+    },
+    {
+      "id": "qp-cog-cheflieu-976",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Chefs-lieux de département",
+      "explication": "Au 1er janvier 2026, le Code officiel géographique désigne Mamoudzou comme chef-lieu.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 976, CHEFLIEU 97611",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au 1er janvier 2026, quelle commune était le chef-lieu du département « Mayotte » ?",
+      "choix": [
+        "Saint-Denis",
+        "Cayenne",
+        "Fort-de-France",
+        "Mamoudzou"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-cog-region-976",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Départements et régions",
+      "explication": "Au 1er janvier 2026, le département « Mayotte » relevait de la région « Mayotte ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "insee-cog",
+        "ref": "COG 2026: DEP 976, REG 06",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Au 1er janvier 2026, le département « Mayotte » relevait de la région « Mayotte ».",
+      "solution": true
+    }
+  ]
+}

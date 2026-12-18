@@ -1,0 +1,3574 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "wikipedia-series-tv",
+    "nom": "series-tv",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC-BY-SA-4.0",
+    "attribution": "Wikipédia (Contributeurs de Wikipédia (Primetime Emmy Award for Outstanding Comedy Series); Contributeurs de Wikipédia (Primetime Emmy Award for Outstanding Drama Series); Contributeurs de Wikipédia — British Academy Television Award for Best Drama Series; Contributeurs de Wikipédia — International Emmy Award for Best Drama Series), questions adaptées pour Quiz Party. Contributeurs de Wikipédia (Primetime Emmy Award for Outstanding Drama Series), https://en.wikipedia.org/w/index.php?title=Primetime_Emmy_Award_for_Outstanding_Drama_Series&oldid=1388044668 ; sélection et formulations françaises adaptées. https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://en.wikipedia.org/",
+    "importeLe": "2026-12-15"
+  },
+  "questions": [
+    {
+      "id": "qp-palmares-drama-1970",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Marcus Welby, M.D. a remporté l’Emmy de la meilleure série dramatique en 1970.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:1970",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 1970 ?",
+      "choix": [
+        "The Forsyte Saga",
+        "Ironside",
+        "The Mod Squad",
+        "Marcus Welby, M.D."
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-1971",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "The Bold Ones: The Senator a remporté l’Emmy de la meilleure série dramatique en 1971.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:1971",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 1971 ?",
+      "choix": [
+        "The First Churchills",
+        "Ironside",
+        "The Bold Ones: The Senator",
+        "Marcus Welby, M.D."
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-1972",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Elizabeth R a remporté l’Emmy de la meilleure série dramatique en 1972.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:1972",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Elizabeth R a remporté l’Emmy de la meilleure série dramatique en 1972.",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-drama-1973",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "The Waltons a remporté l’Emmy de la meilleure série dramatique en 1973.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:1973",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 1973 ?",
+      "choix": [
+        "Cannon",
+        "The Waltons",
+        "Columbo",
+        "Hawaii Five-O"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-1974",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Upstairs, Downstairs a remporté l’Emmy de la meilleure série dramatique en 1974.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:1974",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 1974 ?",
+      "choix": [
+        "Kojak",
+        "Upstairs, Downstairs",
+        "Police Story",
+        "The Streets of San Francisco"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-1975",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Upstairs, Downstairs a remporté l’Emmy de la meilleure série dramatique en 1975.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:1975",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Kojak a remporté l’Emmy de la meilleure série dramatique en 1975.",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-drama-1976",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Police Story a remporté l’Emmy de la meilleure série dramatique en 1976.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:1976",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 1976 ?",
+      "choix": [
+        "Baretta",
+        "Columbo",
+        "Police Story",
+        "The Streets of San Francisco"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-1978",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "The Rockford Files a remporté l’Emmy de la meilleure série dramatique en 1978.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:1978",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 1978 ?",
+      "choix": [
+        "Columbo",
+        "Family",
+        "The Rockford Files",
+        "Lou Grant"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-1980",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Lou Grant a remporté l’Emmy de la meilleure série dramatique en 1980.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:1980",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 1980 ?",
+      "choix": [
+        "Lou Grant",
+        "Dallas",
+        "Family",
+        "The Rockford Files"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-1981",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Hill Street Blues a remporté l’Emmy de la meilleure série dramatique en 1981.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:1981",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Hill Street Blues a remporté l’Emmy de la meilleure série dramatique en 1981.",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-drama-1982",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Hill Street Blues a remporté l’Emmy de la meilleure série dramatique en 1982.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:1982",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 1982 ?",
+      "choix": [
+        "Dynasty",
+        "Hill Street Blues",
+        "Fame",
+        "Lou Grant"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-1985",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Cagney & Lacey a remporté l’Emmy de la meilleure série dramatique en 1985.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:1985",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 1985 ?",
+      "choix": [
+        "Hill Street Blues",
+        "Cagney & Lacey",
+        "Miami Vice",
+        "Murder, She Wrote"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-1986",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Cagney & Lacey a remporté l’Emmy de la meilleure série dramatique en 1986.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:1986",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 1986 ?",
+      "choix": [
+        "Hill Street Blues",
+        "Moonlighting",
+        "Cagney & Lacey",
+        "Murder, She Wrote"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-1987",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "L.A. Law a remporté l’Emmy de la meilleure série dramatique en 1987.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:1987",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 1987 ?",
+      "choix": [
+        "Cagney & Lacey",
+        "Moonlighting",
+        "L.A. Law",
+        "Murder, She Wrote"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-1988",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "thirtysomething a remporté l’Emmy de la meilleure série dramatique en 1988.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:1988",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 1988 ?",
+      "choix": [
+        "thirtysomething",
+        "Beauty and the Beast",
+        "L.A. Law",
+        "St. Elsewhere"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-1989",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "L.A. Law a remporté l’Emmy de la meilleure série dramatique en 1989.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:1989",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "L.A. Law a remporté l’Emmy de la meilleure série dramatique en 1989.",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-drama-1992",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Northern Exposure a remporté l’Emmy de la meilleure série dramatique en 1992.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:1992",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "I'll Fly Away a remporté l’Emmy de la meilleure série dramatique en 1992.",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-drama-1993",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Picket Fences a remporté l’Emmy de la meilleure série dramatique en 1993.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:1993",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 1993 ?",
+      "choix": [
+        "Picket Fences",
+        "Homefront",
+        "I'll Fly Away",
+        "Law & Order"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-1994",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Picket Fences a remporté l’Emmy de la meilleure série dramatique en 1994.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:1994",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 1994 ?",
+      "choix": [
+        "Law & Order",
+        "Northern Exposure",
+        "NYPD Blue",
+        "Picket Fences"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-1995",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "NYPD Blue a remporté l’Emmy de la meilleure série dramatique en 1995.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:1995",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 1995 ?",
+      "choix": [
+        "Chicago Hope",
+        "ER",
+        "NYPD Blue",
+        "Law & Order"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-1996",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "ER a remporté l’Emmy de la meilleure série dramatique en 1996.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:1996",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 1996 ?",
+      "choix": [
+        "Chicago Hope",
+        "Law & Order",
+        "ER",
+        "NYPD Blue"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-1997",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Law & Order a remporté l’Emmy de la meilleure série dramatique en 1997.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:1997",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Law & Order a remporté l’Emmy de la meilleure série dramatique en 1997.",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-drama-1998",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "The Practice a remporté l’Emmy de la meilleure série dramatique en 1998.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:1998",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 1998 ?",
+      "choix": [
+        "The Practice",
+        "ER",
+        "Law & Order",
+        "NYPD Blue"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-1999",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "The Practice a remporté l’Emmy de la meilleure série dramatique en 1999.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:1999",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 1999 ?",
+      "choix": [
+        "ER",
+        "Law & Order",
+        "NYPD Blue",
+        "The Practice"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-2000",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "The West Wing a remporté l’Emmy de la meilleure série dramatique en 2000.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:2000",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "ER a remporté l’Emmy de la meilleure série dramatique en 2000.",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-drama-2001",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "The West Wing a remporté l’Emmy de la meilleure série dramatique en 2001.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:2001",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 2001 ?",
+      "choix": [
+        "ER",
+        "The West Wing",
+        "Law & Order",
+        "The Practice"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-2004",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "The Sopranos a remporté l’Emmy de la meilleure série dramatique en 2004.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:2004",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 2004 ?",
+      "choix": [
+        "The Sopranos",
+        "CSI: Crime Scene Investigation",
+        "Joan of Arcadia",
+        "24"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-2005",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Lost a remporté l’Emmy de la meilleure série dramatique en 2005.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:2005",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Lost a remporté l’Emmy de la meilleure série dramatique en 2005.",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-drama-2006",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "24 a remporté l’Emmy de la meilleure série dramatique en 2006.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:2006",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 2006 ?",
+      "choix": [
+        "Grey's Anatomy",
+        "House",
+        "24",
+        "The Sopranos"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-2007",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "The Sopranos a remporté l’Emmy de la meilleure série dramatique en 2007.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:2007",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 2007 ?",
+      "choix": [
+        "The Sopranos",
+        "Boston Legal",
+        "Grey's Anatomy",
+        "Heroes"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-2008",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Mad Men a remporté l’Emmy de la meilleure série dramatique en 2008.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:2008",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Boston Legal a remporté l’Emmy de la meilleure série dramatique en 2008.",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-drama-2009",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Mad Men a remporté l’Emmy de la meilleure série dramatique en 2009.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:2009",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 2009 ?",
+      "choix": [
+        "Big Love",
+        "Breaking Bad",
+        "Mad Men",
+        "Damages"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-2012",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Homeland a remporté l’Emmy de la meilleure série dramatique en 2012.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:2012",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 2012 ?",
+      "choix": [
+        "Boardwalk Empire",
+        "Homeland",
+        "Breaking Bad",
+        "Downton Abbey"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-2013",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Breaking Bad a remporté l’Emmy de la meilleure série dramatique en 2013.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:2013",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Breaking Bad a remporté l’Emmy de la meilleure série dramatique en 2013.",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-drama-2014",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Breaking Bad a remporté l’Emmy de la meilleure série dramatique en 2014.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:2014",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 2014 ?",
+      "choix": [
+        "Downton Abbey",
+        "Game of Thrones",
+        "House of Cards",
+        "Breaking Bad"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-2015",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Game of Thrones a remporté l’Emmy de la meilleure série dramatique en 2015.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:2015",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 2015 ?",
+      "choix": [
+        "Better Call Saul",
+        "Downton Abbey",
+        "Homeland",
+        "Game of Thrones"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-2016",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Game of Thrones a remporté l’Emmy de la meilleure série dramatique en 2016.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:2016",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "The Americans a remporté l’Emmy de la meilleure série dramatique en 2016.",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-drama-2017",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "The Handmaid's Tale a remporté l’Emmy de la meilleure série dramatique en 2017.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:2017",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 2017 ?",
+      "choix": [
+        "The Handmaid's Tale",
+        "Better Call Saul",
+        "The Crown",
+        "House of Cards"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-2020",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Succession a remporté l’Emmy de la meilleure série dramatique en 2020.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:2020",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 2020 ?",
+      "choix": [
+        "Better Call Saul",
+        "Succession",
+        "The Crown",
+        "The Handmaid's Tale"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-2021",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "The Crown a remporté l’Emmy de la meilleure série dramatique en 2021.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:2021",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "The Crown a remporté l’Emmy de la meilleure série dramatique en 2021.",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-drama-2022",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Succession a remporté l’Emmy de la meilleure série dramatique en 2022.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:2022",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 2022 ?",
+      "choix": [
+        "Better Call Saul",
+        "Succession",
+        "Euphoria",
+        "Ozark"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-drama-2024",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "Shōgun a remporté l’Emmy de la meilleure série dramatique en 2024.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:2024",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "The Crown a remporté l’Emmy de la meilleure série dramatique en 2024.",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-drama-2025",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries dramatiques",
+      "explication": "The Pitt a remporté l’Emmy de la meilleure série dramatique en 2025.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "drama:2025",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série dramatique en 2025 ?",
+      "choix": [
+        "Andor",
+        "The Pitt",
+        "The Diplomat",
+        "The Last of Us"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-1970",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "My World and Welcome to It a remporté l’Emmy de la meilleure série comique en 1970.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:1970",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 1970 ?",
+      "choix": [
+        "The Bill Cosby Show",
+        "The Courtship of Eddie's Father",
+        "My World and Welcome to It",
+        "Love, American Style"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-1971",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "All in the Family a remporté l’Emmy de la meilleure série comique en 1971.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:1971",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 1971 ?",
+      "choix": [
+        "All in the Family",
+        "Arnie",
+        "Love, American Style",
+        "The Mary Tyler Moore Show"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-1972",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "All in the Family a remporté l’Emmy de la meilleure série comique en 1972.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:1972",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "All in the Family a remporté l’Emmy de la meilleure série comique en 1972.",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-comedy-1974",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "M*A*S*H a remporté l’Emmy de la meilleure série comique en 1974.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:1974",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 1974 ?",
+      "choix": [
+        "All in the Family",
+        "The Mary Tyler Moore Show",
+        "M*A*S*H",
+        "The Odd Couple"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-1975",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "The Mary Tyler Moore Show a remporté l’Emmy de la meilleure série comique en 1975.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:1975",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "All in the Family a remporté l’Emmy de la meilleure série comique en 1975.",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-comedy-1976",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "The Mary Tyler Moore Show a remporté l’Emmy de la meilleure série comique en 1976.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:1976",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 1976 ?",
+      "choix": [
+        "All in the Family",
+        "The Mary Tyler Moore Show",
+        "Barney Miller",
+        "M*A*S*H"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-1979",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Taxi a remporté l’Emmy de la meilleure série comique en 1979.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:1979",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 1979 ?",
+      "choix": [
+        "All in the Family",
+        "Taxi",
+        "Barney Miller",
+        "M*A*S*H"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-1980",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Taxi a remporté l’Emmy de la meilleure série comique en 1980.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:1980",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Taxi a remporté l’Emmy de la meilleure série comique en 1980.",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-comedy-1982",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Barney Miller a remporté l’Emmy de la meilleure série comique en 1982.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:1982",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 1982 ?",
+      "choix": [
+        "Love, Sidney",
+        "Barney Miller",
+        "M*A*S*H",
+        "Taxi"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-1983",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Cheers a remporté l’Emmy de la meilleure série comique en 1983.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:1983",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Buffalo Bill a remporté l’Emmy de la meilleure série comique en 1983.",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-comedy-1984",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Cheers a remporté l’Emmy de la meilleure série comique en 1984.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:1984",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 1984 ?",
+      "choix": [
+        "Cheers",
+        "Buffalo Bill",
+        "Family Ties",
+        "Kate & Allie"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-1985",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "The Cosby Show a remporté l’Emmy de la meilleure série comique en 1985.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:1985",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 1985 ?",
+      "choix": [
+        "Cheers",
+        "Family Ties",
+        "The Cosby Show",
+        "Kate & Allie"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-1986",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "The Golden Girls a remporté l’Emmy de la meilleure série comique en 1986.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:1986",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 1986 ?",
+      "choix": [
+        "Cheers",
+        "The Cosby Show",
+        "The Golden Girls",
+        "Family Ties"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-1987",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "The Golden Girls a remporté l’Emmy de la meilleure série comique en 1987.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:1987",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 1987 ?",
+      "choix": [
+        "Cheers",
+        "The Cosby Show",
+        "Family Ties",
+        "The Golden Girls"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-1988",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "The Wonder Years a remporté l’Emmy de la meilleure série comique en 1988.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:1988",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "The Wonder Years a remporté l’Emmy de la meilleure série comique en 1988.",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-comedy-1990",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Murphy Brown a remporté l’Emmy de la meilleure série comique en 1990.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:1990",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 1990 ?",
+      "choix": [
+        "Cheers",
+        "Murphy Brown",
+        "Designing Women",
+        "The Golden Girls"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-1992",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Murphy Brown a remporté l’Emmy de la meilleure série comique en 1992.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:1992",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 1992 ?",
+      "choix": [
+        "Murphy Brown",
+        "Brooklyn Bridge",
+        "Cheers",
+        "Home Improvement"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-1993",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Seinfeld a remporté l’Emmy de la meilleure série comique en 1993.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:1993",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 1993 ?",
+      "choix": [
+        "Cheers",
+        "Home Improvement",
+        "Seinfeld",
+        "The Larry Sanders Show"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-1994",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Frasier a remporté l’Emmy de la meilleure série comique en 1994.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:1994",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 1994 ?",
+      "choix": [
+        "Home Improvement",
+        "The Larry Sanders Show",
+        "Frasier",
+        "Mad About You"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-1995",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Frasier a remporté l’Emmy de la meilleure série comique en 1995.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:1995",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 1995 ?",
+      "choix": [
+        "Friends",
+        "The Larry Sanders Show",
+        "Frasier",
+        "Mad About You"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-1999",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Ally McBeal a remporté l’Emmy de la meilleure série comique en 1999.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:1999",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Everybody Loves Raymond a remporté l’Emmy de la meilleure série comique en 1999.",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-comedy-2000",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Will & Grace a remporté l’Emmy de la meilleure série comique en 2000.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:2000",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 2000 ?",
+      "choix": [
+        "Everybody Loves Raymond",
+        "Frasier",
+        "Will & Grace",
+        "Friends"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-2001",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Sex and the City a remporté l’Emmy de la meilleure série comique en 2001.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:2001",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 2001 ?",
+      "choix": [
+        "Everybody Loves Raymond",
+        "Frasier",
+        "Sex and the City",
+        "Malcolm in the Middle"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-2002",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Friends a remporté l’Emmy de la meilleure série comique en 2002.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:2002",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 2002 ?",
+      "choix": [
+        "Curb Your Enthusiasm",
+        "Friends",
+        "Everybody Loves Raymond",
+        "Sex and the City"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-2003",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Everybody Loves Raymond a remporté l’Emmy de la meilleure série comique en 2003.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:2003",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 2003 ?",
+      "choix": [
+        "Curb Your Enthusiasm",
+        "Everybody Loves Raymond",
+        "Friends",
+        "Sex and the City"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-2004",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Arrested Development a remporté l’Emmy de la meilleure série comique en 2004.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:2004",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Arrested Development a remporté l’Emmy de la meilleure série comique en 2004.",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-comedy-2005",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Everybody Loves Raymond a remporté l’Emmy de la meilleure série comique en 2005.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:2005",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 2005 ?",
+      "choix": [
+        "Arrested Development",
+        "Desperate Housewives",
+        "Everybody Loves Raymond",
+        "Scrubs"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-2006",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "The Office a remporté l’Emmy de la meilleure série comique en 2006.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:2006",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 2006 ?",
+      "choix": [
+        "Arrested Development",
+        "Curb Your Enthusiasm",
+        "The Office",
+        "Scrubs"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-2007",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "30 Rock a remporté l’Emmy de la meilleure série comique en 2007.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:2007",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Entourage a remporté l’Emmy de la meilleure série comique en 2007.",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-comedy-2008",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "30 Rock a remporté l’Emmy de la meilleure série comique en 2008.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:2008",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 2008 ?",
+      "choix": [
+        "Curb Your Enthusiasm",
+        "Entourage",
+        "30 Rock",
+        "The Office"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-2010",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Modern Family a remporté l’Emmy de la meilleure série comique en 2010.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:2010",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 2010 ?",
+      "choix": [
+        "Curb Your Enthusiasm",
+        "Modern Family",
+        "Glee",
+        "Nurse Jackie"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-2011",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Modern Family a remporté l’Emmy de la meilleure série comique en 2011.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:2011",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 2011 ?",
+      "choix": [
+        "Modern Family",
+        "The Big Bang Theory",
+        "Glee",
+        "The Office"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-2015",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Veep a remporté l’Emmy de la meilleure série comique en 2015.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:2015",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Louie a remporté l’Emmy de la meilleure série comique en 2015.",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-comedy-2016",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Veep a remporté l’Emmy de la meilleure série comique en 2016.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:2016",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 2016 ?",
+      "choix": [
+        "Black-ish",
+        "Veep",
+        "Master of None",
+        "Modern Family"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-2018",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "The Marvelous Mrs. Maisel a remporté l’Emmy de la meilleure série comique en 2018.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:2018",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 2018 ?",
+      "choix": [
+        "Atlanta",
+        "Barry",
+        "The Marvelous Mrs. Maisel",
+        "Black-ish"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-2019",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Fleabag a remporté l’Emmy de la meilleure série comique en 2019.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:2019",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 2019 ?",
+      "choix": [
+        "Fleabag",
+        "Barry",
+        "The Good Place",
+        "The Marvelous Mrs. Maisel"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-2020",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Schitt's Creek a remporté l’Emmy de la meilleure série comique en 2020.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:2020",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Schitt's Creek a remporté l’Emmy de la meilleure série comique en 2020.",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-comedy-2021",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Ted Lasso a remporté l’Emmy de la meilleure série comique en 2021.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:2021",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 2021 ?",
+      "choix": [
+        "Black-ish",
+        "Cobra Kai",
+        "Ted Lasso",
+        "Emily in Paris"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-2022",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Ted Lasso a remporté l’Emmy de la meilleure série comique en 2022.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:2022",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 2022 ?",
+      "choix": [
+        "Abbott Elementary",
+        "Barry",
+        "Ted Lasso",
+        "Curb Your Enthusiasm"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-2023",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "The Bear a remporté l’Emmy de la meilleure série comique en 2023.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:2023",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Abbott Elementary a remporté l’Emmy de la meilleure série comique en 2023.",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-comedy-2024",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "Hacks a remporté l’Emmy de la meilleure série comique en 2024.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:2024",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 2024 ?",
+      "choix": [
+        "Abbott Elementary",
+        "Hacks",
+        "The Bear",
+        "Curb Your Enthusiasm"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-comedy-2025",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Emmys des séries comiques",
+      "explication": "The Studio a remporté l’Emmy de la meilleure série comique en 2025.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "comedy:2025",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle série a remporté l’Emmy de la meilleure série comique en 2025 ?",
+      "choix": [
+        "Abbott Elementary",
+        "The Bear",
+        "The Studio",
+        "Hacks"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-1992",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Inspector Morse » a remporté le BAFTA de la meilleure série dramatique en 1992.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-1992",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 1992 ?",
+      "choix": [
+        "Agatha Christie's Poirot",
+        "Casualty",
+        "Inspector Morse",
+        "Spender"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-1993",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Inspector Morse » a remporté le BAFTA de la meilleure série dramatique en 1993.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-1993",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 1993 ?",
+      "choix": [
+        "Between the Lines",
+        "Casualty",
+        "Inspector Morse",
+        "Jeeves and Wooster"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-1994",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Between the Lines » a remporté le BAFTA de la meilleure série dramatique en 1994.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-1994",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Cracker » a remporté le BAFTA de la meilleure série dramatique en 1994.",
+      "solution": false
+    },
+    {
+      "id": "qp-culture-bafta-1995",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Cracker » a remporté le BAFTA de la meilleure série dramatique en 1995.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-1995",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 1995 ?",
+      "choix": [
+        "Cracker",
+        "The Bill",
+        "Sharpe",
+        "Common As Muck"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-1996",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Cracker » a remporté le BAFTA de la meilleure série dramatique en 1996.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-1996",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 1996 ?",
+      "choix": [
+        "Cracker",
+        "Preston Front",
+        "Prime Suspect",
+        "A Touch of Frost"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-1997",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« EastEnders » a remporté le BAFTA de la meilleure série dramatique en 1997.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-1997",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 1997 ?",
+      "choix": [
+        "This Life",
+        "Ballykissangel",
+        "EastEnders",
+        "Hamish Macbeth"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-1998",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Jonathan Creek » a remporté le BAFTA de la meilleure série dramatique en 1998.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-1998",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 1998 ?",
+      "choix": [
+        "Touching Evil",
+        "Jonathan Creek",
+        "Common As Muck",
+        "Wing and a Prayer"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-1999",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« The Cops » a remporté le BAFTA de la meilleure série dramatique en 1999.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-1999",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 1999 ?",
+      "choix": [
+        "Jonathan Creek",
+        "Playing the Field",
+        "The Cops",
+        "Undercover Heart"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-2000",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« The Cops » a remporté le BAFTA de la meilleure série dramatique en 2000.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2000",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« The Cops » a remporté le BAFTA de la meilleure série dramatique en 2000.",
+      "solution": true
+    },
+    {
+      "id": "qp-culture-bafta-2001",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Clocking Off » a remporté le BAFTA de la meilleure série dramatique en 2001.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2001",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 2001 ?",
+      "choix": [
+        "The Cops",
+        "Fat Friends",
+        "Clocking Off",
+        "The Sins"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-2002",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Cold Feet » a remporté le BAFTA de la meilleure série dramatique en 2002.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2002",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 2002 ?",
+      "choix": [
+        "Clocking Off",
+        "At Home with the Braithwaites",
+        "Tales from Pleasure Beach",
+        "Cold Feet"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-2003",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Spooks » a remporté le BAFTA de la meilleure série dramatique en 2003.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2003",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 2003 ?",
+      "choix": [
+        "Teachers",
+        "Spooks",
+        "Clocking Off",
+        "Cutting It"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-2004",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Buried » a remporté le BAFTA de la meilleure série dramatique en 2004.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2004",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 2004 ?",
+      "choix": [
+        "Clocking Off",
+        "Foyle's War",
+        "Buried",
+        "William and Mary"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-2005",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Shameless » a remporté le BAFTA de la meilleure série dramatique en 2005.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2005",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 2005 ?",
+      "choix": [
+        "Spooks",
+        "Bodies",
+        "Conviction",
+        "Shameless"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-2006",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Doctor Who » a remporté le BAFTA de la meilleure série dramatique en 2006.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2006",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Bodies » a remporté le BAFTA de la meilleure série dramatique en 2006.",
+      "solution": false
+    },
+    {
+      "id": "qp-culture-bafta-2007",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« The Street » a remporté le BAFTA de la meilleure série dramatique en 2007.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2007",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 2007 ?",
+      "choix": [
+        "Shameless",
+        "Sugar Rush",
+        "Life on Mars",
+        "The Street"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-2008",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« The Street » a remporté le BAFTA de la meilleure série dramatique en 2008.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2008",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 2008 ?",
+      "choix": [
+        "The Street",
+        "Rome",
+        "Life on Mars",
+        "Skins"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-2009",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Wallander » a remporté le BAFTA de la meilleure série dramatique en 2009.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2009",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 2009 ?",
+      "choix": [
+        "Shameless",
+        "Wallander",
+        "Doctor Who",
+        "Spooks"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-2010",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Misfits » a remporté le BAFTA de la meilleure série dramatique en 2010.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2010",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 2010 ?",
+      "choix": [
+        "Being Human",
+        "Misfits",
+        "Spooks",
+        "The Street"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-2011",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Sherlock » a remporté le BAFTA de la meilleure série dramatique en 2011.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2011",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 2011 ?",
+      "choix": [
+        "Being Human",
+        "Sherlock",
+        "Downton Abbey",
+        "Misfits"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-2012",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« The Fades » a remporté le BAFTA de la meilleure série dramatique en 2012.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2012",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« The Fades » a remporté le BAFTA de la meilleure série dramatique en 2012.",
+      "solution": true
+    },
+    {
+      "id": "qp-culture-bafta-2013",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Last Tango in Halifax » a remporté le BAFTA de la meilleure série dramatique en 2013.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2013",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 2013 ?",
+      "choix": [
+        "Scott & Bailey",
+        "Ripper Street",
+        "Silk",
+        "Last Tango in Halifax"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-2014",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Broadchurch » a remporté le BAFTA de la meilleure série dramatique en 2014.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2014",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 2014 ?",
+      "choix": [
+        "Top of the Lake",
+        "The Village",
+        "My Mad Fat Diary",
+        "Broadchurch"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-2015",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Happy Valley » a remporté le BAFTA de la meilleure série dramatique en 2015.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2015",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 2015 ?",
+      "choix": [
+        "Line of Duty",
+        "Peaky Blinders",
+        "Happy Valley",
+        "The Missing"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-2016",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Wolf Hall » a remporté le BAFTA de la meilleure série dramatique en 2016.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2016",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 2016 ?",
+      "choix": [
+        "The Last Panthers",
+        "Humans",
+        "Wolf Hall",
+        "No Offence"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-2017",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Happy Valley » a remporté le BAFTA de la meilleure série dramatique en 2017.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2017",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 2017 ?",
+      "choix": [
+        "The Crown",
+        "Happy Valley",
+        "The Durrells",
+        "War & Peace"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-2018",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Peaky Blinders » a remporté le BAFTA de la meilleure série dramatique en 2018.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2018",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Line of Duty » a remporté le BAFTA de la meilleure série dramatique en 2018.",
+      "solution": false
+    },
+    {
+      "id": "qp-culture-bafta-2019",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Killing Eve » a remporté le BAFTA de la meilleure série dramatique en 2019.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2019",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 2019 ?",
+      "choix": [
+        "Save Me",
+        "Bodyguard",
+        "Informer",
+        "Killing Eve"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-2020",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« The End of the F***ing World » a remporté le BAFTA de la meilleure série dramatique en 2020.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2020",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 2020 ?",
+      "choix": [
+        "The Crown",
+        "Gentleman Jack",
+        "Giri/Haji",
+        "The End of the F***ing World"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-2021",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Save Me Too » a remporté le BAFTA de la meilleure série dramatique en 2021.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2021",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 2021 ?",
+      "choix": [
+        "The Crown",
+        "Save Me Too",
+        "Gangs of London",
+        "I Hate Suzie"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-2022",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« In My Skin » a remporté le BAFTA de la meilleure série dramatique en 2022.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2022",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 2022 ?",
+      "choix": [
+        "Unforgotten",
+        "In My Skin",
+        "Manhunt: The Night Stalker",
+        "Vigil"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-2023",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Bad Sisters » a remporté le BAFTA de la meilleure série dramatique en 2023.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2023",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 2023 ?",
+      "choix": [
+        "The Responder",
+        "Sherwood",
+        "Bad Sisters",
+        "Somewhere Boy"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-bafta-2024",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Top Boy » a remporté le BAFTA de la meilleure série dramatique en 2024.",
+      "tags": [
+        "2020",
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2024",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Top Boy » a remporté le BAFTA de la meilleure série dramatique en 2024.",
+      "solution": true
+    },
+    {
+      "id": "qp-culture-bafta-2025",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "BAFTA de la télévision",
+      "explication": "« Blue Lights » a remporté le BAFTA de la meilleure série dramatique en 2025.",
+      "tags": [
+        "2020",
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-bafta-2025",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté le BAFTA de la meilleure série dramatique en 2025 ?",
+      "choix": [
+        "Sherwood",
+        "Blue Lights",
+        "Wolf Hall: The Mirror and the Light",
+        "Supacell"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-iemmy-2002",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "International Emmy Awards",
+      "explication": "« Unit One » a remporté l’International Emmy de la meilleure série dramatique en 2002.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-iemmy-2002",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté l’International Emmy de la meilleure série dramatique en 2002 ?",
+      "choix": [
+        "Unit One",
+        "All Stars",
+        "Always Greener",
+        "At Home with the Braithwaites"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Rejseholdet"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-iemmy-2003",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "International Emmy Awards",
+      "explication": "« Nikolaj og Julie » a remporté l’International Emmy de la meilleure série dramatique en 2003.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-iemmy-2003",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté l’International Emmy de la meilleure série dramatique en 2003 ?",
+      "choix": [
+        "Waking the Dead",
+        "Cuéntame cómo pasó",
+        "Nikolaj og Julie",
+        "MDA"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-iemmy-2004",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "International Emmy Awards",
+      "explication": "« Waking the Dead » a remporté l’International Emmy de la meilleure série dramatique en 2004.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-iemmy-2004",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Krøniken » a remporté l’International Emmy de la meilleure série dramatique en 2004.",
+      "solution": false
+    },
+    {
+      "id": "qp-culture-iemmy-2005",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "International Emmy Awards",
+      "explication": "« The Eagle » a remporté l’International Emmy de la meilleure série dramatique en 2005.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-iemmy-2005",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté l’International Emmy de la meilleure série dramatique en 2005 ?",
+      "choix": [
+        "The Eagle",
+        "Spooks",
+        "New Tricks",
+        "The Cadets"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Ørnen: En krimi-odyssé"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-iemmy-2006",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "International Emmy Awards",
+      "explication": "« Life on Mars » a remporté l’International Emmy de la meilleure série dramatique en 2006.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-iemmy-2006",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté l’International Emmy de la meilleure série dramatique en 2006 ?",
+      "choix": [
+        "Mandrake",
+        "Little Missy",
+        "Vincent",
+        "Life on Mars"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-iemmy-2007",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "International Emmy Awards",
+      "explication": "« The Street » a remporté l’International Emmy de la meilleure série dramatique en 2007.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-iemmy-2007",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté l’International Emmy de la meilleure série dramatique en 2007 ?",
+      "choix": [
+        "Mandrake",
+        "The Killing",
+        "Home Affairs",
+        "The Street"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-iemmy-2008",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "International Emmy Awards",
+      "explication": "« Life on Mars » a remporté l’International Emmy de la meilleure série dramatique en 2008.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-iemmy-2008",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté l’International Emmy de la meilleure série dramatique en 2008 ?",
+      "choix": [
+        "Mandrake",
+        "The Killing",
+        "Life on Mars",
+        "Home Affairs"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-iemmy-2009",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "International Emmy Awards",
+      "explication": "« The Protectors » a remporté l’International Emmy de la meilleure série dramatique en 2009.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-iemmy-2009",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté l’International Emmy de la meilleure série dramatique en 2009 ?",
+      "choix": [
+        "The Protectors",
+        "Capadocia",
+        "The Kingdom of the Winds",
+        "Sokhulu & Partners"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Livvagterne"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-iemmy-2010",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "International Emmy Awards",
+      "explication": "« The Street » a remporté l’International Emmy de la meilleure série dramatique en 2010.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-iemmy-2010",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« The Street » a remporté l’International Emmy de la meilleure série dramatique en 2010.",
+      "solution": true
+    },
+    {
+      "id": "qp-culture-iemmy-2011",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "International Emmy Awards",
+      "explication": "« Accused » a remporté l’International Emmy de la meilleure série dramatique en 2011.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-iemmy-2011",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté l’International Emmy de la meilleure série dramatique en 2011 ?",
+      "choix": [
+        "Engrenages",
+        "Accused",
+        "Saka no Ue no Kumo",
+        "Na Forma da Lei"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-iemmy-2012",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "International Emmy Awards",
+      "explication": "« Braquo » a remporté l’International Emmy de la meilleure série dramatique en 2012.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-iemmy-2012",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté l’International Emmy de la meilleure série dramatique en 2012 ?",
+      "choix": [
+        "ICAC Investigators",
+        "Braquo",
+        "The Kitchen Musical",
+        "The Slap"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-iemmy-2013",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "International Emmy Awards",
+      "explication": "« Les Revenants » a remporté l’International Emmy de la meilleure série dramatique en 2013.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-iemmy-2013",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté l’International Emmy de la meilleure série dramatique en 2013 ?",
+      "choix": [
+        "Maalaala Mo Kaya",
+        "Les Revenants",
+        "Accused",
+        "Next in Line"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "The Returned"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-iemmy-2014",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "International Emmy Awards",
+      "explication": "« Utopia » a remporté l’International Emmy de la meilleure série dramatique en 2014.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-iemmy-2014",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté l’International Emmy de la meilleure série dramatique en 2014 ?",
+      "choix": [
+        "Prófugos",
+        "Utopia",
+        "The Tunnel",
+        "Yae's Sakura"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-iemmy-2015",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "International Emmy Awards",
+      "explication": "« Engrenages » a remporté l’International Emmy de la meilleure série dramatique en 2015.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-iemmy-2015",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté l’International Emmy de la meilleure série dramatique en 2015 ?",
+      "choix": [
+        "Engrenages",
+        "Mozu",
+        "My Mad Fat Diary",
+        "Psi"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Spiral"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-iemmy-2016",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "International Emmy Awards",
+      "explication": "« Deutschland 83 » a remporté l’International Emmy de la meilleure série dramatique en 2016.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-iemmy-2016",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« 19-2 » a remporté l’International Emmy de la meilleure série dramatique en 2016.",
+      "solution": false
+    },
+    {
+      "id": "qp-culture-iemmy-2017",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "International Emmy Awards",
+      "explication": "« Mammon » a remporté l’International Emmy de la meilleure série dramatique en 2017.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-iemmy-2017",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté l’International Emmy de la meilleure série dramatique en 2017 ?",
+      "choix": [
+        "Mammon",
+        "Moribito: Guardian of the Spirit",
+        "Above Justice",
+        "Wanted"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-iemmy-2018",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "International Emmy Awards",
+      "explication": "« La casa de papel » a remporté l’International Emmy de la meilleure série dramatique en 2018.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-iemmy-2018",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté l’International Emmy de la meilleure série dramatique en 2018 ?",
+      "choix": [
+        "La casa de papel",
+        "Urban Myths",
+        "Inside Edge",
+        "1 Contra Todos"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Money Heist"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-iemmy-2019",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "International Emmy Awards",
+      "explication": "« McMafia » a remporté l’International Emmy de la meilleure série dramatique en 2019.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-iemmy-2019",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté l’International Emmy de la meilleure série dramatique en 2019 ?",
+      "choix": [
+        "Bad Banks",
+        "McMafia",
+        "1 Contra Todos",
+        "Sacred Games"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-iemmy-2020",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "International Emmy Awards",
+      "explication": "« Delhi Crime » a remporté l’International Emmy de la meilleure série dramatique en 2020.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-iemmy-2020",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté l’International Emmy de la meilleure série dramatique en 2020 ?",
+      "choix": [
+        "Charité",
+        "Criminal: UK",
+        "El jardín de bronce",
+        "Delhi Crime"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-iemmy-2021",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "International Emmy Awards",
+      "explication": "« Tehran » a remporté l’International Emmy de la meilleure série dramatique en 2021.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-iemmy-2021",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté l’International Emmy de la meilleure série dramatique en 2021 ?",
+      "choix": [
+        "Aarya",
+        "El presidente",
+        "There She Goes",
+        "Tehran"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-iemmy-2022",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "International Emmy Awards",
+      "explication": "« Vigil » a remporté l’International Emmy de la meilleure série dramatique en 2022.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-iemmy-2022",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Vigil » a remporté l’International Emmy de la meilleure série dramatique en 2022.",
+      "solution": true
+    },
+    {
+      "id": "qp-culture-iemmy-2023",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "International Emmy Awards",
+      "explication": "« L’Impératrice » a remporté l’International Emmy de la meilleure série dramatique en 2023.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-iemmy-2023",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté l’International Emmy de la meilleure série dramatique en 2023 ?",
+      "choix": [
+        "Extraordinary Attorney Woo",
+        "Yosi, the Regretful Spy",
+        "The Devil's Hour",
+        "L’Impératrice"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Die Kaiserin",
+        "The Empress"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-iemmy-2024",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "International Emmy Awards",
+      "explication": "« Les Gouttes de Dieu » a remporté l’International Emmy de la meilleure série dramatique en 2024.",
+      "tags": [
+        "2020",
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-iemmy-2024",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté l’International Emmy de la meilleure série dramatique en 2024 ?",
+      "choix": [
+        "The Newsreader",
+        "The Night Manager",
+        "Yosi, the Regretful Spy",
+        "Les Gouttes de Dieu"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Drops of God"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-iemmy-2025",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "International Emmy Awards",
+      "explication": "« Rivals » a remporté l’International Emmy de la meilleure série dramatique en 2025.",
+      "tags": [
+        "2020",
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-iemmy-2025",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle série a remporté l’International Emmy de la meilleure série dramatique en 2025 ?",
+      "choix": [
+        "Women in Blue",
+        "Rivals",
+        "Bad Boy",
+        "Cake"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    }
+  ]
+}

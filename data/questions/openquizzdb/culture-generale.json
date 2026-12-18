@@ -1,0 +1,1727 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "openquizzdb-culture-generale",
+    "nom": "culture-generale",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC-BY-SA-4.0",
+    "attribution": "OpenQuizzDB (Philippe Bresoux), questions adaptées pour Quiz Party. OpenQuizzDB, Philippe Bresoux. Texte adapté. https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://www.openquizzdb.org/",
+    "importeLe": "2026-12-14"
+  },
+  "questions": [
+    {
+      "id": "qp-oq-405-1",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Musées",
+      "explication": "L’architecte Ieoh Ming Pei a choisi des panneaux de verre pour laisser passer la lumière.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-405:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "De quel matériau sont faits les panneaux transparents de la pyramide du Louvre ?",
+      "choix": [
+        "Polycarbonate",
+        "Verre",
+        "Acrylique",
+        "Quartz"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oq-405-2",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Musées",
+      "explication": "Les cours Marly et Puget rassemblent des sculptures qui ornaient notamment des jardins et des places.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-405:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quel type d’œuvres peut-on voir dans les cours Marly et Puget du Louvre ?",
+      "choix": [
+        "Momies",
+        "Tableaux",
+        "Sculptures",
+        "Croquis"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Des sculptures"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oq-235-4",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Chocolat",
+      "explication": "La torréfaction chauffe les fèves pour développer les arômes du cacao.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-235:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quel geste correspond à la torréfaction des fèves de cacao ?",
+      "choix": [
+        "On les écrase",
+        "On les épluche",
+        "On les fait bouillir",
+        "On les grille"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Les chauffer",
+        "Les griller"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oq-405-1-vf",
+      "type": "vf",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Musées",
+      "explication": "La pyramide du Louvre a été inaugurée le 29 mars 1989.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-405:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "affirmation": "La pyramide du Louvre a été inaugurée en 1989.",
+      "solution": true
+    },
+    {
+      "id": "qp-oq-235-1-vf",
+      "type": "vf",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Chocolat",
+      "explication": "Le cacaoyer produit des cabosses dont on extrait les fèves de cacao.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-235:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "affirmation": "Les fèves utilisées pour faire du chocolat proviennent du cacaoyer.",
+      "solution": true
+    },
+    {
+      "id": "qp-oq-523-1",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Cuisine du monde",
+      "explication": "Les feuilles de lasagne s’empilent en couches, généralement séparées par une garniture.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-523:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quelles pâtes se présentent en grandes feuilles plates, à superposer dans un plat ?",
+      "choix": [
+        "Tortellini",
+        "Lasagnes",
+        "Cannelloni",
+        "Fusilli"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Feuilles de lasagne",
+        "Lasagne"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-40-2",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Jeux de société",
+      "explication": "Au Pictionary, il est interdit de dessiner des lettres ou des chiffres.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-40:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel jeu de société, créé en 1985 par Rob Angel, consiste à faire deviner un mot en le dessinant ?",
+      "choix": [
+        "Uno",
+        "Blokus",
+        "Pictionary",
+        "Mastermind"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-40-5",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Jeux de société",
+      "explication": "Les baguettes portent des couleurs qui leur donnent une valeur différente en points.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-40:5",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel jeu d’adresse consiste à retirer des baguettes une par une sans faire bouger les autres ?",
+      "choix": [
+        "Le mah-jong",
+        "Le Mikado",
+        "Le Mandarin",
+        "Le Jenga"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Mikado"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-40-3",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Jeux de société",
+      "explication": "Les joueurs achètent des rues, y bâtissent maisons et hôtels et perçoivent des loyers.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-40:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel jeu de société cherche-t-on à ruiner ses adversaires grâce à des opérations immobilières ?",
+      "choix": [
+        "La Bonne Paye",
+        "Le Mille Bornes",
+        "Le Boggle",
+        "Le Monopoly"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Monopoly"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-40-6",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Jeux de société",
+      "explication": "La dame se déplace en ligne droite comme une tour ou en diagonale comme un fou.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-40:6",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Aux échecs, quelle pièce peut se déplacer du plus grand nombre de façons ?",
+      "choix": [
+        "Le cavalier",
+        "Le roi",
+        "La dame",
+        "Le fou"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Dame",
+        "Reine"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-40-7",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Jeux de société",
+      "explication": "Très joué dans les cafés, le 421 se pratique avec trois dés.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-40:7",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel jeu de dés tire son nom de sa combinaison la plus forte ?",
+      "choix": [
+        "Le craps",
+        "Le dudo",
+        "Le Yahtzee",
+        "Le 421"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "421",
+        "Quatre-cent-vingt-et-un"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-40-10",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Jeux de société",
+      "explication": "La quinte flush réunit cinq cartes qui se suivent dans la même couleur.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-40:10",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Au poker, laquelle de ces combinaisons est la plus forte ?",
+      "choix": [
+        "Le brelan",
+        "La paire",
+        "La quinte flush",
+        "Le carré"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Quinte flush"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-40-1",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Jeux de société",
+      "explication": "Il faut encore répondre correctement à une dernière question, choisie par les adversaires.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-40:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Au Trivial Pursuit, que faut-il faire une fois son camembert rempli ?",
+      "choix": [
+        "Mimer une question",
+        "Compter ses points",
+        "Rendre ses parts",
+        "Rejoindre le centre du plateau"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [
+        "Le centre"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqp-316-3",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Jeux de société",
+      "explication": "Il a été inventé au début des années 1970 par l’Israélien Mordecai Meirowitz.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-316:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel jeu pour deux joueurs consiste à deviner une combinaison secrète de pions de couleur ?",
+      "choix": [
+        "Le Mastermind",
+        "Le Memory",
+        "Le Monopoly",
+        "Le Puissance 4"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Mastermind"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-40-14",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Jeux de société",
+      "explication": "Il faut former un maximum de mots avec les lettres voisines avant la fin du sablier.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-40:14",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Avec quoi joue-t-on au Boggle ?",
+      "choix": [
+        "Des dés marqués de lettres",
+        "Des pions",
+        "Des cartes",
+        "Des billes"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Des dés",
+        "Dés",
+        "Dés lettres"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-40-16",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Jeux de société",
+      "explication": "Certaines cases, comme le puits ou la prison, font perdre des tours.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-40:16",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel jeu de hasard compte 63 cases disposées en spirale ?",
+      "choix": [
+        "Le jeu de go",
+        "Le jeu de l’oie",
+        "Le jeu de puces",
+        "Le jeu du moulin"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Jeu de l’oie"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-40-17",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Jeux de société",
+      "explication": "Un joueur adverse surveille l’orateur avec un buzzer.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-40:17",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel jeu doit-on faire deviner un mot sans prononcer une liste de mots interdits ?",
+      "choix": [
+        "Motus",
+        "Taboo",
+        "Boggle",
+        "Memory"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Taboo"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-40-18",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Jeux de société",
+      "explication": "On dispose de trois lancers par tour pour réaliser des figures comme le full ou le Yahtzee.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-40:18",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Combien de dés utilise-t-on au Yahtzee ?",
+      "choix": [
+        "Cinq",
+        "Six",
+        "Quatre",
+        "Sept"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "5"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-40-21",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Jeux de société",
+      "explication": "Il se joue sur un plateau de 8 × 8 cases appelé othellier.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-40:21",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel jeu de 64 pions bicolores faut-il retourner les pions adverses pour en avoir le plus de sa couleur ?",
+      "choix": [
+        "L’awalé",
+        "Puissance 4",
+        "Othello",
+        "Pentago"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Othello",
+        "Reversi"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-40-24",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Jeux de société",
+      "explication": "Créé en 1987, Abalone a reçu de nombreux prix de jeux de société.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-40:24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel jeu de stratégie d’origine française consiste à pousser six billes adverses hors du plateau hexagonal ?",
+      "choix": [
+        "Othello",
+        "Abalone",
+        "Risk",
+        "Dix de chute"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Abalone"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-40-25",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Jeux de société",
+      "explication": "Le nez du patient s’allume et un buzzer retentit au moindre contact.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-40:25",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel jeu d’adresse, appelé Operation à sa création en 1965, oblige à retirer des organes à la pince sans toucher les bords ?",
+      "choix": [
+        "Docteur Maboul",
+        "Kubb",
+        "Reversi",
+        "Taboo"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Docteur Maboul"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-40-26",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Jeux de société",
+      "explication": "Il a été inventé en 1957 par le cinéaste français Albert Lamorisse sous le nom de La Conquête du monde.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-40:26",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel jeu de stratégie militaire divise le monde en 42 territoires et 6 continents ?",
+      "choix": [
+        "Battle Cry",
+        "Risk",
+        "Stratego",
+        "Diplomacy"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Risk"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-40-28",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Jeux de société",
+      "explication": "Merle Robbins l’aurait imaginé à la suite d’une dispute familiale sur les règles du huit américain.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-40:28",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel jeu de cartes a été créé en 1971 par l’Américain Merle Robbins ?",
+      "choix": [
+        "Mille Bornes",
+        "Dobble",
+        "Uno",
+        "Skip-Bo"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-40-29",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Jeux de société",
+      "explication": "L’escargot vaut 25 km, le canard 50 km, le papillon 75 km, le lièvre 100 km et l’hirondelle 200 km.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-40:29",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Au Mille Bornes, quel animal figure sur la carte de 100 kilomètres ?",
+      "choix": [
+        "Un papillon",
+        "Un lièvre",
+        "Une hirondelle",
+        "Un canard"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Lièvre"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-40-19",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Jeux de société",
+      "explication": "Seules les lettres K, W, X, Y et Z rapportent davantage, avec 10 points.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-40:19",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Au Scrabble en français, combien de points valent les lettres J et Q ?",
+      "choix": [
+        "8",
+        "10",
+        "6",
+        "4"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Huit"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-124-1",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Bande dessinée",
+      "explication": "Hergé y raconte la recherche de Tchang, rescapé d’un accident d’avion.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-124:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel album Tintin rencontre-t-il le yéti ?",
+      "choix": [
+        "Coke en stock",
+        "Tintin au Tibet",
+        "Le Lotus bleu",
+        "Tintin au Congo"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-124-8",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Bande dessinée",
+      "explication": "Tintin y part au Pérou à la recherche du professeur Tournesol, enlevé.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-124:8",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album fait suite aux Sept Boules de cristal ?",
+      "choix": [
+        "Tintin au Tibet",
+        "Le Lotus bleu",
+        "Coke en stock",
+        "Le Temple du Soleil"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-124-9",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Bande dessinée",
+      "explication": "Le chevalier François de Hadoque, ancêtre du capitaine, affronte le pirate dans Le Secret de La Licorne.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-124:9",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quel personnage le pirate Rackham le Rouge est-il l’ennemi juré d’un ancêtre ?",
+      "choix": [
+        "De Tintin",
+        "Du capitaine Haddock",
+        "De Nestor",
+        "Du professeur Tournesol"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Capitaine Haddock"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqp-469-4",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Bande dessinée",
+      "explication": "Il lance aussi souvent « Tonnerre de Brest » et des bordées d’injures fantaisistes.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-469:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel est le juron le plus célèbre du capitaine Haddock ?",
+      "choix": [
+        "Nom de Zeus !",
+        "Sacrebleu !",
+        "Tonnerre de Brest !",
+        "Mille sabords !"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-124-7",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Bande dessinée",
+      "explication": "Les soupçons se portent d’abord sur des gens du voyage, injustement.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-124:7",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qui a volé l’émeraude de la Castafiore ?",
+      "choix": [
+        "Nestor",
+        "Les bohémiens",
+        "Une pie",
+        "Irma"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Pie"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-124-16",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Bande dessinée",
+      "explication": "Tournesol est sourd, ce qui provoque de nombreux quiproquos.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-124:16",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel est le prénom du professeur Tournesol ?",
+      "choix": [
+        "Hippolyte",
+        "Séraphin",
+        "Tryphon",
+        "Archibald"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-124-23",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Bande dessinée",
+      "explication": "Il travaille pour la compagnie Mondass et ne cesse de raconter les histoires de son oncle Anatole.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-124:23",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel est le métier de Séraphin Lampion ?",
+      "choix": [
+        "Assureur",
+        "Journaliste",
+        "Banquier",
+        "Policier"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Assureur"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-124-11",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Bande dessinée",
+      "explication": "Tintin, qui en connaît la date, fait croire qu’il commande au Soleil.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-124:11",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel phénomène sauve Tintin et ses amis du bûcher dans Le Temple du Soleil ?",
+      "choix": [
+        "Un ouragan",
+        "Un séisme",
+        "Une éclipse de soleil",
+        "Une avalanche"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Éclipse"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqp-464-4",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Bande dessinée",
+      "explication": "C’est le nom de code employé par des trafiquants d’êtres humains.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-464:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Que désigne le mot « coke » dans l’album Coke en stock ?",
+      "choix": [
+        "Des esclaves",
+        "Du charbon",
+        "Des boissons",
+        "De la drogue"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-124-19",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Bande dessinée",
+      "explication": "Il est le principal ennemi de Tintin, de Cigares du pharaon à Vol 714 pour Sydney.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-124:19",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle est la nationalité du milliardaire Rastapopoulos ?",
+      "choix": [
+        "Italienne",
+        "Turque",
+        "Portugaise",
+        "Grecque"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Grec"
+      ],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-124-21",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Bande dessinée",
+      "explication": "Hergé a simplement retiré les deux ailes extérieures du château.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-124:21",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel château de la Loire a servi de modèle à Moulinsart ?",
+      "choix": [
+        "Chenonceau",
+        "Chambord",
+        "Cheverny",
+        "Chaumont"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-124-26",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Bande dessinée",
+      "explication": "Physicien et aéronaute, Piccard a battu des records d’altitude en ballon.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-124:26",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel savant suisse a inspiré à Hergé le professeur Tournesol ?",
+      "choix": [
+        "Albert Einstein",
+        "Auguste Piccard",
+        "Graham Bell",
+        "Marie Curie"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Piccard"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-124-29",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Bande dessinée",
+      "explication": "Les appels destinés à la boucherie Sanzot y arrivent souvent par erreur, le numéro de celle-ci étant le 431.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-124:29",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel est le numéro de téléphone de Moulinsart ?",
+      "choix": [
+        "441",
+        "641",
+        "246",
+        "421"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "421"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-9-4",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Gastronomie française",
+      "explication": "Le brie de Meaux bénéficie d’une appellation d’origine protégée.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-9:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel fromage est associé à la ville de Meaux ?",
+      "choix": [
+        "Le gruyère",
+        "Le cantal",
+        "Le roquefort",
+        "Le brie"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Brie"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-9-5",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Gastronomie française",
+      "explication": "C’est le fromage AOP le plus produit en France.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-9:5",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel fromage à pâte pressée cuite est produit en Franche-Comté ?",
+      "choix": [
+        "La fourme d’Ambert",
+        "Le munster",
+        "Le comté",
+        "Le cantal"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Comté"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-11-2",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Gastronomie française",
+      "explication": "La tarte est cuite à l’envers, pommes caramélisées au fond du moule.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-11:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Avec quels fruits prépare-t-on la tarte Tatin ?",
+      "choix": [
+        "Des cerises",
+        "Des pommes",
+        "Des poires",
+        "Des prunes"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Pomme"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-11-9",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Gastronomie française",
+      "explication": "Dans le Limousin, on les laisse avec leurs noyaux.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-11:9",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quels fruits met-on traditionnellement dans le clafoutis ?",
+      "choix": [
+        "Des framboises",
+        "Des cerises",
+        "Des groseilles",
+        "Des fraises"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Cerise"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-11-6",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Gastronomie française",
+      "explication": "Chaque ingrédient représente un quart de la pâte.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-11:6",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel gâteau se prépare avec autant d’œufs, de beurre, de farine et de sucre ?",
+      "choix": [
+        "Le brownie",
+        "Le vacherin",
+        "Le kouign-amann",
+        "Le quatre-quarts"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-11-8",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Gastronomie française",
+      "explication": "Les choux sont collés entre eux par du caramel.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-11:8",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel dessert en choux empilés sert souvent de gâteau de mariage en France ?",
+      "choix": [
+        "Le diplomate",
+        "Le financier",
+        "Le Paris-Brest",
+        "La pièce montée"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Croquembouche"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-28-7",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Gastronomie française",
+      "explication": "La sauce est montée au beurre sur une réduction d’échalote, de vinaigre et d’estragon.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-28:7",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle herbe aromatique est indispensable à la sauce béarnaise ?",
+      "choix": [
+        "Le cerfeuil",
+        "L’estragon",
+        "Le romarin",
+        "La sauge"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Estragon"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-28-6",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Gastronomie française",
+      "explication": "Il entre dans la composition des herbes de Provence.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-28:6",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle plante aromatique appelle-t-on « farigoule » en Provence ?",
+      "choix": [
+        "La marjolaine",
+        "Le romarin",
+        "Le thym",
+        "Le basilic"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Thym"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-28-12",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Gastronomie française",
+      "explication": "La soupe au pistou est une spécialité de Provence.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-28:12",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle herbe forme le pistou, avec l’ail et l’huile d’olive ?",
+      "choix": [
+        "Le basilic",
+        "La marjolaine",
+        "La menthe",
+        "Le persil"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Basilic"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-9-14",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Gastronomie française",
+      "explication": "En patois savoyard, « re-blocher » signifie pincer de nouveau le pis.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-9:14",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel fromage savoyard doit son nom à une seconde traite des vaches ?",
+      "choix": [
+        "Le beaufort",
+        "L’emmental",
+        "Le reblochon",
+        "La tomme"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Reblochon"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-9-11",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Gastronomie française",
+      "explication": "Sa meule a un talon concave caractéristique.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-9:11",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel fromage Brillat-Savarin surnommait-il le « prince des gruyères » ?",
+      "choix": [
+        "Le comté",
+        "Le morbier",
+        "Le beaufort",
+        "L’abondance"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Beaufort"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-11-17",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Gastronomie française",
+      "explication": "La frangipane mêle crème pâtissière et crème d’amande.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-11:17",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle garniture contient la galette des rois la plus courante ?",
+      "choix": [
+        "La crème de marrons",
+        "La crème fouettée",
+        "La frangipane",
+        "La compote de pommes"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Frangipane"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-11-16",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Gastronomie française",
+      "explication": "Les blancs en neige sont pochés puis nappés de caramel.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-11:16",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Sur quelle crème flottent les blancs d’œufs de l’île flottante ?",
+      "choix": [
+        "La crème fraîche",
+        "La crème anglaise",
+        "La crème de marrons",
+        "La crème pâtissière"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Anglaise"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-9-28",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Gastronomie française",
+      "explication": "Le nom de géromé vient de la ville de Gérardmer.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-9:28",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel fromage lorrain et alsacien appelle-t-on aussi géromé ?",
+      "choix": [
+        "Le maroilles",
+        "Le morbier",
+        "Le munster",
+        "Le langres"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Munster"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-9-25",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Gastronomie française",
+      "explication": "Autrefois, la cendre protégeait le caillé du matin jusqu’à l’ajout de celui du soir.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-9:25",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel fromage du Jura est traversé par une fine raie de cendre végétale ?",
+      "choix": [
+        "Le morbier",
+        "Le mont-d’or",
+        "Le comté",
+        "Le bleu de Gex"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Morbier"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-9-24",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Gastronomie française",
+      "explication": "Ses cinq bandelettes rappellent les galons d’un colonel.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-9:24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel fromage normand est cerclé de bandelettes qui lui valent le surnom de « colonel » ?",
+      "choix": [
+        "Le pont-l’évêque",
+        "Le neufchâtel",
+        "Le livarot",
+        "Le camembert"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Livarot"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-11-26",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Gastronomie française",
+      "explication": "La tradition attribue leur nom à une jeune servante, Madeleine Paulmier.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-11:26",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle ville de la Meuse est célèbre pour ses madeleines ?",
+      "choix": [
+        "Épinal",
+        "Metz",
+        "Verdun",
+        "Commercy"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-11-30",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Gastronomie française",
+      "explication": "Ces petits gâteaux au rhum et à la vanille ont une croûte caramélisée.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-11:30",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle ville est réputée pour ses cannelés ?",
+      "choix": [
+        "Strasbourg",
+        "Rennes",
+        "Bordeaux",
+        "Nancy"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-11-29",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Gastronomie française",
+      "explication": "Il associe poire pochée, glace vanille et sauce au chocolat.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-11:29",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel dessert doit son nom à une opérette de Jacques Offenbach ?",
+      "choix": [
+        "La pêche Melba",
+        "La crème Chiboust",
+        "La poire Belle-Hélène",
+        "La tarte Bourdaloue"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Belle-Hélène"
+      ],
+      "typeReponse": "titre"
+    }
+  ]
+}

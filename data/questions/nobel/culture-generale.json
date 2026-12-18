@@ -1,0 +1,4933 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "nobel-culture-generale",
+    "nom": "culture-generale",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC0-1.0",
+    "attribution": "Nobel Prize Outreach (Nobel Prize Outreach), questions adaptées pour Quiz Party. Données : Nobel Prize Outreach, API Nobel Prize. Questions rédigées par Quiz Party.",
+    "sourceUrl": "https://www.nobelprize.org/about/developer-zone-2/",
+    "importeLe": "2026-12-14"
+  },
+  "questions": [
+    {
+      "id": "qp-nobel-lit-1901",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Sully Prudhomme en 1901.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1901:laureat/569",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1901 ?",
+      "choix": [
+        "Theodor Mommsen",
+        "Bjørnstjerne Bjørnson",
+        "Frédéric Mistral",
+        "Sully Prudhomme"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Prudhomme"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1902",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Theodor Mommsen en 1902.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1902:laureat/571",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1902 ?",
+      "choix": [
+        "Sully Prudhomme",
+        "Bjørnstjerne Bjørnson",
+        "Theodor Mommsen",
+        "Frédéric Mistral"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Christian Matthias Theodor Mommsen",
+        "Mommsen"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1903",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Bjørnstjerne Bjørnson en 1903.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1903:laureat/572",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1903 ?",
+      "choix": [
+        "Theodor Mommsen",
+        "Frédéric Mistral",
+        "Bjørnstjerne Bjørnson",
+        "José Echegaray"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Bjørnson",
+        "Bjørnstjerne Martinus Bjørnson"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1904",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Frédéric Mistral fait partie des 2 lauréats du prix Nobel de littérature en 1904.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1904:laureat/573",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix Nobel de littérature en 1904 ?",
+      "choix": [
+        "Frédéric Mistral",
+        "Bjørnstjerne Bjørnson",
+        "Henryk Sienkiewicz",
+        "Theodor Mommsen"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1905",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Henryk Sienkiewicz en 1905.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1905:laureat/575",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1905 ?",
+      "choix": [
+        "Frédéric Mistral",
+        "Henryk Sienkiewicz",
+        "José Echegaray",
+        "Giosuè Carducci"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Sienkiewicz"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1906",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Giosuè Carducci en 1906.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1906:laureat/576",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1906 ?",
+      "choix": [
+        "Henryk Sienkiewicz",
+        "Giosuè Carducci",
+        "Rudyard Kipling",
+        "Frédéric Mistral"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Carducci"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1907",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Rudyard Kipling en 1907.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1907:laureat/577",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1907 ?",
+      "choix": [
+        "Giosuè Carducci",
+        "Rudolf Eucken",
+        "Rudyard Kipling",
+        "Henryk Sienkiewicz"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Kipling"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1908",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Rudolf Eucken en 1908.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1908:laureat/578",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1908 ?",
+      "choix": [
+        "Rudolf Eucken",
+        "Rudyard Kipling",
+        "Selma Lagerlöf",
+        "Giosuè Carducci"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Eucken",
+        "Rudolf Christoph Eucken"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1909",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Selma Lagerlöf en 1909.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1909:laureat/579",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1909 ?",
+      "choix": [
+        "Rudolf Eucken",
+        "Paul Heyse",
+        "Rudyard Kipling",
+        "Selma Lagerlöf"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Lagerlöf",
+        "Selma Ottilia Lovisa Lagerlöf"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1910",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Paul Heyse en 1910.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1910:laureat/580",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1910 ?",
+      "choix": [
+        "Paul Heyse",
+        "Selma Lagerlöf",
+        "Maurice Maeterlinck",
+        "Rudolf Eucken"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Heyse",
+        "Paul Johann Ludwig Heyse"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1911",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Maurice Maeterlinck en 1911.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1911:laureat/581",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1911 ?",
+      "choix": [
+        "Paul Heyse",
+        "Maurice Maeterlinck",
+        "Gerhart Hauptmann",
+        "Selma Lagerlöf"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Count Maurice (Mooris) Polidore Marie Bernhard Maeterlinck",
+        "Maeterlinck"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1912",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Gerhart Hauptmann en 1912.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1912:laureat/582",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1912 ?",
+      "choix": [
+        "Maurice Maeterlinck",
+        "Rabindranath Tagore",
+        "Gerhart Hauptmann",
+        "Paul Heyse"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Gerhart Johann Robert Hauptmann",
+        "Hauptmann"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1913",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Rabindranath Tagore en 1913.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1913:laureat/583",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1913 ?",
+      "choix": [
+        "Rabindranath Tagore",
+        "Gerhart Hauptmann",
+        "Maurice Maeterlinck",
+        "Romain Rolland"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Tagore"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1915",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Romain Rolland en 1915.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1915:laureat/584",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1915 ?",
+      "choix": [
+        "Verner von Heidenstam",
+        "Rabindranath Tagore",
+        "Romain Rolland",
+        "Henrik Pontoppidan"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Rolland"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1916",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Verner von Heidenstam en 1916.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1916:laureat/585",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1916 ?",
+      "choix": [
+        "Romain Rolland",
+        "Henrik Pontoppidan",
+        "Verner von Heidenstam",
+        "Karl Gjellerup"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Carl Gustaf Verner von Heidenstam",
+        "Heidenstam"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1917",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Karl Gjellerup fait partie des 2 lauréats du prix Nobel de littérature en 1917.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1917:laureat/586",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix Nobel de littérature en 1917 ?",
+      "choix": [
+        "Verner von Heidenstam",
+        "Romain Rolland",
+        "Karl Gjellerup",
+        "Carl Spitteler"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1919",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Carl Spitteler en 1919.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1919:laureat/588",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1919 ?",
+      "choix": [
+        "Knut Hamsun",
+        "Carl Spitteler",
+        "Henrik Pontoppidan",
+        "Karl Gjellerup"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Carl Friedrich Georg Spitteler",
+        "Spitteler"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1920",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Knut Hamsun en 1920.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1920:laureat/589",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1920 ?",
+      "choix": [
+        "Carl Spitteler",
+        "Anatole France",
+        "Jacinto Benavente",
+        "Knut Hamsun"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Hamsun",
+        "Knut Pedersen Hamsun"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1921",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Anatole France en 1921.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1921:laureat/590",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1921 ?",
+      "choix": [
+        "Anatole France",
+        "Knut Hamsun",
+        "Jacinto Benavente",
+        "Carl Spitteler"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "France"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1922",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Jacinto Benavente en 1922.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1922:laureat/592",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1922 ?",
+      "choix": [
+        "Anatole France",
+        "William Butler Yeats",
+        "Knut Hamsun",
+        "Jacinto Benavente"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Benavente"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1923",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à William Butler Yeats en 1923.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1923:laureat/593",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1923 ?",
+      "choix": [
+        "Jacinto Benavente",
+        "William Butler Yeats",
+        "Władysław Reymont",
+        "Anatole France"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Yeats"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1924",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Władysław Reymont en 1924.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1924:laureat/594",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1924 ?",
+      "choix": [
+        "William Butler Yeats",
+        "George Bernard Shaw",
+        "Jacinto Benavente",
+        "Władysław Reymont"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Reymont",
+        "Władysław Stanisław Reymont"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1925",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à George Bernard Shaw en 1925.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1925:laureat/596",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1925 ?",
+      "choix": [
+        "Władysław Reymont",
+        "Grazia Deledda",
+        "George Bernard Shaw",
+        "William Butler Yeats"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Shaw"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1926",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Grazia Deledda en 1926.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1926:laureat/597",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1926 ?",
+      "choix": [
+        "Grazia Deledda",
+        "George Bernard Shaw",
+        "Henri Bergson",
+        "Władysław Reymont"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Deledda"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1927",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Henri Bergson en 1927.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1927:laureat/600",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1927 ?",
+      "choix": [
+        "Henri Bergson",
+        "Grazia Deledda",
+        "Sigrid Undset",
+        "George Bernard Shaw"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Bergson"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1928",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Sigrid Undset en 1928.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1928:laureat/601",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1928 ?",
+      "choix": [
+        "Henri Bergson",
+        "Thomas Mann",
+        "Sigrid Undset",
+        "Grazia Deledda"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Undset"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1929",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Thomas Mann en 1929.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1929:laureat/602",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1929 ?",
+      "choix": [
+        "Sigrid Undset",
+        "Thomas Mann",
+        "Sinclair Lewis",
+        "Henri Bergson"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Mann"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1930",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Sinclair Lewis en 1930.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1930:laureat/603",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1930 ?",
+      "choix": [
+        "Thomas Mann",
+        "Erik Axel Karlfeldt",
+        "Sinclair Lewis",
+        "Sigrid Undset"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Lewis"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1931",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Erik Axel Karlfeldt en 1931.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1931:laureat/604",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1931 ?",
+      "choix": [
+        "Sinclair Lewis",
+        "Erik Axel Karlfeldt",
+        "John Galsworthy",
+        "Thomas Mann"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Karlfeldt"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1932",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à John Galsworthy en 1932.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1932:laureat/605",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1932 ?",
+      "choix": [
+        "Erik Axel Karlfeldt",
+        "Ivan Bunin",
+        "John Galsworthy",
+        "Sinclair Lewis"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Galsworthy"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1933",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Ivan Bunin en 1933.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1933:laureat/606",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1933 ?",
+      "choix": [
+        "Ivan Bunin",
+        "John Galsworthy",
+        "Luigi Pirandello",
+        "Erik Axel Karlfeldt"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Bunin",
+        "Ivan Alekseyevich Bunin"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1934",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Luigi Pirandello en 1934.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1934:laureat/607",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1934 ?",
+      "choix": [
+        "Ivan Bunin",
+        "John Galsworthy",
+        "Eugene O'Neill",
+        "Luigi Pirandello"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Pirandello"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1936",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Eugene O'Neill en 1936.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1936:laureat/608",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1936 ?",
+      "choix": [
+        "Roger Martin du Gard",
+        "Luigi Pirandello",
+        "Pearl Buck",
+        "Eugene O'Neill"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Eugene Gladstone O'Neill",
+        "O'Neill"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1937",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Roger Martin du Gard en 1937.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1937:laureat/609",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1937 ?",
+      "choix": [
+        "Eugene O'Neill",
+        "Roger Martin du Gard",
+        "Pearl Buck",
+        "Frans Eemil Sillanpää"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Martin du Gard"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1938",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Pearl Buck en 1938.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1938:laureat/610",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1938 ?",
+      "choix": [
+        "Pearl Buck",
+        "Roger Martin du Gard",
+        "Frans Eemil Sillanpää",
+        "Eugene O'Neill"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Buck"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1939",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Frans Eemil Sillanpää en 1939.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1939:laureat/613",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1939 ?",
+      "choix": [
+        "Pearl Buck",
+        "Frans Eemil Sillanpää",
+        "Roger Martin du Gard",
+        "Eugene O'Neill"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Sillanpää"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1944",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Johannes V. Jensen en 1944.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1944:laureat/614",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1944 ?",
+      "choix": [
+        "Gabriela Mistral",
+        "Johannes V. Jensen",
+        "Hermann Hesse",
+        "André Gide"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Jensen",
+        "Johannes Vilhelm Jensen"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1945",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Gabriela Mistral en 1945.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1945:laureat/615",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1945 ?",
+      "choix": [
+        "Gabriela Mistral",
+        "Johannes V. Jensen",
+        "Hermann Hesse",
+        "André Gide"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Mistral"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1946",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Hermann Hesse en 1946.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1946:laureat/617",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1946 ?",
+      "choix": [
+        "Gabriela Mistral",
+        "André Gide",
+        "Johannes V. Jensen",
+        "Hermann Hesse"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Hesse"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1947",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à André Gide en 1947.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1947:laureat/618",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1947 ?",
+      "choix": [
+        "Hermann Hesse",
+        "André Gide",
+        "T.S. Eliot",
+        "Gabriela Mistral"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "André Paul Guillaume Gide",
+        "Gide"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1948",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à T.S. Eliot en 1948.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1948:laureat/619",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1948 ?",
+      "choix": [
+        "André Gide",
+        "T.S. Eliot",
+        "William Faulkner",
+        "Hermann Hesse"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Eliot",
+        "Thomas Stearns Eliot"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1949",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à William Faulkner en 1949.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1949:laureat/620",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1949 ?",
+      "choix": [
+        "T.S. Eliot",
+        "Bertrand Russell",
+        "William Faulkner",
+        "André Gide"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Faulkner"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1950",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Bertrand Russell en 1950.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1950:laureat/621",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1950 ?",
+      "choix": [
+        "William Faulkner",
+        "Bertrand Russell",
+        "Pär Lagerkvist",
+        "T.S. Eliot"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Earl (Bertrand Arthur William) Russell",
+        "Russell"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1951",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Pär Lagerkvist en 1951.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1951:laureat/622",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1951 ?",
+      "choix": [
+        "Bertrand Russell",
+        "François Mauriac",
+        "William Faulkner",
+        "Pär Lagerkvist"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Lagerkvist",
+        "Pär Fabian Lagerkvist"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1952",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à François Mauriac en 1952.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1952:laureat/623",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1952 ?",
+      "choix": [
+        "Pär Lagerkvist",
+        "François Mauriac",
+        "Winston Churchill",
+        "Bertrand Russell"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Mauriac"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1953",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Winston Churchill en 1953.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1953:laureat/624",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1953 ?",
+      "choix": [
+        "Winston Churchill",
+        "François Mauriac",
+        "Ernest Hemingway",
+        "Pär Lagerkvist"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Churchill",
+        "Sir Winston Leonard Spencer Churchill"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1954",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Ernest Hemingway en 1954.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1954:laureat/625",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1954 ?",
+      "choix": [
+        "Winston Churchill",
+        "Halldór Laxness",
+        "François Mauriac",
+        "Ernest Hemingway"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Ernest Miller Hemingway",
+        "Hemingway"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1955",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Halldór Laxness en 1955.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1955:laureat/626",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1955 ?",
+      "choix": [
+        "Halldór Laxness",
+        "Ernest Hemingway",
+        "Juan Ramón Jiménez",
+        "Winston Churchill"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Halldór Kiljan Laxness",
+        "Laxness"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1956",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Juan Ramón Jiménez en 1956.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1956:laureat/627",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1956 ?",
+      "choix": [
+        "Juan Ramón Jiménez",
+        "Halldór Laxness",
+        "Albert Camus",
+        "Ernest Hemingway"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Jiménez"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1957",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Albert Camus en 1957.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1957:laureat/628",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1957 ?",
+      "choix": [
+        "Albert Camus",
+        "Juan Ramón Jiménez",
+        "Boris Pasternak",
+        "Halldór Laxness"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Camus"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1958",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Boris Pasternak en 1958.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1958:laureat/629",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1958 ?",
+      "choix": [
+        "Boris Pasternak",
+        "Albert Camus",
+        "Salvatore Quasimodo",
+        "Juan Ramón Jiménez"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Boris Leonidovich Pasternak",
+        "Pasternak"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1959",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Salvatore Quasimodo en 1959.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1959:laureat/630",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1959 ?",
+      "choix": [
+        "Boris Pasternak",
+        "Salvatore Quasimodo",
+        "Saint-John Perse",
+        "Albert Camus"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Quasimodo"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1960",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Saint-John Perse en 1960.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1960:laureat/631",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1960 ?",
+      "choix": [
+        "Salvatore Quasimodo",
+        "Ivo Andrić",
+        "Boris Pasternak",
+        "Saint-John Perse"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Perse"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1961",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Ivo Andrić en 1961.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1961:laureat/633",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1961 ?",
+      "choix": [
+        "Ivo Andrić",
+        "Saint-John Perse",
+        "John Steinbeck",
+        "Salvatore Quasimodo"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Andrić"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1962",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à John Steinbeck en 1962.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1962:laureat/634",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1962 ?",
+      "choix": [
+        "Ivo Andrić",
+        "John Steinbeck",
+        "Giorgos Seferis",
+        "Saint-John Perse"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Steinbeck"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1963",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Giorgos Seferis en 1963.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1963:laureat/635",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1963 ?",
+      "choix": [
+        "Giorgos Seferis",
+        "John Steinbeck",
+        "Jean-Paul Sartre",
+        "Ivo Andrić"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Seferis"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1964",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Jean-Paul Sartre en 1964.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1964:laureat/637",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1964 ?",
+      "choix": [
+        "Giorgos Seferis",
+        "Jean-Paul Sartre",
+        "Mikhail Sholokhov",
+        "John Steinbeck"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Sartre"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1965",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Mikhail Sholokhov en 1965.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1965:laureat/638",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1965 ?",
+      "choix": [
+        "Jean-Paul Sartre",
+        "Mikhail Sholokhov",
+        "Nelly Sachs",
+        "Shmuel Agnon"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Mikhail Aleksandrovich Sholokhov",
+        "Sholokhov"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1966",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Shmuel Agnon fait partie des 2 lauréats du prix Nobel de littérature en 1966.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1966:laureat/639",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix Nobel de littérature en 1966 ?",
+      "choix": [
+        "Shmuel Agnon",
+        "Mikhail Sholokhov",
+        "Miguel Angel Asturias",
+        "Jean-Paul Sartre"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1967",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Miguel Angel Asturias en 1967.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1967:laureat/641",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1967 ?",
+      "choix": [
+        "Nelly Sachs",
+        "Shmuel Agnon",
+        "Miguel Angel Asturias",
+        "Yasunari Kawabata"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Asturias"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1968",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Yasunari Kawabata en 1968.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1968:laureat/642",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1968 ?",
+      "choix": [
+        "Miguel Angel Asturias",
+        "Samuel Beckett",
+        "Nelly Sachs",
+        "Yasunari Kawabata"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Kawabata"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1969",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Ragnar Frisch fait partie des 2 lauréats du prix de la Banque de Suède en sciences économiques en 1969.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1969:laureat/677",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 1969 ?",
+      "choix": [
+        "Paul A. Samuelson",
+        "Ragnar Frisch",
+        "Simon Kuznets",
+        "John R. Hicks"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1969",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Samuel Beckett en 1969.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1969:laureat/643",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1969 ?",
+      "choix": [
+        "Samuel Beckett",
+        "Yasunari Kawabata",
+        "Aleksandr Solzhenitsyn",
+        "Miguel Angel Asturias"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Beckett"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1970",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à Paul A. Samuelson en 1970.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1970:laureat/679",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 1970 ?",
+      "choix": [
+        "Jan Tinbergen",
+        "Ragnar Frisch",
+        "Simon Kuznets",
+        "Paul A. Samuelson"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Samuelson"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1970",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Aleksandr Solzhenitsyn en 1970.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1970:laureat/644",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1970 ?",
+      "choix": [
+        "Samuel Beckett",
+        "Pablo Neruda",
+        "Yasunari Kawabata",
+        "Aleksandr Solzhenitsyn"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Aleksandr Isayevich Solzhenitsyn",
+        "Solzhenitsyn"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1971",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à Simon Kuznets en 1971.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1971:laureat/680",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 1971 ?",
+      "choix": [
+        "Paul A. Samuelson",
+        "John R. Hicks",
+        "Kenneth J. Arrow",
+        "Simon Kuznets"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Kuznets"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1971",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Pablo Neruda en 1971.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1971:laureat/645",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1971 ?",
+      "choix": [
+        "Aleksandr Solzhenitsyn",
+        "Heinrich Böll",
+        "Pablo Neruda",
+        "Samuel Beckett"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Neruda"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1972",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "John R. Hicks fait partie des 2 lauréats du prix de la Banque de Suède en sciences économiques en 1972.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1972:laureat/681",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 1972 ?",
+      "choix": [
+        "Simon Kuznets",
+        "Wassily Leontief",
+        "John R. Hicks",
+        "Paul A. Samuelson"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1972",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Heinrich Böll en 1972.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1972:laureat/647",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1972 ?",
+      "choix": [
+        "Pablo Neruda",
+        "Patrick White",
+        "Aleksandr Solzhenitsyn",
+        "Heinrich Böll"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Böll"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1973",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à Wassily Leontief en 1973.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1973:laureat/683",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 1973 ?",
+      "choix": [
+        "John R. Hicks",
+        "Kenneth J. Arrow",
+        "Friedrich von Hayek",
+        "Wassily Leontief"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Leontief",
+        "Wassily Wassilyevich Leontief"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1973",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Patrick White en 1973.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1973:laureat/648",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1973 ?",
+      "choix": [
+        "Heinrich Böll",
+        "Eyvind Johnson",
+        "Patrick White",
+        "Harry Martinson"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "White"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1974",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Gunnar Myrdal fait partie des 2 lauréats du prix de la Banque de Suède en sciences économiques en 1974.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1974:laureat/684",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 1974 ?",
+      "choix": [
+        "Wassily Leontief",
+        "Gunnar Myrdal",
+        "Leonid Vitaliyevich Kantorovich",
+        "Tjalling C. Koopmans"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1974",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Eyvind Johnson fait partie des 2 lauréats du prix Nobel de littérature en 1974.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1974:laureat/649",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix Nobel de littérature en 1974 ?",
+      "choix": [
+        "Patrick White",
+        "Eugenio Montale",
+        "Heinrich Böll",
+        "Eyvind Johnson"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1975",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Leonid Vitaliyevich Kantorovich fait partie des 2 lauréats du prix de la Banque de Suède en sciences économiques en 1975.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1975:laureat/686",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 1975 ?",
+      "choix": [
+        "Friedrich von Hayek",
+        "Gunnar Myrdal",
+        "Milton Friedman",
+        "Leonid Vitaliyevich Kantorovich"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1975",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Eugenio Montale en 1975.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1975:laureat/651",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1975 ?",
+      "choix": [
+        "Eyvind Johnson",
+        "Harry Martinson",
+        "Saul Bellow",
+        "Eugenio Montale"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Montale"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1976",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à Milton Friedman en 1976.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1976:laureat/688",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 1976 ?",
+      "choix": [
+        "Leonid Vitaliyevich Kantorovich",
+        "Tjalling C. Koopmans",
+        "Bertil Ohlin",
+        "Milton Friedman"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Friedman"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1976",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Saul Bellow en 1976.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1976:laureat/652",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1976 ?",
+      "choix": [
+        "Eugenio Montale",
+        "Vicente Aleixandre",
+        "Eyvind Johnson",
+        "Saul Bellow"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Bellow"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1977",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Bertil Ohlin fait partie des 2 lauréats du prix de la Banque de Suède en sciences économiques en 1977.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1977:laureat/689",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 1977 ?",
+      "choix": [
+        "Milton Friedman",
+        "Herbert Simon",
+        "Bertil Ohlin",
+        "Leonid Vitaliyevich Kantorovich"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1977",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Vicente Aleixandre en 1977.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1977:laureat/653",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1977 ?",
+      "choix": [
+        "Saul Bellow",
+        "Vicente Aleixandre",
+        "Isaac Bashevis Singer",
+        "Eugenio Montale"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Aleixandre"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1978",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à Herbert Simon en 1978.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1978:laureat/691",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 1978 ?",
+      "choix": [
+        "Bertil Ohlin",
+        "James E. Meade",
+        "Sir Arthur Lewis",
+        "Herbert Simon"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Herbert A. Simon",
+        "Simon"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1978",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Isaac Bashevis Singer en 1978.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1978:laureat/654",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1978 ?",
+      "choix": [
+        "Isaac Bashevis Singer",
+        "Vicente Aleixandre",
+        "Odysseus Elytis",
+        "Saul Bellow"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Singer"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1979",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Theodore W. Schultz fait partie des 2 lauréats du prix de la Banque de Suède en sciences économiques en 1979.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1979:laureat/692",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 1979 ?",
+      "choix": [
+        "Herbert Simon",
+        "Lawrence R. Klein",
+        "Bertil Ohlin",
+        "Theodore W. Schultz"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1979",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Odysseus Elytis en 1979.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1979:laureat/655",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1979 ?",
+      "choix": [
+        "Isaac Bashevis Singer",
+        "Odysseus Elytis",
+        "Czesław Miłosz",
+        "Vicente Aleixandre"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Elytis"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1980",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à Lawrence R. Klein en 1980.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1980:laureat/694",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 1980 ?",
+      "choix": [
+        "Sir Arthur Lewis",
+        "Theodore W. Schultz",
+        "Lawrence R. Klein",
+        "James Tobin"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Klein"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1980",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Czesław Miłosz en 1980.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1980:laureat/657",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1980 ?",
+      "choix": [
+        "Czesław Miłosz",
+        "Odysseus Elytis",
+        "Elias Canetti",
+        "Isaac Bashevis Singer"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Miłosz"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1981",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à James Tobin en 1981.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1981:laureat/695",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 1981 ?",
+      "choix": [
+        "James Tobin",
+        "Lawrence R. Klein",
+        "George J. Stigler",
+        "Sir Arthur Lewis"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Tobin"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1981",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Elias Canetti en 1981.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1981:laureat/658",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1981 ?",
+      "choix": [
+        "Czesław Miłosz",
+        "Elias Canetti",
+        "Gabriel García Márquez",
+        "Odysseus Elytis"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Canetti"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1982",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à George J. Stigler en 1982.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1982:laureat/696",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 1982 ?",
+      "choix": [
+        "George J. Stigler",
+        "James Tobin",
+        "Gerard Debreu",
+        "Lawrence R. Klein"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Stigler"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1982",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Gabriel García Márquez en 1982.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1982:laureat/659",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1982 ?",
+      "choix": [
+        "Gabriel García Márquez",
+        "Elias Canetti",
+        "William Golding",
+        "Czesław Miłosz"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "García Márquez"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1983",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à Gerard Debreu en 1983.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1983:laureat/697",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 1983 ?",
+      "choix": [
+        "Gerard Debreu",
+        "George J. Stigler",
+        "Richard Stone",
+        "James Tobin"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Debreu"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1983",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à William Golding en 1983.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1983:laureat/660",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1983 ?",
+      "choix": [
+        "William Golding",
+        "Gabriel García Márquez",
+        "Jaroslav Seifert",
+        "Elias Canetti"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Golding"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1984",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à Richard Stone en 1984.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1984:laureat/698",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 1984 ?",
+      "choix": [
+        "Richard Stone",
+        "Gerard Debreu",
+        "Franco Modigliani",
+        "George J. Stigler"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Stone"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1984",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Jaroslav Seifert en 1984.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1984:laureat/661",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1984 ?",
+      "choix": [
+        "William Golding",
+        "Claude Simon",
+        "Jaroslav Seifert",
+        "Gabriel García Márquez"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Seifert"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1985",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à Franco Modigliani en 1985.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1985:laureat/699",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 1985 ?",
+      "choix": [
+        "Richard Stone",
+        "Franco Modigliani",
+        "James M. Buchanan Jr.",
+        "Gerard Debreu"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Modigliani"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1985",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Claude Simon en 1985.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1985:laureat/662",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1985 ?",
+      "choix": [
+        "Claude Simon",
+        "Jaroslav Seifert",
+        "Wole Soyinka",
+        "William Golding"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Simon"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1986",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à James M. Buchanan Jr. en 1986.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1986:laureat/700",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 1986 ?",
+      "choix": [
+        "Franco Modigliani",
+        "Robert M. Solow",
+        "James M. Buchanan Jr.",
+        "Richard Stone"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Buchanan"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1986",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Wole Soyinka en 1986.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1986:laureat/663",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1986 ?",
+      "choix": [
+        "Claude Simon",
+        "Wole Soyinka",
+        "Joseph Brodsky",
+        "Jaroslav Seifert"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Soyinka"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1987",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à Robert M. Solow en 1987.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1987:laureat/701",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 1987 ?",
+      "choix": [
+        "James M. Buchanan Jr.",
+        "Maurice Allais",
+        "Franco Modigliani",
+        "Robert M. Solow"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Solow"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1987",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Joseph Brodsky en 1987.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1987:laureat/664",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1987 ?",
+      "choix": [
+        "Wole Soyinka",
+        "Naguib Mahfouz",
+        "Claude Simon",
+        "Joseph Brodsky"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Brodsky"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1988",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à Maurice Allais en 1988.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1988:laureat/702",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 1988 ?",
+      "choix": [
+        "Robert M. Solow",
+        "Trygve Haavelmo",
+        "Maurice Allais",
+        "James M. Buchanan Jr."
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Allais"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1988",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Naguib Mahfouz en 1988.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1988:laureat/665",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1988 ?",
+      "choix": [
+        "Joseph Brodsky",
+        "Camilo José Cela",
+        "Wole Soyinka",
+        "Naguib Mahfouz"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Mahfouz"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1989",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à Trygve Haavelmo en 1989.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1989:laureat/703",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 1989 ?",
+      "choix": [
+        "Maurice Allais",
+        "Harry M. Markowitz",
+        "Merton H. Miller",
+        "Trygve Haavelmo"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Haavelmo"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1989",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Camilo José Cela en 1989.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1989:laureat/666",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1989 ?",
+      "choix": [
+        "Naguib Mahfouz",
+        "Octavio Paz",
+        "Camilo José Cela",
+        "Joseph Brodsky"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Cela"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1990",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Harry M. Markowitz fait partie des 3 lauréats du prix de la Banque de Suède en sciences économiques en 1990.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1990:laureat/704",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 1990 ?",
+      "choix": [
+        "Trygve Haavelmo",
+        "Ronald H. Coase",
+        "Harry M. Markowitz",
+        "Maurice Allais"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1990",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Octavio Paz en 1990.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1990:laureat/667",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1990 ?",
+      "choix": [
+        "Camilo José Cela",
+        "Nadine Gordimer",
+        "Octavio Paz",
+        "Naguib Mahfouz"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Paz"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1991",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à Ronald H. Coase en 1991.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1991:laureat/707",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 1991 ?",
+      "choix": [
+        "Harry M. Markowitz",
+        "Merton H. Miller",
+        "William F. Sharpe",
+        "Ronald H. Coase"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Coase"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1991",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Nadine Gordimer en 1991.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1991:laureat/668",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1991 ?",
+      "choix": [
+        "Octavio Paz",
+        "Derek Walcott",
+        "Nadine Gordimer",
+        "Camilo José Cela"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Gordimer"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1992",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à Gary Becker en 1992.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1992:laureat/708",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 1992 ?",
+      "choix": [
+        "Ronald H. Coase",
+        "Douglass C. North",
+        "Robert W. Fogel",
+        "Gary Becker"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Becker",
+        "Gary S. Becker"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1992",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Derek Walcott en 1992.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1992:laureat/669",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1992 ?",
+      "choix": [
+        "Nadine Gordimer",
+        "Derek Walcott",
+        "Toni Morrison",
+        "Octavio Paz"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Walcott"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1993",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Robert W. Fogel fait partie des 2 lauréats du prix de la Banque de Suède en sciences économiques en 1993.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1993:laureat/709",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 1993 ?",
+      "choix": [
+        "Gary Becker",
+        "John C. Harsanyi",
+        "Robert W. Fogel",
+        "John F. Nash Jr."
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1993",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Toni Morrison en 1993.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1993:laureat/670",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1993 ?",
+      "choix": [
+        "Derek Walcott",
+        "Kenzaburo Oe",
+        "Nadine Gordimer",
+        "Toni Morrison"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Morrison"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1994",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "John C. Harsanyi fait partie des 3 lauréats du prix de la Banque de Suède en sciences économiques en 1994.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1994:laureat/711",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 1994 ?",
+      "choix": [
+        "Douglass C. North",
+        "Robert W. Fogel",
+        "John C. Harsanyi",
+        "Robert E. Lucas Jr."
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1994",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Kenzaburo Oe en 1994.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1994:laureat/671",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1994 ?",
+      "choix": [
+        "Toni Morrison",
+        "Seamus Heaney",
+        "Kenzaburo Oe",
+        "Derek Walcott"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1995",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à Robert E. Lucas Jr. en 1995.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1995:laureat/714",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 1995 ?",
+      "choix": [
+        "Robert E. Lucas Jr.",
+        "John C. Harsanyi",
+        "John F. Nash Jr.",
+        "Reinhard Selten"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Lucas"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1995",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Seamus Heaney en 1995.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1995:laureat/672",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1995 ?",
+      "choix": [
+        "Kenzaburo Oe",
+        "Seamus Heaney",
+        "Wisława Szymborska",
+        "Toni Morrison"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Heaney"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1996",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "James A. Mirrlees fait partie des 2 lauréats du prix de la Banque de Suède en sciences économiques en 1996.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1996:laureat/715",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 1996 ?",
+      "choix": [
+        "Robert E. Lucas Jr.",
+        "James A. Mirrlees",
+        "Myron Scholes",
+        "Robert C. Merton"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1996",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Wisława Szymborska en 1996.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1996:laureat/673",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1996 ?",
+      "choix": [
+        "Seamus Heaney",
+        "Dario Fo",
+        "Wisława Szymborska",
+        "Kenzaburo Oe"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Szymborska"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1997",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Robert C. Merton fait partie des 2 lauréats du prix de la Banque de Suède en sciences économiques en 1997.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1997:laureat/717",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 1997 ?",
+      "choix": [
+        "James A. Mirrlees",
+        "Robert C. Merton",
+        "William Vickrey",
+        "Amartya Sen"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1997",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Dario Fo en 1997.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1997:laureat/674",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1997 ?",
+      "choix": [
+        "Wisława Szymborska",
+        "José Saramago",
+        "Seamus Heaney",
+        "Dario Fo"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1998",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à Amartya Sen en 1998.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1998:laureat/719",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 1998 ?",
+      "choix": [
+        "Myron Scholes",
+        "Robert C. Merton",
+        "Robert Mundell",
+        "Amartya Sen"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Sen"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1998",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à José Saramago en 1998.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1998:laureat/675",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1998 ?",
+      "choix": [
+        "Dario Fo",
+        "Günter Grass",
+        "José Saramago",
+        "Wisława Szymborska"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Saramago"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-1999",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à Robert Mundell en 1999.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/1999:laureat/720",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 1999 ?",
+      "choix": [
+        "Amartya Sen",
+        "Daniel L. McFadden",
+        "James J. Heckman",
+        "Robert Mundell"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Mundell",
+        "Robert A. Mundell"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-1999",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Günter Grass en 1999.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/1999:laureat/676",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 1999 ?",
+      "choix": [
+        "José Saramago",
+        "Gao Xingjian",
+        "Günter Grass",
+        "Dario Fo"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Grass"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2000",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "James J. Heckman fait partie des 2 lauréats du prix de la Banque de Suède en sciences économiques en 2000.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2000:laureat/732",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 2000 ?",
+      "choix": [
+        "Robert Mundell",
+        "A. Michael Spence",
+        "George A. Akerlof",
+        "James J. Heckman"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2000",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Gao Xingjian en 2000.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2000:laureat/734",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2000 ?",
+      "choix": [
+        "Gao Xingjian",
+        "Günter Grass",
+        "V. S. Naipaul",
+        "José Saramago"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2001",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "George A. Akerlof fait partie des 3 lauréats du prix de la Banque de Suède en sciences économiques en 2001.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2001:laureat/744",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 2001 ?",
+      "choix": [
+        "Daniel L. McFadden",
+        "James J. Heckman",
+        "George A. Akerlof",
+        "Daniel Kahneman"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2001",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à V. S. Naipaul en 2001.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2001:laureat/747",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2001 ?",
+      "choix": [
+        "Gao Xingjian",
+        "Imre Kertész",
+        "V. S. Naipaul",
+        "Günter Grass"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Naipaul",
+        "Sir Vidiadhar Surajprasad Naipaul"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2002",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Daniel Kahneman fait partie des 2 lauréats du prix de la Banque de Suède en sciences économiques en 2002.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2002:laureat/759",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 2002 ?",
+      "choix": [
+        "A. Michael Spence",
+        "George A. Akerlof",
+        "Joseph E. Stiglitz",
+        "Daniel Kahneman"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2002",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Imre Kertész en 2002.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2002:laureat/761",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2002 ?",
+      "choix": [
+        "V. S. Naipaul",
+        "J. M. Coetzee",
+        "Imre Kertész",
+        "Gao Xingjian"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Kertész"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2003",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Robert F. Engle III fait partie des 2 lauréats du prix de la Banque de Suède en sciences économiques en 2003.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2003:laureat/771",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 2003 ?",
+      "choix": [
+        "Daniel Kahneman",
+        "Vernon L. Smith",
+        "Robert F. Engle III",
+        "Edward C. Prescott"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2003",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à J. M. Coetzee en 2003.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2003:laureat/763",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2003 ?",
+      "choix": [
+        "Imre Kertész",
+        "Elfriede Jelinek",
+        "V. S. Naipaul",
+        "J. M. Coetzee"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Coetzee",
+        "John M. Coetzee"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2004",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Finn E. Kydland fait partie des 2 lauréats du prix de la Banque de Suède en sciences économiques en 2004.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2004:laureat/786",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 2004 ?",
+      "choix": [
+        "Clive W.J. Granger",
+        "Robert F. Engle III",
+        "Robert J. Aumann",
+        "Finn E. Kydland"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2004",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Elfriede Jelinek en 2004.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2004:laureat/782",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2004 ?",
+      "choix": [
+        "J. M. Coetzee",
+        "Harold Pinter",
+        "Imre Kertész",
+        "Elfriede Jelinek"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Jelinek"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2005",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Robert J. Aumann fait partie des 2 lauréats du prix de la Banque de Suède en sciences économiques en 2005.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2005:laureat/799",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 2005 ?",
+      "choix": [
+        "Robert J. Aumann",
+        "Edward C. Prescott",
+        "Finn E. Kydland",
+        "Edmund S. Phelps"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2005",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Harold Pinter en 2005.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2005:laureat/801",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2005 ?",
+      "choix": [
+        "Elfriede Jelinek",
+        "Orhan Pamuk",
+        "J. M. Coetzee",
+        "Harold Pinter"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Pinter"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2006",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à Edmund S. Phelps en 2006.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2006:laureat/807",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 2006 ?",
+      "choix": [
+        "Robert J. Aumann",
+        "Thomas C. Schelling",
+        "Edmund S. Phelps",
+        "Eric S. Maskin"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Phelps"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2006",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Orhan Pamuk en 2006.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2006:laureat/808",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2006 ?",
+      "choix": [
+        "Orhan Pamuk",
+        "Harold Pinter",
+        "Doris Lessing",
+        "Elfriede Jelinek"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Pamuk"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2007",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Leonid Hurwicz fait partie des 3 lauréats du prix de la Banque de Suède en sciences économiques en 2007.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2007:laureat/820",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 2007 ?",
+      "choix": [
+        "Leonid Hurwicz",
+        "Edmund S. Phelps",
+        "Paul Krugman",
+        "Robert J. Aumann"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2007",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Doris Lessing en 2007.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2007:laureat/817",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2007 ?",
+      "choix": [
+        "Doris Lessing",
+        "Orhan Pamuk",
+        "Jean-Marie Gustave Le Clézio",
+        "Harold Pinter"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Lessing"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2008",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à Paul Krugman en 2008.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2008:laureat/834",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 2008 ?",
+      "choix": [
+        "Eric S. Maskin",
+        "Leonid Hurwicz",
+        "Roger B. Myerson",
+        "Paul Krugman"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Krugman"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2008",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Jean-Marie Gustave Le Clézio en 2008.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2008:laureat/832",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2008 ?",
+      "choix": [
+        "Doris Lessing",
+        "Jean-Marie Gustave Le Clézio",
+        "Herta Müller",
+        "Orhan Pamuk"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Clézio"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2009",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Elinor Ostrom fait partie des 2 lauréats du prix de la Banque de Suède en sciences économiques en 2009.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2009:laureat/846",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 2009 ?",
+      "choix": [
+        "Paul Krugman",
+        "Christopher A. Pissarides",
+        "Elinor Ostrom",
+        "Dale T. Mortensen"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2009",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Herta Müller en 2009.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2009:laureat/844",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2009 ?",
+      "choix": [
+        "Jean-Marie Gustave Le Clézio",
+        "Herta Müller",
+        "Mario Vargas Llosa",
+        "Doris Lessing"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Müller"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2010",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Peter A. Diamond fait partie des 3 lauréats du prix de la Banque de Suède en sciences économiques en 2010.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2010:laureat/856",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 2010 ?",
+      "choix": [
+        "Peter A. Diamond",
+        "Elinor Ostrom",
+        "Oliver E. Williamson",
+        "Christopher A. Sims"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2010",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Mario Vargas Llosa en 2010.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2010:laureat/854",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2010 ?",
+      "choix": [
+        "Herta Müller",
+        "Mario Vargas Llosa",
+        "Tomas Tranströmer",
+        "Jean-Marie Gustave Le Clézio"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Vargas Llosa"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2011",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Thomas J. Sargent fait partie des 2 lauréats du prix de la Banque de Suède en sciences économiques en 2011.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2011:laureat/872",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 2011 ?",
+      "choix": [
+        "Christopher A. Pissarides",
+        "Thomas J. Sargent",
+        "Dale T. Mortensen",
+        "Peter A. Diamond"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2011",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Tomas Tranströmer en 2011.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2011:laureat/868",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2011 ?",
+      "choix": [
+        "Mario Vargas Llosa",
+        "Mo Yan",
+        "Herta Müller",
+        "Tomas Tranströmer"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Tranströmer"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2012",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Alvin E. Roth fait partie des 2 lauréats du prix de la Banque de Suède en sciences économiques en 2012.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2012:laureat/882",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 2012 ?",
+      "choix": [
+        "Christopher A. Sims",
+        "Thomas J. Sargent",
+        "Alvin E. Roth",
+        "Eugene F. Fama"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2012",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Mo Yan en 2012.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2012:laureat/880",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2012 ?",
+      "choix": [
+        "Tomas Tranströmer",
+        "Mo Yan",
+        "Alice Munro",
+        "Mario Vargas Llosa"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2013",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Eugene F. Fama fait partie des 3 lauréats du prix de la Banque de Suède en sciences économiques en 2013.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2013:laureat/894",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 2013 ?",
+      "choix": [
+        "Eugene F. Fama",
+        "Alvin E. Roth",
+        "Lloyd S. Shapley",
+        "Jean Tirole"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2013",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Alice Munro en 2013.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2013:laureat/892",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2013 ?",
+      "choix": [
+        "Alice Munro",
+        "Mo Yan",
+        "Patrick Modiano",
+        "Tomas Tranströmer"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Munro"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2014",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à Jean Tirole en 2014.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2014:laureat/915",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 2014 ?",
+      "choix": [
+        "Eugene F. Fama",
+        "Jean Tirole",
+        "Lars Peter Hansen",
+        "Robert J. Shiller"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Tirole"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2014",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Patrick Modiano en 2014.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2014:laureat/912",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2014 ?",
+      "choix": [
+        "Alice Munro",
+        "Svetlana Alexievich",
+        "Mo Yan",
+        "Patrick Modiano"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Modiano"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2015",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à Angus Deaton en 2015.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2015:laureat/926",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 2015 ?",
+      "choix": [
+        "Jean Tirole",
+        "Bengt Holmström",
+        "Angus Deaton",
+        "Oliver Hart"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Deaton"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2015",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Svetlana Alexievich en 2015.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2015:laureat/924",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2015 ?",
+      "choix": [
+        "Patrick Modiano",
+        "Bob Dylan",
+        "Svetlana Alexievich",
+        "Alice Munro"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Alexievich"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2016",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Oliver Hart fait partie des 2 lauréats du prix de la Banque de Suède en sciences économiques en 2016.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2016:laureat/935",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 2016 ?",
+      "choix": [
+        "Angus Deaton",
+        "Richard H. Thaler",
+        "Jean Tirole",
+        "Oliver Hart"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2016",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Bob Dylan en 2016.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2016:laureat/937",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2016 ?",
+      "choix": [
+        "Svetlana Alexievich",
+        "Kazuo Ishiguro",
+        "Patrick Modiano",
+        "Bob Dylan"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Dylan"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2017",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à Richard H. Thaler en 2017.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2017:laureat/949",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 2017 ?",
+      "choix": [
+        "Bengt Holmström",
+        "Oliver Hart",
+        "Paul M. Romer",
+        "Richard H. Thaler"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Thaler"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2017",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Kazuo Ishiguro en 2017.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2017:laureat/947",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2017 ?",
+      "choix": [
+        "Bob Dylan",
+        "Olga Tokarczuk",
+        "Kazuo Ishiguro",
+        "Svetlana Alexievich"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Ishiguro"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2018",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "William D. Nordhaus fait partie des 2 lauréats du prix de la Banque de Suède en sciences économiques en 2018.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2018:laureat/968",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 2018 ?",
+      "choix": [
+        "Richard H. Thaler",
+        "Abhijit Banerjee",
+        "Esther Duflo",
+        "William D. Nordhaus"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2018",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Olga Tokarczuk en 2018.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2018:laureat/979",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2018 ?",
+      "choix": [
+        "Kazuo Ishiguro",
+        "Peter Handke",
+        "Olga Tokarczuk",
+        "Bob Dylan"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Tokarczuk"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2019",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Abhijit Banerjee fait partie des 3 lauréats du prix de la Banque de Suède en sciences économiques en 2019.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2019:laureat/982",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 2019 ?",
+      "choix": [
+        "Paul M. Romer",
+        "William D. Nordhaus",
+        "Abhijit Banerjee",
+        "Paul R. Milgrom"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2019",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Peter Handke en 2019.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2019:laureat/980",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2019 ?",
+      "choix": [
+        "Olga Tokarczuk",
+        "Louise Glück",
+        "Peter Handke",
+        "Kazuo Ishiguro"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Handke"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2020",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Paul R. Milgrom fait partie des 2 lauréats du prix de la Banque de Suède en sciences économiques en 2020.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2020:laureat/995",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 2020 ?",
+      "choix": [
+        "Abhijit Banerjee",
+        "Paul R. Milgrom",
+        "Esther Duflo",
+        "Michael Kremer"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2020",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Louise Glück en 2020.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2020:laureat/993",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2020 ?",
+      "choix": [
+        "Peter Handke",
+        "Abdulrazak Gurnah",
+        "Louise Glück",
+        "Olga Tokarczuk"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Glück"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2021",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "David Card fait partie des 3 lauréats du prix de la Banque de Suède en sciences économiques en 2021.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2021:laureat/1007",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 2021 ?",
+      "choix": [
+        "Paul R. Milgrom",
+        "Robert B. Wilson",
+        "David Card",
+        "Ben Bernanke"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2021",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Abdulrazak Gurnah en 2021.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2021:laureat/1004",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2021 ?",
+      "choix": [
+        "Louise Glück",
+        "Annie Ernaux",
+        "Abdulrazak Gurnah",
+        "Peter Handke"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Gurnah"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2022",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Ben Bernanke fait partie des 3 lauréats du prix de la Banque de Suède en sciences économiques en 2022.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2022:laureat/1021",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 2022 ?",
+      "choix": [
+        "David Card",
+        "Ben Bernanke",
+        "Guido W. Imbens",
+        "Joshua D. Angrist"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2022",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Annie Ernaux en 2022.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2022:laureat/1017",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2022 ?",
+      "choix": [
+        "Abdulrazak Gurnah",
+        "Jon Fosse",
+        "Louise Glück",
+        "Annie Ernaux"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Ernaux"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2023",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Le prix de la Banque de Suède en sciences économiques a été décerné à Claudia Goldin en 2023.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2023:laureat/1034",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix de la Banque de Suède en sciences économiques en 2023 ?",
+      "choix": [
+        "Ben Bernanke",
+        "Douglas Diamond",
+        "Claudia Goldin",
+        "Philip Dybvig"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Goldin"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2023",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Jon Fosse en 2023.",
+      "tags": [],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2023:laureat/1032",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2023 ?",
+      "choix": [
+        "Jon Fosse",
+        "Annie Ernaux",
+        "Han Kang",
+        "Abdulrazak Gurnah"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Fosse"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2024",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Daron Acemoglu fait partie des 3 lauréats du prix de la Banque de Suède en sciences économiques en 2024.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2024:laureat/1044",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 2024 ?",
+      "choix": [
+        "Claudia Goldin",
+        "Joel Mokyr",
+        "Peter Howitt",
+        "Daron Acemoglu"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2024",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Han Kang en 2024.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2024:laureat/1042",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2024 ?",
+      "choix": [
+        "Jon Fosse",
+        "Han Kang",
+        "László Krasznahorkai",
+        "Annie Ernaux"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2025",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Joel Mokyr fait partie des 3 lauréats du prix de la Banque de Suède en sciences économiques en 2025.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2025:laureat/1058",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 2025 ?",
+      "choix": [
+        "Daron Acemoglu",
+        "James A. Robinson",
+        "Joel Mokyr",
+        "Simon Johnson"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2025",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à László Krasznahorkai en 2025.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2025:laureat/1056",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2025 ?",
+      "choix": [
+        "Han Kang",
+        "Anne Carson",
+        "Jon Fosse",
+        "László Krasznahorkai"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Krasznahorkai"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-eco-2026",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Prix de sciences économiques",
+      "explication": "Robert E. Hall fait partie des 2 lauréats du prix de la Banque de Suède en sciences économiques en 2026.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "nobel",
+        "ref": "eco/2026:laureat/1069",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui figure parmi les lauréats du prix de la Banque de Suède en sciences économiques en 2026 ?",
+      "choix": [
+        "Joel Mokyr",
+        "Robert E. Hall",
+        "Peter Howitt",
+        "Philippe Aghion"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-nobel-lit-2026",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Nobel de littérature",
+      "explication": "Le prix Nobel de littérature a été décerné à Anne Carson en 2026.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "nobel",
+        "ref": "lit/2026:laureat/1067",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À qui a été décerné le prix Nobel de littérature en 2026 ?",
+      "choix": [
+        "László Krasznahorkai",
+        "Han Kang",
+        "Anne Carson",
+        "Jon Fosse"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Carson"
+      ],
+      "typeReponse": "personne"
+    }
+  ]
+}

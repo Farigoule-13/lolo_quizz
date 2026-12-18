@@ -1,0 +1,192 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "qulture-musique",
+    "nom": "musique",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC-BY-4.0",
+    "attribution": "Qulture (Qulture / Martin Berbesson), questions adaptées pour Quiz Party. Qulture (2026), Qulture General Knowledge Question Dataset v1.0.0, https://doi.org/10.5281/zenodo.22108528. Texte adapté. https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.qulture-app.com/open-data/",
+    "importeLe": "2026-12-14"
+  },
+  "questions": [
+    {
+      "id": "qp-qulture-456",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Jazz",
+      "explication": "Le Blue Note de Greenwich Village programme du jazz à New York depuis 1981.",
+      "origine": {
+        "source": "qulture",
+        "ref": "qulture-json:456",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quel club de jazz a ouvert en 1981 dans le quartier new-yorkais de Greenwich Village ?",
+      "choix": [
+        "The Cotton Club",
+        "The Blue Note",
+        "Birdland",
+        "Village Vanguard"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Blue Note",
+        "Blue Note Jazz Club"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-qulture-212",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Rock des années 1960",
+      "explication": "Les deux titres figurent sur Sgt. Pepper’s Lonely Hearts Club Band, paru en 1967.",
+      "origine": {
+        "source": "qulture",
+        "ref": "qulture-json:212",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quel album des Beatles réunit Lucy in the Sky with Diamonds et A Day in the Life ?",
+      "choix": [
+        "Abbey Road",
+        "Rubber Soul",
+        "Sgt. Pepper’s Lonely Hearts Club Band",
+        "Revolver"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Sergeant Pepper",
+        "Sgt Pepper"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-qulture-633",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Festivals",
+      "explication": "Essakane Production cite le Festival au Désert d’Essakane parmi ses événements à Tombouctou.",
+      "origine": {
+        "source": "qulture",
+        "ref": "qulture-json:633",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quel festival de musique malien est associé à Essakane près de Tombouctou ?",
+      "choix": [
+        "Festival de Fès",
+        "Festival sur le Niger",
+        "Festival au Désert",
+        "Festival de Carthage"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Le Festival au Désert"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-qulture-268",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Hip-hop",
+      "explication": "Le Bronx est un arrondissement de New York où le hip-hop est né dans les années 1970.",
+      "origine": {
+        "source": "qulture",
+        "ref": "qulture-json:268",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Dans quelle ville américaine situe-t-on la naissance du hip-hop dans les années 1970 ?",
+      "choix": [
+        "Los Angeles",
+        "Chicago",
+        "Detroit",
+        "New York"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-qulture-629-vf",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Festivals",
+      "explication": "Le premier festival de cinéma de SXSW s’est tenu en 1994.",
+      "origine": {
+        "source": "qulture",
+        "ref": "qulture-json:629",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "affirmation": "SXSW a lancé son festival de cinéma en 1994.",
+      "solution": true
+    },
+    {
+      "id": "qp-qulture-212-vf",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Rock des années 1960",
+      "explication": "Les Beatles ont sorti cet album en 1967, à la fin des années 1960.",
+      "origine": {
+        "source": "qulture",
+        "ref": "qulture-json:212",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "affirmation": "Les Beatles ont sorti Sgt. Pepper’s Lonely Hearts Club Band dans les années 1970.",
+      "solution": false
+    },
+    {
+      "id": "qp-qulture-629",
+      "type": "qcm",
+      "theme": "musique",
+      "sousTheme": "Festivals",
+      "niveau": 3,
+      "question": "Quel festival a débuté à Austin en 1987 autour de la musique ?",
+      "choix": [
+        "Coachella",
+        "Tomorrowland",
+        "SXSW (South by Southwest)",
+        "Ultra Music Festival"
+      ],
+      "solution": 2,
+      "explication": "SXSW a commencé à Austin avec une programmation musicale, avant de s’étendre à d’autres disciplines.",
+      "origine": {
+        "source": "qulture",
+        "ref": "qulture-json:629",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "oralOk": true,
+      "variantes": [
+        "SXSW",
+        "South by Southwest"
+      ],
+      "typeReponse": "autre"
+    }
+  ]
+}

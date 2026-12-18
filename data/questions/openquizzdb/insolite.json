@@ -1,0 +1,2422 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "openquizzdb-insolite",
+    "nom": "insolite",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC-BY-SA-4.0",
+    "attribution": "OpenQuizzDB (Catherine De Smeytere; Corentin Declercq; Philippe Bresoux), questions adaptées pour Quiz Party. OpenQuizzDB, Philippe Bresoux. Texte adapté. https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://www.openquizzdb.org/",
+    "importeLe": "2026-12-14"
+  },
+  "questions": [
+    {
+      "id": "qp-oq-634-1",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Légendes modernes",
+      "explication": "Les archives américaines relient les débris retrouvés près de Roswell à un ballon d’un projet alors classifié.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-634:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Près de quelle ville du Nouveau-Mexique des débris ont-ils été associés à un prétendu OVNI ?",
+      "choix": [
+        "Roswell",
+        "Las Cruces",
+        "Albuquerque",
+        "Santa Fe"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oq-634-3",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Légendes modernes",
+      "explication": "Nessie est le surnom de la créature légendaire associée au Loch Ness, en Écosse.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-634:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quel est le surnom du monstre légendaire du Loch Ness ?",
+      "choix": [
+        "Locky",
+        "Nessie",
+        "Lucie",
+        "Jessie"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oq-634-4",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Légendes modernes",
+      "explication": "Le vol 19 a disparu en décembre 1945 dans une zone associée au triangle des Bermudes.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-634:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "À quelle zone est associée la disparition du vol d’entraînement 19 en 1945 ?",
+      "choix": [
+        "Triangle du Michigan",
+        "Triangle de la Burle",
+        "Triangle des Bermudes",
+        "Triangle du Dragon"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oq-501-4",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Folklore",
+      "explication": "Dans le folklore des vampires, on prête à l’ail le pouvoir de repousser ces créatures.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-501:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quelle plante est censée repousser les vampires dans le folklore populaire ?",
+      "choix": [
+        "Estragon",
+        "Origan",
+        "Romarin",
+        "Ail"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oq-501-1-vf",
+      "type": "vf",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Superstitions",
+      "explication": "Un témoignage de folklore conservé à la Bibliothèque du Congrès rapporte cette superstition.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-501:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "affirmation": "Une superstition veut qu’ouvrir un parapluie à l’intérieur porte malheur.",
+      "solution": true
+    },
+    {
+      "id": "qp-oq-634-4-vf",
+      "type": "vf",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Légendes modernes",
+      "explication": "Le vol 19 comptait cinq avions d’entraînement, tous des bombardiers-torpilleurs Avenger.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-634:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "affirmation": "Le vol 19, disparu en décembre 1945, se composait de huit avions d’entraînement.",
+      "solution": false
+    },
+    {
+      "id": "qp-oq-634-1-vf",
+      "type": "vf",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Légendes modernes",
+      "explication": "L’incident de Roswell date de 1947.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-634:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "affirmation": "L’incident de Roswell remonte à 1957.",
+      "solution": false
+    },
+    {
+      "id": "qp-oq-412-4",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Curiosités culturelles",
+      "explication": "Jane Fonda a sorti sa première vidéo d’aérobic en 1982. Elle est devenue un succès du marché de la vidéo.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-412:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quelle actrice a popularisé l’aérobic à domicile avec sa vidéo Workout lancée en 1982 ?",
+      "choix": [
+        "Diane Keaton",
+        "Sally Field",
+        "Jane Fonda",
+        "Faye Dunaway"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Fonda"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oq-501-2",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Superstitions",
+      "explication": "La triskaïdékaphobie est la peur du nombre treize. Le mot vient de racines grecques.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-501:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "La triskaïdékaphobie désigne la peur de quel nombre ?",
+      "choix": [
+        "17",
+        "27",
+        "666",
+        "13"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Treize"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-122-3",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Traditions gourmandes",
+      "explication": "En France, la Chandeleur du 2 février est traditionnellement l’occasion de faire sauter des crêpes.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-122:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelles spécialités fait-on traditionnellement sauter à la Chandeleur ?",
+      "choix": [
+        "Des beignets",
+        "Des crêpes",
+        "Des gaufres",
+        "Des galettes des rois"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-122-5",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Superstitions",
+      "explication": "Le fer à cheval suspendu à l’entrée est un porte-bonheur dans la tradition populaire.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-122:5",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel objet en métal accroche-t-on parfois au-dessus d’une porte en guise de porte-bonheur ?",
+      "choix": [
+        "Une clé de voûte",
+        "Un marteau",
+        "Un fer à cheval",
+        "Une plaque de rue"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-122-15",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Costumes insolites",
+      "explication": "Le costume traditionnel d’Arlequin assemble des losanges de tissus de plusieurs couleurs.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-122:15",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel personnage de la commedia dell’arte se reconnaît à son costume multicolore à losanges ?",
+      "choix": [
+        "Pierrot",
+        "Pantalon",
+        "Arlequin",
+        "Scaramouche"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-122-1",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Traditions saisonnières",
+      "explication": "Le chrysanthème fleurit en automne et accompagne la tradition du fleurissement des tombes.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-122:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "En France, quelle fleur associe-t-on traditionnellement aux tombes à l’approche du 2 novembre ?",
+      "choix": [
+        "Le muguet",
+        "Le narcisse",
+        "Le chrysanthème",
+        "Le magnolia"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-122-17",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Fêtes locales",
+      "explication": "Menton organise la Fête du Citron, où les décors sont réalisés avec des agrumes.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-122:17",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel agrume donne son nom à une fête de Menton, connue pour ses sculptures et ses chars ?",
+      "choix": [
+        "L’orange",
+        "Le citron",
+        "La clémentine",
+        "Le pamplemousse"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-246-14",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Récits légendaires",
+      "explication": "L’Atlantide figure dans deux dialogues de Platon, le Timée et le Critias.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-246:14",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle île légendaire Platon décrit-il dans le Timée et le Critias ?",
+      "choix": [
+        "L’Atlantide",
+        "Avalon",
+        "Thulé",
+        "Lemuria"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-246-9",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Patrimoine et curiosités",
+      "explication": "Les matériaux émis par le Vésuve ont enseveli Pompéi et contribué à la préservation de ses vestiges.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-246:9",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel volcan a enseveli Pompéi lors de l’éruption de l’an 79 ?",
+      "choix": [
+        "L’Etna",
+        "Le Stromboli",
+        "Le Vésuve",
+        "Le Vulcano"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-277-2",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Traditions saisonnières",
+      "explication": "Halloween est célébrée le 31 octobre, à la veille de la Toussaint.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-277:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "De quelle fête chrétienne Halloween est-elle la veille dans le calendrier occidental ?",
+      "choix": [
+        "L’Assomption",
+        "L’Épiphanie",
+        "La Toussaint",
+        "La Pentecôte"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-294-2",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Traditions saisonnières",
+      "explication": "La Saint-Nicolas se fête le 6 décembre, date notamment célébrée en Alsace.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-294:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À quelle date fête-t-on traditionnellement la Saint-Nicolas dans le calendrier catholique ?",
+      "choix": [
+        "Le 1er novembre",
+        "Le 6 décembre",
+        "Le 11 novembre",
+        "Le 13 décembre"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-405-9",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Savoir-faire et coutumes",
+      "explication": "Le bonsaï reproduit l’apparence d’un arbre mature en maintenant sa croissance à petite échelle.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-405:9",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel art japonais consiste à cultiver des arbres miniatures dans des pots ?",
+      "choix": [
+        "L’ikebana",
+        "L’origami",
+        "Le kirigami",
+        "Le bonsaï"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-246-7",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Récits légendaires",
+      "explication": "Le terme fantôme désigne couramment l’apparition supposée d’un défunt.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-246:7",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Dans les récits surnaturels, quel mot désigne couramment l’apparition d’une personne morte ?",
+      "choix": [
+        "Un lutin",
+        "Un fantôme",
+        "Un automate",
+        "Un golem"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-33-21",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Traditions gourmandes",
+      "explication": "Le pitaya, aussi appelé pitahaya, est l’un des fruits communément appelés « fruits du dragon ».",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-33:21",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel fruit de cactus est également appelé « fruit du dragon » ?",
+      "choix": [
+        "Le ramboutan",
+        "Le pitaya",
+        "Le longane",
+        "Le mangoustan"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-122-20",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Savoir-faire et coutumes",
+      "explication": "Les bergers landais sur échasses ont donné naissance à une tradition folklorique régionale.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-122:20",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel équipement permettait à des bergers des Landes de se déplacer en hauteur ?",
+      "choix": [
+        "Des patins",
+        "Des skis",
+        "Des échasses",
+        "Des raquettes à neige"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-122-18",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Superstitions",
+      "explication": "Le lapin était considéré comme un animal de mauvais augure à bord de certains navires.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-122:18",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel animal des champs des marins évitaient-ils même de nommer à bord par superstition ?",
+      "choix": [
+        "Le mouton",
+        "Le canard",
+        "Le sanglier",
+        "Le lapin"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-122-19",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Folklore et vocabulaire",
+      "explication": "Le provençal farfadet signifie « lutin ». Le CNRTL le donne comme origine du mot français.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-122:19",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom de lutin du folklore français est emprunté au provençal, selon le CNRTL ?",
+      "choix": [
+        "Farfadet",
+        "Korrigan",
+        "Leprechaun",
+        "Gnome"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-246-22",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Curiosités naturelles",
+      "explication": "De fines plaques de glace poussées par le vent peuvent déplacer les pierres, qui laissent alors une trace.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-246:22",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Dans la vallée de la Mort, qu’ont de particulier les roches du Racetrack Playa ?",
+      "choix": [
+        "Elles laissent des traces en se déplaçant",
+        "Elles flottent sur l’eau",
+        "Elles sont phosphorescentes",
+        "Elles se dissolvent au soleil"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-277-10",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Traditions saisonnières",
+      "explication": "Le jeu appelé dookin’ for apples consiste à repêcher des pommes sans utiliser les mains.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-277:10",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Dans un jeu écossais d’Halloween, quels fruits essaie-t-on d’attraper avec la bouche dans une bassine d’eau ?",
+      "choix": [
+        "Des poires",
+        "Des prunes",
+        "Des pommes",
+        "Des abricots"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-277-12",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Récits légendaires",
+      "explication": "Le Musée national d’Irlande conserve une lanterne fabriquée à partir d’un navet sculpté.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-277:12",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Dans quel pays, selon son musée national, sculptait-on traditionnellement des navets pour Halloween ?",
+      "choix": [
+        "L’Espagne",
+        "L’Irlande",
+        "La Norvège",
+        "L’Italie"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-294-11",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Traditions saisonnières",
+      "explication": "La tradition d’Amsterdam fait arriver Sinterklaas depuis l’Espagne à bord d’un bateau à vapeur.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-294:11",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Dans le défilé d’Amsterdam, par quel moyen de transport Sinterklaas est-il censé arriver d’Espagne ?",
+      "choix": [
+        "Un train à vapeur",
+        "Un bateau à vapeur",
+        "Une diligence",
+        "Un traîneau"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-294-12",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Traditions saisonnières",
+      "explication": "La tradition lorraine rattache ce patronage à René II et à la bataille de Nancy de 1477.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-294:12",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "De quelle région historique française saint Nicolas est-il traditionnellement le patron ?",
+      "choix": [
+        "La Lorraine",
+        "L’Auvergne",
+        "La Savoie",
+        "La Bretagne"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-294-19",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Récits légendaires",
+      "explication": "En Autriche, Krampus est associé au cortège de saint Nicolas.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-294:19",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel personnage cornu accompagne saint Nicolas dans des traditions autrichiennes ?",
+      "choix": [
+        "Krampus",
+        "Till l’Espiègle",
+        "L’Homme de pain d’épices",
+        "Pinocchio"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-405-6",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Savoir-faire et coutumes",
+      "explication": "La grue est un animal associé à la longévité dans la tradition japonaise et un sujet classique d’origami.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-405:6",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel oiseau souvent plié en origami est associé à la longévité au Japon ?",
+      "choix": [
+        "La cigogne",
+        "Le héron",
+        "L’ibis",
+        "La grue"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-405-17",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Savoir-faire et coutumes",
+      "explication": "Le mot onsen désigne une source chaude et les bains aménagés autour d’elle.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-405:17",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Au Japon, à quel type de bain le mot onsen renvoie-t-il ?",
+      "choix": [
+        "Un bain de vapeur sèche",
+        "Un bain d’eau de mer",
+        "Un bain de sable à la plage",
+        "Un bain alimenté par une source chaude"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-405-20",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Récits légendaires",
+      "explication": "Les collections japonaises du Met présentent Raijin comme le dieu du tonnerre.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-405:20",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "De quel phénomène naturel Raijin est-il le dieu dans les représentations japonaises ?",
+      "choix": [
+        "La pluie",
+        "La neige",
+        "Le tonnerre",
+        "Le brouillard"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-122-26",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Patrimoine et curiosités",
+      "explication": "Petit Julien est l’un des surnoms du Manneken-Pis, une célèbre statue de Bruxelles.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-122:26",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel surnom formé d’un prénom la Ville de Bruxelles donne-t-elle au Manneken-Pis ?",
+      "choix": [
+        "Petit Jacques",
+        "Petit Auguste",
+        "Petit Henri",
+        "Petit Julien"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Julien"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-122-27",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Savoir-faire et coutumes",
+      "explication": "La Ville de Caudry cite la robe de Catherine Middleton parmi les réalisations utilisant son savoir-faire dentellier.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-122:27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle ville du Nord a fourni une partie de la dentelle de la robe portée par Catherine Middleton à son mariage en 2011 ?",
+      "choix": [
+        "Caudry",
+        "Roubaix",
+        "Cambrai",
+        "Valenciennes"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-122-30",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Costumes insolites",
+      "explication": "On attribue aux catherinettes un chapeau vert et jaune porté le jour de la Sainte-Catherine.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-122:30",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelles couleurs ornent traditionnellement le chapeau des catherinettes ?",
+      "choix": [
+        "Le rouge et le blanc",
+        "Le bleu et le rose",
+        "Le noir et le violet",
+        "Le vert et le jaune"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-246-23",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Curiosités scientifiques",
+      "explication": "L’astronome Jerry Ehman date le signal du 15 août 1977.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-246:23",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "En quelle année le radiotélescope Big Ear a-t-il capté le signal surnommé « Wow! » ?",
+      "choix": [
+        "1977",
+        "1967",
+        "1987",
+        "1997"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-246-24",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Patrimoine et curiosités",
+      "explication": "Le rongorongo est associé à des inscriptions sur des objets en bois de Rapa Nui.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-246:24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’écriture gravée sur des tablettes de bois de l’île de Pâques ?",
+      "choix": [
+        "Linéaire A",
+        "Ogams",
+        "Tifinagh",
+        "Rongorongo"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-246-26",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Patrimoine et curiosités",
+      "explication": "Le musée d’Héraklion identifie Luigi Pernier comme l’archéologue italien qui a trouvé le disque.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-246:26",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "De quelle nationalité était l’archéologue Luigi Pernier, qui a découvert le disque de Phaistos en 1908 ?",
+      "choix": [
+        "Grecque",
+        "Autrichienne",
+        "Italienne",
+        "Britannique"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-246-28",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Énigmes historiques",
+      "explication": "Le Mary Celeste a été découvert sans équipage en décembre 1872.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-246:28",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "En quelle année a-t-on retrouvé le voilier Mary Celeste abandonné dans l’Atlantique ?",
+      "choix": [
+        "1842",
+        "1892",
+        "1902",
+        "1872"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-oqh-246-16",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Énigmes historiques",
+      "explication": "La bibliothèque Beinecke conserve le manuscrit de Voynich et décrit ses illustrations de plantes.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-246:16",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel manuscrit à l’écriture non déchiffrée, conservé par l’université Yale, contient notamment des dessins de plantes ?",
+      "choix": [
+        "Le Livre de Kells",
+        "Le manuscrit de Voynich",
+        "Le Codex de Dresde",
+        "Les Très Riches Heures du duc de Berry"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-277-22",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Traditions gourmandes",
+      "explication": "Le barmbrack est un pain aux fruits que la tradition irlandaise associe à Halloween.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-277:22",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pain sucré aux fruits est associé à la fête d’Halloween en Irlande ?",
+      "choix": [
+        "Le panettone",
+        "Le stollen",
+        "Le bara brith",
+        "Le barmbrack"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-294-30",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Traditions saisonnières",
+      "explication": "En Pologne, Mikołajki est le nom d’une tradition de cadeaux du 6 décembre.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-294:30",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Dans quel pays la tradition de la Saint-Nicolas du 6 décembre porte-t-elle le nom de Mikołajki ?",
+      "choix": [
+        "La Tchéquie",
+        "La Pologne",
+        "La Croatie",
+        "La Slovénie"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-294-25",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Patrimoine et curiosités",
+      "explication": "Le Rijksmuseum attribue cette scène familiale de la Saint-Nicolas à Jan Steen.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-294:25",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Qui a peint La Fête de saint Nicolas conservée au Rijksmuseum d’Amsterdam ?",
+      "choix": [
+        "Jan Steen",
+        "Johannes Vermeer",
+        "Rembrandt",
+        "Pieter de Hooch"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Steen"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-294-27",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Traditions gourmandes",
+      "explication": "Le programme officiel de Romont annonce une distribution de biscômes, des pains d’épices.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-294:27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "À Romont, en Suisse, quels gâteaux sont distribués lors du cortège de la Saint-Nicolas ?",
+      "choix": [
+        "Des cannelés",
+        "Des navettes",
+        "Des biscômes",
+        "Des bugnes"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-294-20",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Patrimoine et curiosités",
+      "explication": "Le diocèse de Strasbourg décrit la relique comme une phalange transférée depuis Bari.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-294:20",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle relique de saint Nicolas la tradition rattache-t-elle à la basilique de Saint-Nicolas-de-Port ?",
+      "choix": [
+        "Une dent",
+        "Une côte",
+        "Une phalange",
+        "Une vertèbre"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-246-19",
+      "type": "vf",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Patrimoine et curiosités",
+      "explication": "Le site péruvien figure sur la Liste du patrimoine mondial depuis 1994.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-246:19",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Les lignes et géoglyphes de Nazca ont été inscrits au patrimoine mondial en 2004.",
+      "solution": false
+    },
+    {
+      "id": "qp-oqh-294-24",
+      "type": "vf",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Traditions saisonnières",
+      "explication": "Le Klausjagen de Küssnacht fait défiler des coiffes lumineuses appelées Iffelen.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-294:24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Le défilé suisse du Klausjagen de Küssnacht met en scène des coiffes éclairées de l’intérieur.",
+      "solution": true
+    },
+    {
+      "id": "qp-oqh-122-24",
+      "type": "vf",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Patrimoine et curiosités",
+      "explication": "Le fado a été inscrit au nom du Portugal, où il est associé notamment à Lisbonne.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-122:24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Le dossier du fado inscrit au patrimoine culturel immatériel de l’UNESCO a été présenté par l’Espagne.",
+      "solution": false
+    },
+    {
+      "id": "qp-oqh-277-21",
+      "type": "vf",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Traditions saisonnières",
+      "explication": "Samhain marquait la fin des récoltes et le commencement de la saison froide.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-277:21",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "En Irlande, la fête de Samhain marquait la fin de la saison des récoltes.",
+      "solution": true
+    },
+    {
+      "id": "qp-oqh-33-30",
+      "type": "vf",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Folklore et symboles",
+      "explication": "Le drapeau bhoutanais comporte un dragon, en référence au pays du Dragon.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-33:30",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Le drapeau du Bhoutan porte un dragon.",
+      "solution": true
+    },
+    {
+      "id": "qp-oqh-219-1",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Expressions françaises",
+      "explication": "L’entraîneur jetait sur le ring l’éponge qui servait à rafraîchir son boxeur pour arrêter le combat.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-219:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quel sport vient l’expression « jeter l’éponge », qui signifie abandonner ?",
+      "choix": [
+        "Le judo",
+        "La lutte",
+        "La boxe",
+        "Le catch"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Boxe"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-219-3",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Expressions françaises",
+      "explication": "Selon la Genèse, Mathusalem aurait vécu 969 ans.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-219:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quel livre vient l’expression « vieux comme Mathusalem » ?",
+      "choix": [
+        "L’Iliade",
+        "Les Fables de La Fontaine",
+        "Le Coran",
+        "La Bible"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Bible"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-219-4",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Expressions françaises",
+      "explication": "On dit par exemple d’un téléphone qu’il est « dernier cri ».",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-219:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle expression désigne l’objet le plus récent ou le plus à la mode ?",
+      "choix": [
+        "Nouveau son",
+        "Première onde",
+        "Haute voix",
+        "Dernier cri"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Dernier cri"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-219-8",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Expressions françaises",
+      "explication": "Venue du vocabulaire militaire, l’expression évoque une troupe qui se retire sans fanfare.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-219:8",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Comment part-on quand on s’en va « sans tambour ni trompette » ?",
+      "choix": [
+        "Discrètement",
+        "Sans argent",
+        "En courant",
+        "En pleurant"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-219-9",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Expressions françaises",
+      "explication": "On ménage les deux camps pour ne pas se compromettre.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-219:9",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Que fait-on quand on « nage entre deux eaux » ?",
+      "choix": [
+        "On se noie",
+        "On réussit tout",
+        "On change d’avis sans cesse",
+        "On évite de prendre parti"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-219-10",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Expressions françaises",
+      "explication": "« Midi » symbolise ici le milieu de la vie.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-219:10",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle expression désigne une envie de séduction qui saisit certaines personnes vers le milieu de leur vie ?",
+      "choix": [
+        "Le démon de midi",
+        "Le démon de minuit",
+        "La fièvre du samedi soir",
+        "Le coup de foudre"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-219-19",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Expressions françaises",
+      "explication": "« Avoir les foies » signifie avoir peur, « bourrer le mou » tromper par des paroles.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-219:19",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Laquelle de ces expressions signifie réprimander sévèrement ?",
+      "choix": [
+        "Avoir les foies",
+        "Bourrer le mou",
+        "Passer un savon",
+        "Fendre la bise"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Passer un savon"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-219-2",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Expressions françaises",
+      "explication": "Un cavalier puni perdait le droit de monter son cheval.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-219:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quel corps militaire viendrait l’expression « être mis à pied » ?",
+      "choix": [
+        "L’infanterie",
+        "L’artillerie",
+        "La cavalerie",
+        "La marine"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Cavalerie"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-219-5",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Expressions françaises",
+      "explication": "« Pou » vient de l’ancien français « pouil », le coq, qui a donné « poule » et « poulet ».",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-219:5",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel animal se cache en réalité dans l’expression « fier comme un pou » ?",
+      "choix": [
+        "Le paon",
+        "Le lion",
+        "Le cheval",
+        "Le coq"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Coq"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-219-12",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Expressions françaises",
+      "explication": "La sellette était le petit siège bas sur lequel on interrogeait l’accusé.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-219:12",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quelle position se trouvait l’accusé « sur la sellette » ?",
+      "choix": [
+        "Pendu",
+        "Debout",
+        "Couché",
+        "Assis"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Assis"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-219-13",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Expressions françaises",
+      "explication": "Un ourson insuffisamment léché serait resté informe.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-219:13",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Pourquoi dit-on d’une personne grossière qu’elle est un « ours mal léché » ?",
+      "choix": [
+        "Les ours détestent l’eau",
+        "On croyait que l’ourse façonnait ses petits en les léchant",
+        "Les oursons naissent sans fourrure",
+        "L’ours se lèche pour se calmer"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-219-16",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Expressions françaises",
+      "explication": "Les manches étaient alors amovibles et l’on en changeait selon les occasions.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-219:16",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quelle époque date l’expression « c’est une autre paire de manches » ?",
+      "choix": [
+        "Le Moyen Âge",
+        "La Renaissance",
+        "L’Antiquité",
+        "La Révolution"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Moyen Âge"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-219-23",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Expressions françaises",
+      "explication": "En mer, un grain est un coup de vent violent et soudain.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-219:23",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quel domaine vient l’expression « veiller au grain » ?",
+      "choix": [
+        "La marine",
+        "L’université",
+        "L’agriculture",
+        "La boulangerie"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Marine",
+        "Mer"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-219-26",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Expressions françaises",
+      "explication": "Lors du Yom Kippour, le grand prêtre chargeait symboliquement le bouc des fautes du peuple.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-219:26",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Chez quel peuple de l’Antiquité chassait-on un bouc chargé des péchés de tous, à l’origine du « bouc émissaire » ?",
+      "choix": [
+        "Les Celtes",
+        "Les Étrusques",
+        "Les Phéniciens",
+        "Les Hébreux"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Hébreux"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-219-21",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Expressions françaises",
+      "explication": "Ils promettaient de soigner sans douleur pour attirer le client.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-219:21",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Où exerçaient surtout les « arracheurs de dents », réputés menteurs ?",
+      "choix": [
+        "Dans les hôpitaux",
+        "Sur les foires et les places publiques",
+        "Dans les monastères",
+        "Dans les écoles"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-219-22",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Expressions françaises",
+      "explication": "Chacun lisait l’heure sur le cadran de sa maison, qui ne donnait pas toujours la même que celui du voisin.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-219:22",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel objet est à l’origine de l’expression « voir midi à sa porte » ?",
+      "choix": [
+        "Un sismographe",
+        "Un cadran solaire",
+        "Une girouette",
+        "Un calendrier"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Cadran solaire"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-219-24",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Expressions françaises",
+      "explication": "On frappait sur une tête coiffée d’un turban pour mesurer sa force.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-219:24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel lieu est née l’expression « tête de Turc » ?",
+      "choix": [
+        "Au théâtre",
+        "À la fête foraine",
+        "À l’opéra",
+        "Au cirque"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Foire"
+      ],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-219-25",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Expressions françaises",
+      "explication": "Suspectés d’hérésie, ils risquaient le bûcher.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-219:25",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "À qui la menace de « sentir le roussi » s’appliquait-elle à l’origine ?",
+      "choix": [
+        "Aux boulangers",
+        "Aux forgerons",
+        "Aux hérétiques",
+        "Aux soldats"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Hérétiques"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-219-27",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Expressions françaises",
+      "explication": "Les galeries étaient les espaces couverts d’où les spectateurs suivaient la partie.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-219:27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Autour de quel jeu « épatait-on la galerie » ?",
+      "choix": [
+        "Le polo",
+        "Le tir à la corde",
+        "Le croquet",
+        "Le jeu de paume"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Jeu de paume"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-1-6",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Marques et logos",
+      "explication": "La marque a été fondée en 1976 par Steve Jobs, Steve Wozniak et Ronald Wayne.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-1:6",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle marque d’informatique a pour logo une pomme croquée ?",
+      "choix": [
+        "Apple",
+        "IBM",
+        "Dell",
+        "Acer"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Apple"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-1-9",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Marques et logos",
+      "explication": "Il faut secouer la bouteille pour remettre la pulpe en suspension.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-1:9",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle boisson a longtemps utilisé le slogan « Secouez-moi, secouez-moi » ?",
+      "choix": [
+        "Orangina",
+        "Coca-Cola",
+        "Pepsi",
+        "Schweppes"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Orangina"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-1-13",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Marques et logos",
+      "explication": "Il s’agit du parfum N° 5, lancé en 1921.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-1:13",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle marque de parfum doit une partie de sa célébrité à Marilyn Monroe, qui disait dormir avec « quelques gouttes » seulement ?",
+      "choix": [
+        "Chanel",
+        "Lancôme",
+        "Gucci",
+        "Cacharel"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Chanel",
+        "Chanel n° 5"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-1-15",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Marques et logos",
+      "explication": "La vache Milka est violette depuis les années 1970.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-1:15",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle marque de chocolat est associée à la couleur mauve et à une vache ?",
+      "choix": [
+        "Côte d’Or",
+        "Lindt",
+        "Poulain",
+        "Milka"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Milka"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-1-17",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Marques et logos",
+      "explication": "La société a commencé par importer des coquillages d’Orient au XIXe siècle.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-1:17",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel emblème orne les stations-service Shell ?",
+      "choix": [
+        "Un coquillage jaune et rouge",
+        "Un soleil bleu",
+        "Un trèfle vert",
+        "Un lion rouge"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Coquillage",
+        "Coquille"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqp-175-2",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Marques et logos",
+      "explication": "Levi Strauss, émigré bavarois, fonde son entreprise à San Francisco en 1853.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-175:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle marque de jeans fabrique le célèbre modèle 501 ?",
+      "choix": [
+        "Lee Cooper",
+        "Lacoste",
+        "Wrangler",
+        "Levi’s"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Levis",
+        "Levi’s"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqp-505-2",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Marques et logos",
+      "explication": "La marque est née en Allemagne en 1969.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-505:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle boisson aux fruits est vendue dans une poche souple qu’on perce avec une paille ?",
+      "choix": [
+        "Tropicana",
+        "Oasis",
+        "Capri-Sun",
+        "Andros"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Capri-Sun"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqp-644-1",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Marques et logos",
+      "explication": "Infiniti dépend de Nissan, Acura de Honda et Genesis de Hyundai.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-644:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle est la marque de luxe du constructeur japonais Toyota ?",
+      "choix": [
+        "Lexus",
+        "Infiniti",
+        "Acura",
+        "Genesis"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Lexus"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqp-644-2",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Marques et logos",
+      "explication": "La statuette a été sculptée en 1911 par Charles Sykes.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-644:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle marque automobile a pour emblème la statuette « Spirit of Ecstasy » ?",
+      "choix": [
+        "Cadillac",
+        "Rolls-Royce",
+        "Bentley",
+        "Jaguar"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Rolls",
+        "Rolls-Royce"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqp-644-3",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Marques et logos",
+      "explication": "Kia est un constructeur sud-coréen, associé à Hyundai.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-644:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Lequel de ces constructeurs automobiles n’est pas japonais ?",
+      "choix": [
+        "Kia",
+        "Honda",
+        "Mitsubishi",
+        "Mazda"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Kia"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-1-11",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Marques et logos",
+      "explication": "La source se trouve dans le massif volcanique de la chaîne des Puys, en Auvergne.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-1:11",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle eau minérale a pour logo un volcan vert ?",
+      "choix": [
+        "Evian",
+        "Vittel",
+        "Thonon",
+        "Volvic"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Volvic"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-1-16",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Marques et logos",
+      "explication": "Le slogan date des années 1970 et accompagne les services après-vente de la marque.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-1:16",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle enseigne française propose son « contrat de confiance » ?",
+      "choix": [
+        "Boulanger",
+        "Fnac",
+        "Darty",
+        "Conforama"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Darty"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-1-23",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Marques et logos",
+      "explication": "Le nom vient de la Fédération nationale d’achats des cadres, fondée en 1954.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-1:23",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle enseigne se présente comme un « agitateur de curiosité » ?",
+      "choix": [
+        "La Fnac",
+        "Virgin",
+        "Cultura",
+        "Darty"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Fnac"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqp-644-4",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Marques et logos",
+      "explication": "Le « biscione » est l’emblème des Visconti, seigneurs de Milan.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-644:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Sur quel logo automobile un serpent avale-t-il un homme ?",
+      "choix": [
+        "Alfa Romeo",
+        "Chrysler",
+        "Chevrolet",
+        "Skoda"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Alfa",
+        "Alfa Romeo"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-1-25",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Marques et logos",
+      "explication": "D’abord vendus comme lingettes démaquillantes, ils sont proposés comme mouchoirs à partir de 1924.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-1:25",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle marque a lancé les premiers mouchoirs en papier jetables ?",
+      "choix": [
+        "Lotus",
+        "Okay",
+        "Tempo",
+        "Kleenex"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Kleenex"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-1-27",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Marques et logos",
+      "explication": "Le logo reprend La Grande Vague de Kanagawa, d’Hokusai, et une montagne évoquant le mont Fuji.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-1:27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle marque de surf s’est inspirée d’une estampe japonaise pour son logo ?",
+      "choix": [
+        "Quiksilver",
+        "Billabong",
+        "Oxbow",
+        "Rip Curl"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Quiksilver"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-1-28",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Marques et logos",
+      "explication": "Il gouverna la colonie qui deviendra New York, de 1647 à 1664.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-1:28",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel gouverneur néerlandais de La Nouvelle-Amsterdam a donné son nom à une marque de cigarettes ?",
+      "choix": [
+        "Peter Stuyvesant",
+        "Pieter de Graeff",
+        "Pieter Codde",
+        "Pieter de Hooch"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Stuyvesant"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqp-504-4",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Marques et logos",
+      "explication": "Dr Pepper est créé au Texas en 1885, Coca-Cola en 1886 et Pepsi en 1893.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-504:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Laquelle de ces boissons gazeuses américaines est la plus ancienne ?",
+      "choix": [
+        "Sprite",
+        "Pepsi",
+        "Coca-Cola",
+        "Dr Pepper"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Dr Pepper"
+      ],
+      "typeReponse": "autre"
+    }
+  ]
+}

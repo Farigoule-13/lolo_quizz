@@ -1,0 +1,43 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "qulture-films",
+    "nom": "films",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC-BY-4.0",
+    "attribution": "Qulture (Qulture / Martin Berbesson), questions adaptées pour Quiz Party. Qulture (2026), Qulture General Knowledge Question Dataset v1.0.0, https://doi.org/10.5281/zenodo.22108528. Texte adapté. https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.qulture-app.com/open-data/",
+    "importeLe": "2026-12-14"
+  },
+  "questions": [
+    {
+      "id": "qp-qulture-955",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Animation",
+      "explication": "Sorti en 1995, Toy Story est le premier long métrage d’animation par ordinateur.",
+      "origine": {
+        "source": "qulture",
+        "ref": "qulture-json:955",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quel long métrage Pixar a été le premier entièrement animé par ordinateur ?",
+      "choix": [
+        "1001 Pattes",
+        "Monstres et Cie",
+        "Toy Story",
+        "Le Monde de Nemo"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    }
+  ]
+}

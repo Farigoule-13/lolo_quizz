@@ -1,0 +1,138 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "qulture-sport",
+    "nom": "sport",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC-BY-4.0",
+    "attribution": "Qulture (Qulture / Martin Berbesson), questions adaptées pour Quiz Party. Qulture (2026), Qulture General Knowledge Question Dataset v1.0.0, https://doi.org/10.5281/zenodo.22108528. Texte adapté. https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.qulture-app.com/open-data/",
+    "importeLe": "2026-12-14"
+  },
+  "questions": [
+    {
+      "id": "qp-qulture-2437",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 3,
+      "sousTheme": "Athlétisme",
+      "explication": "Jan Železný a réalisé ce lancer à Iéna le 25 mai 1996.",
+      "origine": {
+        "source": "qulture",
+        "ref": "qulture-json:2437",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quel athlète a lancé le javelot à 98,48 m à Iéna en 1996 ?",
+      "choix": [
+        "Andreas Thorkildsen",
+        "Uwe Hohn",
+        "Jan Železný",
+        "Johannes Vetter"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Železný"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-qulture-2448",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 2,
+      "sousTheme": "Boxe",
+      "explication": "La World Boxing Association cite « Money » et « Pretty Boy » parmi les surnoms de Floyd Mayweather Jr.",
+      "origine": {
+        "source": "qulture",
+        "ref": "qulture-json:2448",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quel boxeur américain est surnommé « Money » ?",
+      "choix": [
+        "Floyd Mayweather Jr",
+        "Manny Pacquiao",
+        "Oscar De La Hoya",
+        "Canelo Alvarez"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Floyd Mayweather",
+        "Mayweather"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-qulture-2448-vf",
+      "type": "vf",
+      "theme": "sport",
+      "niveau": 3,
+      "sousTheme": "Boxe",
+      "explication": "Floyd Mayweather Jr. est né à Grand Rapids en 1977.",
+      "origine": {
+        "source": "qulture",
+        "ref": "qulture-json:2448",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "affirmation": "Le boxeur Floyd Mayweather Jr. est né à Grand Rapids, dans le Michigan.",
+      "solution": true
+    },
+    {
+      "id": "qp-qulture-2437-vf",
+      "type": "vf",
+      "theme": "sport",
+      "niveau": 1,
+      "sousTheme": "Athlétisme",
+      "explication": "Jan Železný a remporté ses trois titres olympiques au lancer du javelot.",
+      "origine": {
+        "source": "qulture",
+        "ref": "qulture-json:2437",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "affirmation": "Les trois titres olympiques de Jan Železný ont été remportés au lancer du disque.",
+      "solution": false
+    },
+    {
+      "id": "qp-qulture-2554",
+      "type": "qcm",
+      "theme": "sport",
+      "niveau": 1,
+      "sousTheme": "Rallye-raid",
+      "question": "Quel rallye-raid est parti de Paris pour rejoindre la capitale du Sénégal lors de sa première édition ?",
+      "choix": [
+        "Le Rallye de Monte-Carlo",
+        "Le Rallye Dakar",
+        "Le Rallye de Finlande",
+        "Le Rallye de Grande-Bretagne"
+      ],
+      "solution": 1,
+      "variantes": [
+        "Dakar",
+        "Le Paris-Dakar",
+        "Paris-Dakar"
+      ],
+      "oralOk": true,
+      "explication": "La première édition a quitté la place du Trocadéro en décembre 1978 pour rejoindre Dakar, au Sénégal.",
+      "origine": {
+        "source": "qulture",
+        "ref": "qulture-json:2554",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "tags": [],
+      "typeReponse": "autre"
+    }
+  ]
+}

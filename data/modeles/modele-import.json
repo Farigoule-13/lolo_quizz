@@ -1,0 +1,26 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "prive-nos-vacances",
+    "nom": "Nos vacances à Biarritz",
+    "langue": "fr",
+    "version": "1.0.0",
+    "prive": true
+  },
+  "questions": [
+    {
+      "id": "vacances-001",
+      "type": "qcm",
+      "theme": "nos-vacances",
+      "sousTheme": "Anecdotes",
+      "niveau": 1,
+      "question": "Qui a oublié son maillot de bain le premier jour ?",
+      "choix": ["Léa", "Malik", "Inès", "Tom"],
+      "solution": 3,
+      "explication": "Il s'est baigné en short de randonnée.",
+      "variantes": ["Thomas"],
+      "typeReponse": "personne"
+    }
+  ]
+}

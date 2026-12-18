@@ -1,0 +1,1867 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "openquizzdb-musique",
+    "nom": "musique",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC-BY-SA-4.0",
+    "attribution": "OpenQuizzDB (Philippe Bresoux), questions adaptées pour Quiz Party. OpenQuizzDB, Philippe Bresoux. Texte adapté. https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://www.openquizzdb.org/",
+    "importeLe": "2026-12-14"
+  },
+  "questions": [
+    {
+      "id": "qp-oq-571-2",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Rock des années 1980",
+      "explication": "Seventeen Seconds est sorti en 1980, entre Three Imaginary Boys et Faith.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-571:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quel est le deuxième album studio de The Cure ?",
+      "choix": [
+        "Pornography",
+        "The Top",
+        "Faith",
+        "Seventeen Seconds"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oq-571-1-vf",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Rock des années 1980",
+      "explication": "Pornography est sorti en 1982.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-571:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "affirmation": "L’album Pornography du groupe The Cure est sorti en 1985.",
+      "solution": false
+    },
+    {
+      "id": "qp-oq-77-1",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Chanson francophone",
+      "explication": "Après le séisme de 1988 en Arménie, Charles Aznavour a organisé une action de solidarité.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-77:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Pour quel pays Charles Aznavour s’est-il mobilisé après le séisme de 1988 ?",
+      "choix": [
+        "Lituanie",
+        "Ukraine",
+        "Arménie",
+        "Grèce"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-39-1",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "Lisa joue du saxophone baryton depuis les premières saisons.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-39:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quel instrument joue Lisa Simpson ?",
+      "choix": [
+        "Du saxophone",
+        "Du piano",
+        "De la trompette",
+        "De la flûte"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Saxophone"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-39-4",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "Elles sont accordées en sol, ré, la, mi.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-39:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Combien de cordes possède un violon ?",
+      "choix": [
+        "Cinq",
+        "Trois",
+        "Six",
+        "Quatre"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "4",
+        "Quatre"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-39-5",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "Sa caisse de résonance est tendue d’une peau, comme un tambour.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-39:5",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel instrument à cordes pincées et à caisse ronde est emblématique de la musique country et du bluegrass ?",
+      "choix": [
+        "Le sitar",
+        "La harpe",
+        "Le banjo",
+        "Le clavecin"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Banjo"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-39-10",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "L’instrument repose au sol grâce à une pique en métal.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-39:10",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quelle position joue-t-on du violoncelle ?",
+      "choix": [
+        "Debout",
+        "Couché",
+        "Assis",
+        "À genoux"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Assis"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-39-8",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "Il existe aussi des basses à cinq ou six cordes.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-39:8",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Combien de cordes compte le plus souvent une guitare basse ?",
+      "choix": [
+        "Quatre",
+        "Trois",
+        "Cinq",
+        "Six"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "4",
+        "Quatre"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-39-9",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "Ringo Starr était le batteur du groupe et Paul McCartney le bassiste.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-39:9",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quel instrument John Lennon jouait-il principalement au sein des Beatles ?",
+      "choix": [
+        "Du saxophone",
+        "Du violon",
+        "De la guitare",
+        "De la batterie"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Guitare"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-39-2",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "Ravi Shankar l’a fait connaître en Occident, notamment auprès des Beatles.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-39:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel instrument à cordes pincées, au long manche, est emblématique de la musique indienne ?",
+      "choix": [
+        "Le sitar",
+        "Le banjo",
+        "La cithare",
+        "Le théorbe"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Sitar"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-39-6",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "Le crin est frotté de colophane pour mieux accrocher la corde.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-39:6",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quoi est faite la mèche d’un archet de violon ?",
+      "choix": [
+        "De coton",
+        "De nylon tressé",
+        "De crin de cheval",
+        "De soie"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Crin",
+        "Crin de cheval"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-39-11",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "La clé de fa sert aux instruments graves, comme le violoncelle ou la contrebasse.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-39:11",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle clé utilise-t-on pour écrire une partition de violon ?",
+      "choix": [
+        "La clé de sol",
+        "La clé de fa",
+        "La clé d’ut",
+        "La clé de ré"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Sol"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-39-15",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "On le joue avec un médiator, ou plectre.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-39:15",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel instrument à cordes au long manche est emblématique de la musique grecque ?",
+      "choix": [
+        "Le bouzouki",
+        "Le banjo",
+        "Le koto",
+        "Le oud"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Bouzouki"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-39-16",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "La balalaïka compte généralement trois cordes.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-39:16",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle forme a la caisse de la balalaïka russe ?",
+      "choix": [
+        "Rectangulaire",
+        "Triangulaire",
+        "Carrée",
+        "Ronde"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Triangle",
+        "Triangulaire"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-39-17",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "Cette petite flûte joue une octave au-dessus de la flûte traversière.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-39:17",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel instrument est le plus aigu de l’orchestre symphonique ?",
+      "choix": [
+        "Le tuba",
+        "Le piccolo",
+        "Le hautbois",
+        "Le trombone"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Piccolo"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-39-19",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "La harpe est aussi l’emblème national de l’Irlande.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-39:19",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel instrument figure sur les étiquettes de la bière irlandaise Guinness ?",
+      "choix": [
+        "Une flûte",
+        "Une cornemuse",
+        "Un violon",
+        "Une harpe"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Harpe"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-39-20",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "En les combinant, le trompettiste obtient toutes les notes de la gamme chromatique.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-39:20",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Combien de pistons compte une trompette classique ?",
+      "choix": [
+        "Cinq",
+        "Quatre",
+        "Trois",
+        "Deux"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "3",
+        "Trois"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-39-3",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "Il en a composé 27 pour piano.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-39:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Pour quel instrument Mozart a-t-il écrit le plus de concertos ?",
+      "choix": [
+        "Le violon",
+        "Le piano",
+        "Le cor",
+        "La clarinette"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Piano"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-39-12",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "Il en jouait déjà avec Benny Goodman à la fin des années 1930.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-39:12",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel instrument le jazzman Lionel Hampton a-t-il popularisé ?",
+      "choix": [
+        "Le saxophone",
+        "Le vibraphone",
+        "Le banjo",
+        "Le xylophone"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Vibraphone"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-39-14",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "Eric Clapton et Jack Bruce complétaient le trio.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-39:14",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quel instrument Ginger Baker, membre du groupe Cream, était-il un virtuose ?",
+      "choix": [
+        "De la trompette",
+        "De la guitare",
+        "Du violon",
+        "De la batterie"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Batterie"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-39-21",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "Ses sept pédales permettent de jouer dans toutes les tonalités.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-39:21",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Combien de cordes compte une harpe de concert ?",
+      "choix": [
+        "47",
+        "67",
+        "37",
+        "57"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "47"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-39-22",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "Cette norme est adoptée au niveau international en 1939.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-39:22",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle est la fréquence du la de référence donné par le diapason ?",
+      "choix": [
+        "450 hertz",
+        "430 hertz",
+        "460 hertz",
+        "440 hertz"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "440"
+      ],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-oqh-39-23",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "Elle a été inventée vers 1820 par le violoniste Louis Spohr.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-39:23",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle pièce du violon le musicien bloque-t-il entre son menton et son épaule ?",
+      "choix": [
+        "Le chevalet",
+        "La volute",
+        "La mentonnière",
+        "Le cordier"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-39-24",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "On souffle dans la pointe percée, comme dans une trompe.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-39:24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel grand coquillage peut servir d’instrument à vent ?",
+      "choix": [
+        "La conque",
+        "La moule",
+        "L’huître",
+        "La coquille Saint-Jacques"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Conque"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-39-28",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "Il est au son aigu et perçant.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-39:28",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle petite flûte traversière accompagnait autrefois les tambours militaires ?",
+      "choix": [
+        "Le hautbois",
+        "Le basson",
+        "Le kaval",
+        "Le fifre"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Fifre"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-39-29",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "Sa tête est souvent recouverte de feutre.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-39:29",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Comment s’appelle la baguette à tête rembourrée qui sert à frapper la grosse caisse ou le gong ?",
+      "choix": [
+        "La tricoise",
+        "La mailloche",
+        "La batte",
+        "Le pilon"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Mailloche"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-39-30",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Instruments et pratiques",
+      "explication": "Le taiko est un tambour, le shakuhachi une flûte et le koto une cithare.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-39:30",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel luth japonais à trois cordes accompagne traditionnellement les geishas ?",
+      "choix": [
+        "Le taiko",
+        "Le shakuhachi",
+        "Le koto",
+        "Le shamisen"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Shamisen"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-159-2",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Variété française",
+      "explication": "La chanson, de 1971, évoque une communauté hippie.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-159:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quelle ville se trouve « la maison bleue » chantée par Maxime Le Forestier ?",
+      "choix": [
+        "San Francisco",
+        "Puerto Rico",
+        "Oslo",
+        "Mexico"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-159-5",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Variété française",
+      "explication": "La Java de Broadway date de 1977.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-159:5",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Où Michel Sardou danse-t-il la java dans l’une de ses chansons ?",
+      "choix": [
+        "À Broadway",
+        "À Rio",
+        "À Manille",
+        "À Venise"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-159-6",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Variété française",
+      "explication": "Le groupe réunit les familles Reyes et Baliardo.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-159:6",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel groupe de musiciens gitans d’Arles a connu le succès avec Bamboléo et Djobi Djoba ?",
+      "choix": [
+        "Las Ketchup",
+        "Les Gipsy Kings",
+        "Pata Negra",
+        "Alabina"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-159-10",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Variété française",
+      "explication": "Bécassine, c’est ma cousine sort en 1979.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-159:10",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quel personnage Chantal Goya chante-t-elle être la cousine ?",
+      "choix": [
+        "Bécassine",
+        "Joséphine",
+        "Amandine",
+        "Clémentine"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-159-8",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Variété française",
+      "explication": "La chanson de 1979 a lancé la carrière de la chanteuse belge.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-159:8",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel dessert l’abominable homme des neiges sert-il à Lio dans Banana Split ?",
+      "choix": [
+        "Une dame blanche",
+        "Un éclair",
+        "Un banana split",
+        "Une pêche Melba"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-159-4",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Variété française",
+      "explication": "Il reste célèbre pour son tube punk Ça plane pour moi, de 1977.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-159:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qui représente la Belgique à l’Eurovision 1987 avec Amour, amour ?",
+      "choix": [
+        "Jean-Claude Pascal",
+        "Marc Lavoine",
+        "Plastic Bertrand",
+        "Hugues Aufray"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqp-524-1",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Variété française",
+      "explication": "Étienne Daho est l’un des chefs de file de la pop française des années 1980.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-524:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel chanteur est « tombé pour la France » en 1985 ?",
+      "choix": [
+        "Francis Cabrel",
+        "Alain Bashung",
+        "Marc Lavoine",
+        "Étienne Daho"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Daho"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqp-524-2",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Variété française",
+      "explication": "« Je m’présente, je m’appelle Henri », commence la chanson de 1978.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-524:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel prénom porte le chanteur de la chanson Le Chanteur, de Daniel Balavoine ?",
+      "choix": [
+        "Charlie",
+        "Henri",
+        "Johnny",
+        "Eddy"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-159-11",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Variété française",
+      "explication": "La chanson se vend à plus d’un million d’exemplaires.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-159:11",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel duo chante Besoin de rien, envie de toi en 1984 ?",
+      "choix": [
+        "Peter et Sloane",
+        "Début de Soirée",
+        "Les Rita Mitsouko",
+        "Sheila et Ringo"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-159-13",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Variété française",
+      "explication": "La chanson sort en 1974.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-159:13",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quelle chanson Michel Delpech regarde-t-il passer les oies sauvages ?",
+      "choix": [
+        "Le Chasseur",
+        "Les Divorcés",
+        "Pour un flirt",
+        "Chez Laurette"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-159-14",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Variété française",
+      "explication": "Nathalie sort en 1964.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-159:14",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quelle ville la guide Nathalie fait-elle visiter la place Rouge à Gilbert Bécaud ?",
+      "choix": [
+        "Belgrade",
+        "Leningrad",
+        "Moscou",
+        "Varsovie"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-159-17",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Variété française",
+      "explication": "Les Neiges du Kilimandjaro ont été reprises dans de nombreuses langues.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-159:17",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel sommet Pascal Danel chante-t-il en 1966 ?",
+      "choix": [
+        "L’Everest",
+        "Le Kilimandjaro",
+        "L’Aconcagua",
+        "Le mont Blanc"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-159-18",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Variété française",
+      "explication": "Paulette, la reine des paupiettes sort en 1972.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-159:18",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quoi Paulette est-elle la reine, selon une chanson des Charlots ?",
+      "choix": [
+        "Des gaufrettes",
+        "Des courgettes",
+        "Des rillettes",
+        "Des paupiettes"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Paupiettes"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-159-20",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Variété française",
+      "explication": "Gold chante Capitaine abandonné et Images Les Démons de minuit.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-159:20",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quelle ville viennent les groupes Gold et Images ?",
+      "choix": [
+        "Grenoble",
+        "Reims",
+        "Bordeaux",
+        "Toulouse"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-159-22",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Variété française",
+      "explication": "Il la prend en main après son passage à Télé Dimanche, en 1965.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-159:22",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanteuse a été lancée par l’imprésario Johnny Stark ?",
+      "choix": [
+        "Annie Cordy",
+        "Nana Mouskouri",
+        "Sylvie Vartan",
+        "Mireille Mathieu"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-159-24",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Variété française",
+      "explication": "L’album de 1979 réunit notamment Henri Salvador, Julien Clerc et Françoise Hardy.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-159:24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qui a créé le conte musical pour enfants Émilie Jolie ?",
+      "choix": [
+        "Julien Clerc",
+        "Étienne Daho",
+        "Laurent Voulzy",
+        "Philippe Chatel"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Chatel"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-159-25",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Variété française",
+      "explication": "« Ils sont mieux qu’à la télé », ironise le refrain.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-159:25",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quelle chanson de 1975 Renaud dresse-t-il un portrait féroce de la France ?",
+      "choix": [
+        "Hexagone",
+        "Déserteur",
+        "Miss Maggie",
+        "Mistral gagnant"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-159-26",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Variété française",
+      "explication": "Le clip reprend l’univers du Voyage dans la Lune.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-159:26",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "À quel pionnier du cinéma le clip de Juste une illusion, de Jean-Louis Aubert, rend-il hommage ?",
+      "choix": [
+        "Louis Lumière",
+        "Georges Méliès",
+        "Charlie Chaplin",
+        "Abel Gance"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Méliès"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-159-21",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Variété française",
+      "explication": "Le tube sort en 1985.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-159:21",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qu’est-ce que Macumba, dans la chanson de Jean-Pierre Mader ?",
+      "choix": [
+        "Un cabaret",
+        "Un village",
+        "Une danseuse",
+        "Un bateau"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-38-1",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Tubes des années 1980",
+      "explication": "Le groupe signe notamment Boys Don’t Cry et Lullaby.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-38:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel groupe britannique mène Robert Smith, célèbre pour sa coiffure ébouriffée ?",
+      "choix": [
+        "The Cure",
+        "Cocteau Twins",
+        "Indochine",
+        "Alphaville"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Cure"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-38-5",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Tubes des années 1980",
+      "explication": "Le groupe triomphe en 1983 avec Karma Chameleon.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-38:5",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel groupe a formé Boy George ?",
+      "choix": [
+        "Culture Club",
+        "Bronski Beat",
+        "Erasure",
+        "Kajagoogoo"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-38-7",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Tubes des années 1980",
+      "explication": "C’est le maxi 45 tours le plus vendu de l’histoire au Royaume-Uni.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-38:7",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel est le plus grand succès de New Order, sorti en 1983 ?",
+      "choix": [
+        "Blue Monday",
+        "Ultraviolence",
+        "Paradise",
+        "Sunrise"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-38-8",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Tubes des années 1980",
+      "explication": "Le groupe de Basildon a ensuite enchaîné les tubes, dont Enjoy the Silence.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-38:8",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel groupe signe People Are People en 1984 ?",
+      "choix": [
+        "Depeche Mode",
+        "U2",
+        "Bauhaus",
+        "The Chameleons"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-136-1",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Tubes des années 1980",
+      "explication": "Le trio est formé de trois frères d’origine espagnole.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-136:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel est le grand tube du groupe Bandolero, sorti en 1983 ?",
+      "choix": [
+        "Yakadansé",
+        "Paris Latino",
+        "Nuit de folie",
+        "Tchiki Boum"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-38-2",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Tubes des années 1980",
+      "explication": "Le titre est numéro un au Royaume-Uni et aux États-Unis.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-38:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel groupe chante Don’t You Want Me en 1981 ?",
+      "choix": [
+        "Spandau Ballet",
+        "The Human League",
+        "INXS",
+        "Kajagoogoo"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Human League"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-38-3",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Tubes des années 1980",
+      "explication": "OMD signifie Orchestral Manoeuvres in the Dark.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-38:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel groupe britannique signe les tubes Electricity et Enola Gay ?",
+      "choix": [
+        "Yazoo",
+        "OMD",
+        "Joy Division",
+        "Fox the Fox"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-38-11",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Tubes des années 1980",
+      "explication": "Le groupe signe en 1985 la chanson du James Bond Dangereusement vôtre.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-38:11",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel groupe mène le chanteur Simon Le Bon ?",
+      "choix": [
+        "Duran Duran",
+        "Talk Talk",
+        "Tears for Fears",
+        "Wham!"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-38-17",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Tubes des années 1980",
+      "explication": "Le nom du groupe fait référence au film de Jean-Luc Godard.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-38:17",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quel pays vient le groupe Alphaville, auteur de Forever Young ?",
+      "choix": [
+        "L’Angleterre",
+        "L’Allemagne",
+        "La Suisse",
+        "Le Danemark"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Allemagne"
+      ],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-136-2",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Tubes des années 1980",
+      "explication": "Nuit de folie se vend à plus d’un million d’exemplaires en 1988.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-136:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel était le métier des deux membres de Début de Soirée avant leur succès ?",
+      "choix": [
+        "Plombiers",
+        "Avocats",
+        "Disc-jockeys",
+        "Comptables"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "DJ",
+        "Disc-jockeys"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-136-12",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Tubes des années 1980",
+      "explication": "Le duo est formé par Muriel Moreno et Daniel Chenevez.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-136:12",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel est le premier single du groupe Niagara, en 1985 ?",
+      "choix": [
+        "Le Minotaure",
+        "J’ai vu",
+        "Tchiki Boum",
+        "Pendant que les champs brûlent"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-136-18",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Tubes des années 1980",
+      "explication": "La chanson accompagne de nombreux étés depuis sa sortie.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-136:18",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel groupe chante Vacances j’oublie tout, en 1982 ?",
+      "choix": [
+        "Élégance",
+        "Partenaire Particulier",
+        "Images",
+        "Luna Parker"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-38-21",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Tubes des années 1980",
+      "explication": "Après sa mort, en 1980, les autres membres fondent New Order.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-38:21",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel groupe chantait Ian Curtis ?",
+      "choix": [
+        "The Pretenders",
+        "Killing Joke",
+        "The Smiths",
+        "Joy Division"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Curtis"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-38-22",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Tubes des années 1980",
+      "explication": "Daniel Darc en est le chanteur.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-38:22",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel groupe français interprète Cherchez le garçon, en 1980 ?",
+      "choix": [
+        "Bijou",
+        "Taxi Girl",
+        "Les Avions",
+        "Les Infidèles"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-38-23",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Tubes des années 1980",
+      "explication": "Le groupe signe True en 1983.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-38:23",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel groupe tire son nom d’un graffiti aperçu à Berlin ?",
+      "choix": [
+        "Talk Talk",
+        "Bronski Beat",
+        "Spandau Ballet",
+        "Duran Duran"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-136-25",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Tubes des années 1980",
+      "explication": "La chanson est souvent citée parmi les tubes de l’été des années 1980.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-136:25",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel est le grand succès du groupe Raft, en 1987 ?",
+      "choix": [
+        "Paris Latino",
+        "Nuit sauvage",
+        "Yakadansé",
+        "Antisocial"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    }
+  ]
+}

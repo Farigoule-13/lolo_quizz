@@ -1,0 +1,65 @@
+/* Quiz Party — jetons du design system « Plateau de nuit » (voir docs/DESIGN_SYSTEM.md) */
+@font-face { font-family: 'Unbounded'; font-weight: 700; font-display: swap; src: url('../assets/fonts/unbounded-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Unbounded'; font-weight: 900; font-display: swap; src: url('../assets/fonts/unbounded-latin-900-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Atkinson'; font-weight: 400; font-display: swap; src: url('../assets/fonts/atkinson-hyperlegible-next-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Atkinson'; font-weight: 700; font-display: swap; src: url('../assets/fonts/atkinson-hyperlegible-next-latin-700-normal.woff2') format('woff2'); }
+
+:root {
+  --bg: #120E24;
+  --surface-1: #1E1840;
+  --surface-2: #2A2258;
+  --line: #3D3478;
+  --text: #F6F3FF;
+  --text-muted: #BDB6E0;
+  --spot: #FFC93C;
+  --on-spot: #1A1300;
+  --ok: #35D07F;
+  --ko: #FF6B81;
+  --pass: #A9A3CC;
+  --spot-text: #FFC93C;   /* projecteur utilisé comme couleur de texte (liens, avertissements) */
+  --bg-glow: #2b2160;
+  --overlay: rgba(10, 8, 22, .92);
+  --emblem-stroke: transparent;
+
+  --font-display: 'Unbounded', system-ui, sans-serif;
+  --font-text: 'Atkinson', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  --fs-question: clamp(1.375rem, 1.1rem + 1.4vw, 1.875rem); /* 22 → 30 px */
+  --fs-choice: clamp(1.125rem, 1rem + 0.6vw, 1.375rem);
+  --fs-body: clamp(1rem, 0.95rem + 0.3vw, 1.125rem);
+  --fs-title: clamp(1.5rem, 1.1rem + 2vw, 2.5rem);
+  --fs-giant: clamp(3rem, 2rem + 6vw, 6rem);
+
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px; --sp-6: 32px; --sp-7: 48px;
+  --r-btn: 12px; --r-card: 20px; --r-pill: 999px;
+  --tap: 48px;
+  --halo-spot: 0 0 0 2px var(--spot), 0 0 24px rgba(255, 201, 60, .35);
+
+  --t-screen: 280ms;
+  --t-reveal: 600ms;
+  color-scheme: dark;
+}
+
+/* Thème clair « Plateau de jour » (v0.9.0) : activé par Réglages → Apparence, ou par le réglage du téléphone (Auto). */
+html[data-theme="light"] {
+  --bg: #F5F2FC;
+  --surface-1: #FFFFFF;
+  --surface-2: #ECE7FA;
+  --line: #B9AEE0;
+  --text: #17112F;
+  --text-muted: #4E4672;
+  --spot: #FFC93C;
+  --on-spot: #1A1300;
+  --spot-text: #7A4E00;
+  --ok: #11743F;
+  --ko: #B3172F;
+  --pass: #5E5785;
+  --bg-glow: #E4DCFF;
+  --overlay: rgba(245, 242, 252, .95);
+  --emblem-stroke: #17112F;
+  --halo-spot: 0 0 0 2px #B98500, 0 0 18px rgba(255, 201, 60, .55);
+  color-scheme: light;
+}
+
+.reduce-motion { --t-screen: 1ms; --t-reveal: 1ms; }
+@media (prefers-reduced-motion: reduce) { :root { --t-screen: 1ms; --t-reveal: 1ms; } }

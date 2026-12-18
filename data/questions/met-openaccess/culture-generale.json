@@ -1,0 +1,6133 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "met-openaccess-culture-generale",
+    "nom": "culture-generale",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC0-1.0",
+    "attribution": "The Metropolitan Museum of Art (The Metropolitan Museum of Art), questions adaptées pour Quiz Party. The Metropolitan Museum of Art, Open Access. Métadonnées CC0. https://metmuseum.github.io/",
+    "sourceUrl": "https://metmuseum.github.io/",
+    "importeLe": "2026-12-14"
+  },
+  "questions": [
+    {
+      "id": "qp-met-art-36131",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1981.4.1a–o à Gong Xian.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-36131",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Landscapes with poems », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Gong Xian",
+        "Ni Zan",
+        "Qian Xuan",
+        "Emperor Huizong"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Xian"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-39664",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 53.7.1, .2 à Ogata Kōrin.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-39664",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Irises at Yatsuhashi (Eight Bridges) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Sesson Shūkei",
+        "Ogata Kōrin",
+        "Gong Xian",
+        "François Boucher"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Kōrin"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-39668",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1981.276 à Guo Xi.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-39668",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Old Trees, Level Distance », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Emperor Huizong",
+        "Guo Xi",
+        "Qian Xuan",
+        "Ni Zan"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-39901",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1977.78 à Han Gan.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-39901",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Night-Shining White », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Guo Xi",
+        "Emperor Huizong",
+        "Qian Xuan",
+        "Han Gan"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Gan"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-39936",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1981.278 à Emperor Huizong.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-39936",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Finches and bamboo », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Guo Xi",
+        "Qian Xuan",
+        "Ni Zan",
+        "Emperor Huizong"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Huizong"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-40081",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1973.120.6 à Qian Xuan.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-40081",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Wang Xizhi watching geese », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Ni Zan",
+        "Emperor Huizong",
+        "Qian Xuan",
+        "Guo Xi"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Xuan"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-44918",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 26.117 à Ogata Kōrin.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-44918",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Rough Waves », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Sesson Shūkei",
+        "Gong Xian",
+        "Ogata Kōrin",
+        "Jacob van Ruisdael"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Kōrin"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-45636",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1973.120.8 à Ni Zan.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-45636",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Woods and Valleys of Mount Yu », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Qian Xuan",
+        "Emperor Huizong",
+        "Ni Zan",
+        "Guo Xi"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Zan"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-53176",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2015.300.252a, b à Kaikei.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-53176",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Fudō Myōō, the Immovable Wisdom King (Achala Vidyaraja) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Intan",
+        "Kaikei",
+        "Andrea della Robbia",
+        "Diego de Pesquera"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-76084",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2023.640a–c à Intan.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-76084",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Bodhisattva Jizō », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Kaikei",
+        "Andrea della Robbia",
+        "Intan",
+        "Diego de Pesquera"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-192727",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 14.40.687 à Clodion (Claude Michel).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-192727",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Intoxication of Wine », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jean Antoine Houdon",
+        "Augustin Pajou",
+        "Clodion (Claude Michel)",
+        "Jean-Baptiste Carpeaux"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Clodion"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-199410",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 44.21a, b à Clodion (Claude Michel).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-199410",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Model for a Proposed Monument to Commemorate the Invention of the Balloon », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jean Antoine Houdon",
+        "Clodion (Claude Michel)",
+        "Augustin Pajou",
+        "Jean-Baptiste Carpeaux"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Clodion"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-199674",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 45.128.5 à Diego de Pesquera.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-199674",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Holy Family with Saints Anne and Joachim », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Andrea della Robbia",
+        "Giovanni Battista Foggini",
+        "Diego de Pesquera",
+        "Jean-Louis Lemoyne"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Pesquera"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-200668",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 50.145.66 à Jean Antoine Houdon.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-200668",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Sabine Houdon (1787–1836) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jean Antoine Houdon",
+        "Augustin Pajou",
+        "Clodion (Claude Michel)",
+        "Jean-Baptiste Carpeaux"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Houdon"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-201895",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 56.105 à Augustin Pajou.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-201895",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Madame de Wailly, née Adélaïde-Flore Belleville (1765–1838) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Augustin Pajou",
+        "Jean Antoine Houdon",
+        "Clodion (Claude Michel)",
+        "Jean-Baptiste Carpeaux"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Pajou"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-204804",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 67.197 à Jean-Louis Lemoyne.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-204804",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « La Crainte des Traits de l'Amour », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Clodion (Claude Michel)",
+        "Jean Antoine Houdon",
+        "Augustin Pajou",
+        "Jean-Louis Lemoyne"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Lemoyne"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-204812",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 67.250 à Jean-Baptiste Carpeaux.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-204812",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Ugolino and His Sons », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Augustin Pajou",
+        "Jean-Baptiste Carpeaux",
+        "Jean Antoine Houdon",
+        "Clodion (Claude Michel)"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Carpeaux"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-205116",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 69.113 à Andrea della Robbia.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-205116",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Madonna and Child (The Lehman Madonna) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Giovanni Battista Foggini",
+        "Umberto Boccioni",
+        "Andrea della Robbia",
+        "Diego de Pesquera"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Della Robbia"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-208149",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1993.332.2 à Giovanni Battista Foggini.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-208149",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Ferdinando de' Medici, Grand Prince of Tuscany », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Andrea della Robbia",
+        "Umberto Boccioni",
+        "Jean-Louis Lemoyne",
+        "Giovanni Battista Foggini"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Foggini"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-261941",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1976.646 à Gustave Le Gray.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-261941",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « [The Great Wave, Sète] », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Charles Nègre",
+        "Franck-François-Genès Chauvassaignes",
+        "Gustave Le Gray",
+        "Nadar"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Gray"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-262612",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1979.622 à Carleton E. Watkins.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-262612",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « View on the Columbia, Cascades », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "John Beasley Greene",
+        "Thomas Eakins",
+        "John Adams Whipple",
+        "Carleton E. Watkins"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Watkins"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-264711",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1986.1054.19 à Timothy H. O'Sullivan.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-264711",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Black Cañon, From Camp 8, Looking Above », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Carleton E. Watkins",
+        "Julia Margaret Cameron",
+        "Timothy H. O'Sullivan",
+        "Eugène Cuvelier"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "O'Sullivan"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-265556",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1987.1100.482 à Walker Evans.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-265556",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Penny Picture Display, Savannah », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Thomas Eakins",
+        "Walker Evans",
+        "Carleton E. Watkins",
+        "John Beasley Greene"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Evans"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-265726",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1987.1161 à Adolphe Braun.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-265726",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « [Flower Study, Rose of Sharon] », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Henri-Jean-Louis Le Secq",
+        "Edmond Bacot",
+        "Adolphe Braun",
+        "Julien Vallou de Villeneuve"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Braun"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-265904",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1988.1031 à Eugène Cuvelier.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-265904",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « [Fontainebleau Forest] », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Onésipe Aguado de las Marismas",
+        "Charles Nègre",
+        "Gustave Le Gray",
+        "Eugène Cuvelier"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Cuvelier"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-266121",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1989.1063 à John Beasley Greene.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-266121",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Medinet-Habu », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "John Beasley Greene",
+        "John Adams Whipple",
+        "Carleton E. Watkins",
+        "Thomas Eakins"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Greene"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-266133",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1989.1083 à Carleton E. Watkins.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-266133",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Town on the Hill, New Almaden », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Carleton E. Watkins",
+        "John Beasley Greene",
+        "John Adams Whipple",
+        "Thomas Eakins"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Watkins"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-266284",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1990.1130 à Henri-Jean-Louis Le Secq.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-266284",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « [Large Figures on the North Porch, Chartres Cathedral] », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Adolphe Braun",
+        "Henri-Jean-Louis Le Secq",
+        "Edmond Bacot",
+        "Julien Vallou de Villeneuve"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Secq"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-266332",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1991.1044 à Louis-Rémy Robert.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-266332",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Alfred Thompson Gobert », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Gustave Le Gray",
+        "V. Dijon",
+        "Félix-Jacques-Antoine Moulin",
+        "Louis-Rémy Robert"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Robert"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-266480",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1991.1198 à Nadar.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-266480",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Eugène Pelletan », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Franck-François-Genès Chauvassaignes",
+        "Gustave Le Gray",
+        "Nadar",
+        "Adolphe Braun"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-266644",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1992.5000 à Edouard Baldus.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-266644",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « [Entrance to the Port of Boulogne] », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Edouard Baldus",
+        "Nadar",
+        "John Beasley Greene",
+        "Roger Fenton"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Baldus"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-266982",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1993.69.3 à Julien Vallou de Villeneuve.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-266982",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « [Female Nude, Reclining, in Profile] », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Adolphe Braun",
+        "Julien Vallou de Villeneuve",
+        "Henri-Jean-Louis Le Secq",
+        "V. Dijon"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-266983",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1993.70 à V. Dijon.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-266983",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « [Farmyard Scene] », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Louis-Rémy Robert",
+        "V. Dijon",
+        "Julien Vallou de Villeneuve",
+        "Gustave Le Gray"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Dijon"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-267019",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1994.182 à David Johnson.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-267019",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « American Barque \"Jane Tudor,\" Conway Bay », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Roger Fenton",
+        "David Johnson",
+        "William Henry Fox Talbot",
+        "Adolphe Braun"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Johnson"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-267426",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1996.99.2 à Julia Margaret Cameron.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-267426",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Julia Jackson », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Carleton E. Watkins",
+        "Timothy H. O'Sullivan",
+        "Eugène Cuvelier",
+        "Julia Margaret Cameron"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Cameron"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-271890",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 43.87.23 à Thomas Eakins.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-271890",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « [Thomas Eakins and John Laurie Wallace on a Beach] », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Thomas Eakins",
+        "Carleton E. Watkins",
+        "John Beasley Greene",
+        "John Adams Whipple"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Eakins"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-271963",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1996.363.2 à Louis-Rémy Robert.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-271963",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Romesnil », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Louis-Rémy Robert",
+        "V. Dijon",
+        "Julien Vallou de Villeneuve",
+        "Gustave Le Gray"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Robert"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-282040",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1997.382.35 à Roger Fenton.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-282040",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « [Landscape with Clouds] », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "David Johnson",
+        "William Henry Fox Talbot",
+        "Franck-François-Genès Chauvassaignes",
+        "Roger Fenton"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Fenton"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-282043",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1997.382.38 à Julia Margaret Cameron.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-282043",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Zoe, Maid of Athens », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Carleton E. Watkins",
+        "Timothy H. O'Sullivan",
+        "Eugène Cuvelier",
+        "Julia Margaret Cameron"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Cameron"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-282046",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1997.382.41 à John Adams Whipple.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-282046",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « [Cornelius Conway Felton with His Hat and Coat] », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "John Adams Whipple",
+        "John Beasley Greene",
+        "Carleton E. Watkins",
+        "Thomas Eakins"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Whipple"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-282051",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1997.382.46 à Félix-Jacques-Antoine Moulin.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-282051",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « [Two Standing Female Nudes] », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Louis-Rémy Robert",
+        "Félix-Jacques-Antoine Moulin",
+        "Gustave Le Gray",
+        "V. Dijon"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Moulin"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-282163",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1995.96.10 à Edmond Bacot.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-282163",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Saint-Maclou, Rouen », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Adolphe Braun",
+        "Edmond Bacot",
+        "Henri-Jean-Louis Le Secq",
+        "Julien Vallou de Villeneuve"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Bacot"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-282234",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1998.132 à Charles Nègre.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-282234",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Refectory of the Imperial Asylum at Vincennes », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Gustave Le Gray",
+        "Charles Nègre",
+        "Eugène Cuvelier",
+        "Franck-François-Genès Chauvassaignes"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Nègre"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-282602",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1998.338 à Franck-François-Genès Chauvassaignes.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-282602",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « [Female Nude in Studio] », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Gustave Le Gray",
+        "Franck-François-Genès Chauvassaignes",
+        "Nadar",
+        "Charles Nègre"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Chauvassaignes"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-282756",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 36.37 (25) à William Henry Fox Talbot.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-282756",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Wrack », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "William Henry Fox Talbot",
+        "David Johnson",
+        "Roger Fenton",
+        "Félix-Jacques-Antoine Moulin"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Talbot"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-283099",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2005.100.27 à Julia Margaret Cameron.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-283099",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Philip Stanhope Worsley », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Carleton E. Watkins",
+        "Timothy H. O'Sullivan",
+        "Julia Margaret Cameron",
+        "Eugène Cuvelier"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Cameron"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-283121",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2005.100.1 à Onésipe Aguado de las Marismas.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-283121",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « [Woman Seen from the Back] », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Eugène Cuvelier",
+        "Charles Nègre",
+        "Onésipe Aguado de las Marismas",
+        "Gustave Le Gray"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-283222",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2005.100.109 à Carleton E. Watkins.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-283222",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Cape Horn near Celilo », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Carleton E. Watkins",
+        "John Beasley Greene",
+        "Thomas Eakins",
+        "John Adams Whipple"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Watkins"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-283626",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2000.13 à Gustave Le Gray.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-283626",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « [Oak Tree and Rocks, Forest of Fontainebleau] », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Louis-Rémy Robert",
+        "V. Dijon",
+        "Félix-Jacques-Antoine Moulin",
+        "Gustave Le Gray"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Gray"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-334002",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 35.42 à Goya (Francisco de Goya y Lucientes).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-334002",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Seated Giant », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Goya (Francisco de Goya y Lucientes)",
+        "James McNeill Whistler",
+        "Rembrandt (Rembrandt van Rijn)",
+        "Hercules Segers"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Goya"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-334816",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 61.257 à Albrecht Dürer.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-334816",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Music-Making Angels », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Hans Baldung (called Hans Baldung Grien)",
+        "Martin Schongauer",
+        "Franz Cleyn",
+        "Albrecht Dürer"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Dürer"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-335663",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 62.126 à Giovanni Benedetto Castiglione (Il Grechetto).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-335663",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Youth Playing a Pipe for a Satyr », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Giovanni Benedetto Castiglione (Il Grechetto)",
+        "Taddeo Zuccaro",
+        "Giovanni Paolo Panini",
+        "Canaletto (Giovanni Antonio Canal)"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Castiglione",
+        "Giovanni Benedetto Castiglione"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-336046",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1972.118.210 à Eugène Delacroix.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-336046",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Saada, the Wife of Abraham Ben-Chimol, and Préciada, One of Their Daughters », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Théodore Géricault",
+        "Jean Auguste Dominique Ingres",
+        "Jacques Louis David",
+        "Eugène Delacroix"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Delacroix"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-336228",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 43.106.1 à Albrecht Dürer.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-336228",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Melencolia I », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Albrecht Altdorfer",
+        "Albrecht Dürer",
+        "Andrea Mantegna",
+        "Hercules Segers"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Dürer"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-336256",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 26.72.68 à Albrecht Altdorfer.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-336256",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Entrance Hall of the Regensburg Synagogue », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Albrecht Dürer",
+        "Albrecht Altdorfer",
+        "Andrea Mantegna",
+        "Hercules Segers"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Altdorfer"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-336259",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1993.1097 à Albrecht Altdorfer.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-336259",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Landscape with a Double Spruce », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Albrecht Dürer",
+        "Andrea Mantegna",
+        "Albrecht Altdorfer",
+        "Hercules Segers"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Altdorfer"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-336327",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 48.190.2 à Vincent van Gogh.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-336327",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Corridor in the Asylum », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Adriaen van Ostade",
+        "Jacob van Ruisdael",
+        "Vincent van Gogh",
+        "Rembrandt (Rembrandt van Rijn)"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Van Gogh"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-336461",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1994.7 à Philippe de Champaigne.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-336461",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Portrait of Charlotte Duchesne », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Philippe de Champaigne",
+        "Claude Lorrain (Claude Gellée)",
+        "Jean Cousin the Elder",
+        "Gabriel de Saint-Aubin"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Champaigne"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-336489",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1997.156 à Claude Lorrain (Claude Gellée).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-336489",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Queen Esther Approaching the Palace of Ahasuerus », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Claude Lorrain (Claude Gellée)",
+        "Philippe de Champaigne",
+        "Gabriel de Saint-Aubin",
+        "Jean Cousin the Elder"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Claude Lorrain",
+        "Lorrain"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-337057",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1986.1159 à Andrea Mantegna.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-337057",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Bacchanal with a Wine Vat », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Albrecht Dürer",
+        "Albrecht Altdorfer",
+        "Andrea Mantegna",
+        "Hercules Segers"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Mantegna"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-337088",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 49.38 à Jean Fouquet.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-337088",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Portrait of Alain de Coëtivy (1407–1474) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jean Cousin the Elder",
+        "Philippe de Champaigne",
+        "Claude Lorrain (Claude Gellée)",
+        "Jean Fouquet"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Fouquet"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-337172",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1996.418 à Paul Gauguin.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-337172",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Tahitian Faces (Frontal View and Profiles) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Odilon Redon",
+        "Paul Gauguin",
+        "Henri de Toulouse-Lautrec",
+        "Paul Cézanne"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Gauguin"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-337192",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1996.365 à Théodore Géricault.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-337192",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Two Draft Horses with a Sleeping Driver », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Eugène Delacroix",
+        "Jean Auguste Dominique Ingres",
+        "Jacques Louis David",
+        "Théodore Géricault"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Géricault"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-337487",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1995.12 à Bernard van Orley.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-337487",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Otto, Count of Nassau and his Wife Adelheid van Vianen », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jacques de Gheyn II",
+        "Jan Brueghel the Elder",
+        "Bernard van Orley",
+        "Joris Hoefnagel"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Van Orley"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-337489",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1995.15 à Jan Brueghel the Elder.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-337489",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « View of Heidelberg », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Joris Hoefnagel",
+        "Hans Bol",
+        "Jacques de Gheyn II",
+        "Jan Brueghel the Elder"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-337491",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 29.100.939 à Rembrandt (Rembrandt van Rijn).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-337491",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Cottage among Trees », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jacob van Ruisdael",
+        "Rembrandt (Rembrandt van Rijn)",
+        "Crispijn de Passe the Younger",
+        "Adriaen van Ostade"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Rembrandt"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-337493",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1995.196 à Jacob van Ruisdael.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-337493",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Dune Landscape with Oak Tree », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jacob van Ruisdael",
+        "Rembrandt (Rembrandt van Rijn)",
+        "Crispijn de Passe the Younger",
+        "Adriaen van Ostade"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Van Ruisdael"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-337496",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 51.90 à Leonardo da Vinci.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-337496",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Head of the Virgin in Three-Quarter View Facing Right », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Michelangelo Buonarroti",
+        "Leonardo da Vinci",
+        "Fra Bartolomeo (Bartolomeo di Paolo del Fattorino)",
+        "Perino del Vaga (Pietro Buonaccorsi)"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Léonard de Vinci"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-337497",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 24.197.2 à Michelangelo Buonarroti.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-337497",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Studies for the Libyan Sibyl (recto); Studies for the Libyan Sibyl and a small Sketch for a Seated Figure (verso) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Michelangelo Buonarroti",
+        "Leonardo da Vinci",
+        "Fra Bartolomeo (Bartolomeo di Paolo del Fattorino)",
+        "Perino del Vaga (Pietro Buonaccorsi)"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Buonarroti"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-337498",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1971.63.1 à Giovanni Paolo Panini.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-337498",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Scalinata della Trinità dei Monti », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Giovanni Paolo Panini",
+        "Canaletto (Giovanni Antonio Canal)",
+        "Giovanni Domenico Tiepolo",
+        "Francesco Guardi"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Panini"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-337632",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1997.117.10 à Adriaen van Ostade.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-337632",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Reading the News at the Weavers' Cottage », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jacob van Ruisdael",
+        "Adriaen van Ostade",
+        "Rembrandt (Rembrandt van Rijn)",
+        "Crispijn de Passe the Younger"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Van Ostade"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-337702",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 17.3.159 à James McNeill Whistler.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-337702",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Nocturne (Nocturne: The Thames at Battersea) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Goya (Francisco de Goya y Lucientes)",
+        "Rembrandt (Rembrandt van Rijn)",
+        "James McNeill Whistler",
+        "Hercules Segers"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Whistler"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-337844",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1999.222 à Peter Paul Rubens.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-337844",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Portrait of Nicolas Trigault in Chinese Costume », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Roelandt Savery",
+        "Peter Paul Rubens",
+        "Franz Cleyn",
+        "Philippe de Champaigne"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Rubens"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-337864",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 48.10.8 à Berthe Morisot.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-337864",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « A Woman Seated at a Bench on the Avenue du Bois », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Berthe Morisot",
+        "Edgar Degas",
+        "Georges Seurat",
+        "Odilon Redon"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Morisot"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-337894",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1996.364a, b à Stefano da Verona (Stefano di Giovanni d'Arbosio di Francia).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-337894",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Three Standing Figures (recto); Seated Woman and a Male Hermit in Half-length (verso) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Stefano da Verona (Stefano di Giovanni d'Arbosio di Francia)",
+        "Leonardo da Vinci",
+        "Antonio Pollaiuolo",
+        "Francesco di Giorgio Martini"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Stefano da Verona"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-339671",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 48.10.1 à Odilon Redon.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-339671",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Armor », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Paul Gauguin",
+        "Edgar Degas",
+        "Odilon Redon",
+        "Georges Seurat"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Redon"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-339743",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1972.118.233 à Gabriel de Saint-Aubin.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-339743",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Germain-Augustin and Rose de Saint-Aubin, Drawn by Their Uncle », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jacques Louis David",
+        "Théodore Géricault",
+        "Gabriel de Saint-Aubin",
+        "Eugène Delacroix"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Saint-Aubin"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-340852",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 14.81.1 à William Blake.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-340852",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Angel of the Revelation (Book of Revelation, chapter 10) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Thomas Girtin",
+        "William Blake",
+        "John Ruskin",
+        "Samuel Palmer"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Blake"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-341793",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 06.1051.1 à Thomas Girtin.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-341793",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Lindisfarne Castle, Holy Island, Northumberland », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Thomas Girtin",
+        "William Blake",
+        "John Ruskin",
+        "Samuel Palmer"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Girtin"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-342383",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 08.227.39 à John Ruskin.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-342383",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Loggia of the Ducal Palace, Venice », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Samuel Palmer",
+        "William Blake",
+        "Thomas Girtin",
+        "John Ruskin"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Ruskin"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-343314",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2001.106 à Jean Cousin the Elder.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-343314",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Amya Petitioning Faustus for the Custody of Saint Mamas », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jean Cousin the Elder",
+        "Philippe de Champaigne",
+        "Jean Fouquet",
+        "Claude Lorrain (Claude Gellée)"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-343735",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2001.202.1 à Paul Cézanne.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-343735",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Still-Life with a Watermelon and Pomegranates », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Henri de Toulouse-Lautrec",
+        "Henri-Edmond Cross (Henri-Edmond Delacroix)",
+        "Paul Cézanne",
+        "Paul Gauguin"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Cézanne"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-354631",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 41.1.31 à Rembrandt (Rembrandt van Rijn).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-354631",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Christ Crucified between the Two Thieves: The Three Crosses », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Rembrandt (Rembrandt van Rijn)",
+        "Hercules Segers",
+        "Albrecht Altdorfer",
+        "Albrecht Dürer"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Rembrandt"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-359320",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 40.63.8 à James McNeill Whistler.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-359320",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Nocturne: Palaces », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "James McNeill Whistler",
+        "Goya (Francisco de Goya y Lucientes)",
+        "Rembrandt (Rembrandt van Rijn)",
+        "Hercules Segers"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Whistler"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-359882",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 23.57.3 à Hercules Segers.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-359882",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Mountain Valley with a Plateau », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Rembrandt (Rembrandt van Rijn)",
+        "Albrecht Altdorfer",
+        "Hercules Segers",
+        "Albrecht Dürer"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Segers"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-371145",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2006.101 à Jacques de Gheyn II.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-371145",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Study of Eleven Heads », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jan Brueghel the Elder",
+        "Joris Hoefnagel",
+        "Hans Bol",
+        "Jacques de Gheyn II"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "de Gheyn"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-371418",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2006.264 à Jacques Louis David.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-371418",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Lictors Bringing Brutus the Bodies of his Sons », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jacques Louis David",
+        "Gabriel de Saint-Aubin",
+        "Théodore Géricault",
+        "Eugène Delacroix"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "David"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-382608",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2008.110 à Joris Hoefnagel.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-382608",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Still Life with Flowers, a Snail and Insects », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Hans Bol",
+        "Jan Brueghel the Elder",
+        "Joris Hoefnagel",
+        "Jacques de Gheyn II"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Hoefnagel"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-395485",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2011.36 à Perino del Vaga (Pietro Buonaccorsi).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-395485",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Jupiter and Juno: Study for the \"Furti di Giove\" Tapestries », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Michelangelo Buonarroti",
+        "Leonardo da Vinci",
+        "Fra Bartolomeo (Bartolomeo di Paolo del Fattorino)",
+        "Perino del Vaga (Pietro Buonaccorsi)"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Perino del Vaga"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-400924",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2012.17 à Victor Hugo.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-400924",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Souvenir of a Castle in Vosges », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Eugène Delacroix",
+        "Berthe Morisot",
+        "Georges Seurat",
+        "Victor Hugo"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Hugo"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-435739",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 20.155.9 à François Boucher.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-435739",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Toilette of Venus », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jean-Baptiste Greuze",
+        "Guillaume Voiriot",
+        "François Boucher",
+        "Jacques Louis David"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Boucher"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-435809",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 19.164 à Pieter Bruegel the Elder.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-435809",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Harvesters », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Joachim Patinir",
+        "Gerard David",
+        "Jean Hey (called Master of Moulins)",
+        "Pieter Bruegel the Elder"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-435817",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 56.228 à Hendrick ter Brugghen.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-435817",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Crucifixion with the Virgin and Saint John », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Frans Hals",
+        "Hendrick ter Brugghen",
+        "Rembrandt (Rembrandt van Rijn)",
+        "Johannes Vermeer"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Ter Brugghen"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-435826",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 47.26 à Sir Edward Burne-Jones.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-435826",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Love Song », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Sir Edward Burne-Jones",
+        "Sir Thomas Lawrence",
+        "Thomas Gainsborough",
+        "Sir Joshua Reynolds"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Burne-Jones"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-435851",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 11.118 à Vittore Carpaccio.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-435851",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Meditation on the Passion », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jacometto (Jacometto Veneziano)",
+        "Piero di Cosimo (Piero di Lorenzo di Piero d'Antonio)",
+        "Vittore Carpaccio",
+        "Giovanni di Paolo (Giovanni di Paolo di Grazia)"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Carpaccio"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-435876",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 62.45 à Paul Cézanne.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-435876",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Madame Cézanne (Hortense Fiquet, 1850–1922) in a Red Dress », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Paul Cézanne",
+        "Georges Seurat",
+        "Pierre Puvis de Chavannes",
+        "Paul Gauguin"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Cézanne"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-435882",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 51.112.1 à Paul Cézanne.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-435882",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Still Life with Apples and a Pot of Primroses », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Georges Seurat",
+        "Auguste Renoir",
+        "Pierre Puvis de Chavannes",
+        "Paul Cézanne"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Cézanne"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-435896",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 49.7.19 à Petrus Christus.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-435896",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Portrait of a Carthusian », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Rogier van der Weyden",
+        "Petrus Christus",
+        "Jan van Eyck",
+        "Hans Memling"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Christus"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-435908",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 55.119 à Claude Lorrain (Claude Gellée).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-435908",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Trojan Women Setting Fire to Their Fleet », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Nicolas Poussin",
+        "Charles Le Brun",
+        "Valentin de Boulogne",
+        "Claude Lorrain (Claude Gellée)"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Claude Lorrain",
+        "Lorrain"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-435962",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 38.64 à Camille Corot.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-435962",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Hagar in the Wilderness », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Théodore Rousseau",
+        "Camille Corot",
+        "Gustave Courbet",
+        "Jean Auguste Dominique Ingres"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Corot"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-435984",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 29.100.565 à Camille Corot.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-435984",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Sibylle », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Edgar Degas",
+        "Camille Corot",
+        "Gustave Courbet",
+        "Honoré Daumier"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Corot"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-436002",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 29.100.57 à Gustave Courbet.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-436002",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Woman with a Parrot », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Edouard Manet",
+        "Gustave Courbet",
+        "Camille Corot",
+        "Edgar Degas"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Courbet"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-436095",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 29.100.129 à Honoré Daumier.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-436095",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Third-Class Carriage », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Gustave Moreau",
+        "Camille Corot",
+        "Edgar Degas",
+        "Honoré Daumier"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Daumier"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-436106",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1977.10 à Jacques Louis David.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-436106",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Antoine Laurent Lavoisier (1743–1794) and Marie Anne Lavoisier (Marie Anne Pierrette Paulze, 1758–1836) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Elisabeth Louise Vigée Le Brun",
+        "Jacques Louis David",
+        "Guillaume Voiriot",
+        "Jean Auguste Dominique Ingres"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "David"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-436121",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 29.100.128 à Edgar Degas.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-436121",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « A Woman Seated beside a Vase of Flowers (Madame Paul Valpinçon?) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Camille Corot",
+        "Gustave Courbet",
+        "Edgar Degas",
+        "Honoré Daumier"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Degas"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-436173",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 29.100.35 à Edgar Degas.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-436173",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Woman Having Her Hair Combed », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Edgar Degas",
+        "Georges Seurat",
+        "Berthe Morisot",
+        "Odilon Redon"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Degas"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-436253",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 14.40.619 à Anthony van Dyck.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-436253",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Lucas van Uffel (died 1637) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Anthony van Dyck",
+        "Peter Paul Rubens",
+        "Clara Peeters",
+        "Hendrick ter Brugghen"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Van Dyck"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-436282",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 33.92ab à Jan van Eyck.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-436282",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Crucifixion; The Last Judgment », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Petrus Christus",
+        "Rogier van der Weyden",
+        "Jan van Eyck",
+        "Hans Memling"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Van Eyck"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-436323",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 37.118 à Jean Honoré Fragonard.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-436323",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Marie Emilie Coignet de Courson (1716–1806) with a Dog », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "François Boucher",
+        "Guillaume Voiriot",
+        "Jean Honoré Fragonard",
+        "Jacques Louis David"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Fragonard"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-436440",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 50.145.17 à Thomas Gainsborough.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-436440",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Cottage Children (The Wood Gatherers) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Sir Thomas Lawrence",
+        "Sir Joshua Reynolds",
+        "Thomas Gainsborough",
+        "Sir Edward Burne-Jones"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Gainsborough"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-436516",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1995.7 à Giovanni di ser Giovanni Guidi (called Scheggia).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-436516",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Triumph of Fame; (reverse) Impresa of the Medici Family and Arms of the Medici and Tornabuoni Families », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Giovanni di Paolo (Giovanni di Paolo di Grazia)",
+        "Giovanni di ser Giovanni Guidi (called Scheggia)",
+        "Fra Filippo Lippi",
+        "Sano di Pietro (Ansano di Pietro di Mencio)"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-436532",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 67.187.70a à Vincent van Gogh.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-436532",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Self-Portrait with a Straw Hat (obverse: The Potato Peeler) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jacob van Ruisdael",
+        "Jan Steen",
+        "Johannes Vermeer",
+        "Vincent van Gogh"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Van Gogh"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-436535",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1993.132 à Vincent van Gogh.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-436535",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Wheat Field with Cypresses », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jacob van Ruisdael",
+        "Jan Steen",
+        "Vincent van Gogh",
+        "Johannes Vermeer"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Van Gogh"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-436545",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 49.7.41 à Goya (Francisco de Goya y Lucientes).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-436545",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Manuel Osorio Manrique de Zuñiga (1784–1792) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Luis Meléndez",
+        "Velázquez (Diego Rodríguez de Silva y Velázquez)",
+        "Goya (Francisco de Goya y Lucientes)",
+        "Jusepe de Ribera (called Lo Spagnoletto)"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Goya"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-436573",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 29.100.5 à El Greco (Domenikos Theotokopoulos).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-436573",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Cardinal Fernando Niño de Guevara (1541–1609) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Clara Peeters",
+        "Frans Hals",
+        "Paolo Veronese (Paolo Caliari)",
+        "El Greco (Domenikos Theotokopoulos)"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "El Greco",
+        "Greco"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-436575",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 29.100.6 à El Greco (Domenikos Theotokopoulos).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-436575",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « View of Toledo », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Clara Peeters",
+        "Frans Hals",
+        "Anthony van Dyck",
+        "El Greco (Domenikos Theotokopoulos)"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "El Greco",
+        "Greco"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-436579",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 20.155.8 à Jean-Baptiste Greuze.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-436579",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Broken Eggs », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "François Boucher",
+        "Guillaume Voiriot",
+        "Jacques Louis David",
+        "Jean-Baptiste Greuze"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Greuze"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-436622",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 14.40.605 à Frans Hals.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-436622",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Merrymakers at Shrovetide », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Hendrick ter Brugghen",
+        "Rembrandt (Rembrandt van Rijn)",
+        "Johannes Vermeer",
+        "Frans Hals"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Hals"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-436658",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 50.135.4 à Hans Holbein the Younger.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-436658",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Hermann von Wedigh III (died 1560) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Caspar David Friedrich",
+        "Joachim Patinir",
+        "Sesson Shūkei",
+        "Hans Holbein the Younger"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-436819",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 64.148 à Gustav Klimt.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-436819",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Mäda Primavesi (1903–2000) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Gustav Klimt",
+        "Henri Rousseau (le Douanier)",
+        "Ferdinand Hodler",
+        "Henri de Toulouse-Lautrec"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Klimt"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-436851",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 50.135.5 à Sir Thomas Lawrence.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-436851",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Elizabeth Farren (born about 1759, died 1829), Later Countess of Derby », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Thomas Gainsborough",
+        "Sir Joshua Reynolds",
+        "Sir Thomas Lawrence",
+        "Sir Edward Burne-Jones"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Lawrence"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-436896",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 89.15.19 à Fra Filippo Lippi.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-436896",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Portrait of a Woman with a Man at a Casement », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Sano di Pietro (Ansano di Pietro di Mencio)",
+        "Fra Filippo Lippi",
+        "Giovanni di ser Giovanni Guidi (called Scheggia)",
+        "Giovanni di Paolo (Giovanni di Paolo di Grazia)"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Lippi"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-436944",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 49.58.2 à Edouard Manet.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-436944",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Spanish Singer », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Honoré Daumier",
+        "Gustave Moreau",
+        "Camille Corot",
+        "Edouard Manet"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Manet"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-436964",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 89.21.3 à Edouard Manet.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-436964",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Young Lady in 1866 », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Gustave Courbet",
+        "Edouard Manet",
+        "Camille Corot",
+        "Edgar Degas"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Manet"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437053",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1982.60.39 à Luis Meléndez.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437053",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Afternoon Meal (La Merienda) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Goya (Francisco de Goya y Lucientes)",
+        "Velázquez (Diego Rodríguez de Silva y Velázquez)",
+        "Jusepe de Ribera (called Lo Spagnoletto)",
+        "Luis Meléndez"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Meléndez"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437056",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 14.40.626–27 à Hans Memling.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437056",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Tommaso di Folco Portinari (1428–1501); Maria Portinari (Maria Maddalena Baroncelli, born 1456) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Rogier van der Weyden",
+        "Petrus Christus",
+        "Hans Memling",
+        "Jean Hey (called Master of Moulins)"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Memling"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437097",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 60.71.12 à Jean-François Millet.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437097",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Haystacks: Autumn », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jean-Léon Gérôme",
+        "Camille Pissarro",
+        "Jean-François Millet",
+        "Gustave Courbet"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Millet"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437153",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 21.134.1 à Gustave Moreau.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437153",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Oedipus and the Sphinx », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Honoré Daumier",
+        "Camille Corot",
+        "Edgar Degas",
+        "Gustave Moreau"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Moreau"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437261",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 36.14a–c à Joachim Patinir.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437261",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Penitence of Saint Jerome », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Gerard David",
+        "Joachim Patinir",
+        "Jean Hey (called Master of Moulins)",
+        "Hans Memling"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Patinir"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437283",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 75.7.2 à Piero di Cosimo (Piero di Lorenzo di Piero d'Antonio).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437283",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « A Hunting Scene », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Vittore Carpaccio",
+        "Jacometto (Jacometto Veneziano)",
+        "Giovanni di Paolo (Giovanni di Paolo di Grazia)",
+        "Piero di Cosimo (Piero di Lorenzo di Piero d'Antonio)"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Piero di Cosimo"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437299",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 51.30.2 à Camille Pissarro.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437299",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Jalais Hill, Pontoise », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Gustave Courbet",
+        "Camille Pissarro",
+        "Edouard Manet",
+        "Jean-Léon Gérôme"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Pissarro"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437326",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 24.45.1 à Nicolas Poussin.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437326",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Blind Orion Searching for the Rising Sun », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Charles Le Brun",
+        "Claude Lorrain (Claude Gellée)",
+        "Nicolas Poussin",
+        "Valentin de Boulogne"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Poussin"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437329",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 46.160 à Nicolas Poussin.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437329",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Abduction of the Sabine Women », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Valentin de Boulogne",
+        "Claude Lorrain (Claude Gellée)",
+        "Nicolas Poussin",
+        "Charles Le Brun"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Poussin"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437344",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 06.177 à Pierre Puvis de Chavannes.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437344",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Shepherd's Song », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Paul Gauguin",
+        "Henri de Toulouse-Lautrec",
+        "Pierre Puvis de Chavannes",
+        "Auguste Renoir"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Puvis de Chavannes"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437394",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 61.198 à Rembrandt (Rembrandt van Rijn).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437394",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Aristotle with a Bust of Homer », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Johannes Vermeer",
+        "Pieter de Hooch",
+        "Gerard ter Borch the Younger",
+        "Rembrandt (Rembrandt van Rijn)"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Rembrandt"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437430",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 29.100.125 à Auguste Renoir.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437430",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « By the Seashore », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Georges Seurat",
+        "Auguste Renoir",
+        "Paul Cézanne",
+        "Pierre Puvis de Chavannes"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Renoir"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437447",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 20.155.3 à Sir Joshua Reynolds.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437447",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Captain George K. H. Coussmaker (1759–1801) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Joseph Wright (Wright of Derby)",
+        "Sir Joshua Reynolds",
+        "Sir Thomas Lawrence",
+        "Sir Edward Burne-Jones"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Reynolds"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437455",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 34.73 à Jusepe de Ribera (called Lo Spagnoletto).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437455",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Holy Family with Saints Anne and Catherine of Alexandria », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Velázquez (Diego Rodríguez de Silva y Velázquez)",
+        "Jusepe de Ribera (called Lo Spagnoletto)",
+        "Francisco de Zurbarán",
+        "Luis Meléndez"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Jusepe de Ribera",
+        "Ribera"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437487",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 32.100.43 à Rogier van der Weyden.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437487",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Francesco d'Este (born ca. 1429, died after 1486) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Petrus Christus",
+        "Hans Memling",
+        "Jan van Eyck",
+        "Rogier van der Weyden"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Van der Weyden"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437532",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1981.238 à Peter Paul Rubens.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437532",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Rubens, Helena Fourment (1614–1673), and Their Son Frans (1633–1678) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Peter Paul Rubens",
+        "Anthony van Dyck",
+        "Clara Peeters",
+        "Francisco de Zurbarán"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Rubens"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437549",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 14.40.623 à Jacob van Ruisdael.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437549",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Wheat Fields », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jan Steen",
+        "Johannes Vermeer",
+        "Rembrandt (Rembrandt van Rijn)",
+        "Jacob van Ruisdael"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Van Ruisdael"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437654",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 61.101.17 à Georges Seurat.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437654",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Circus Sideshow (Parade de cirque) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Paul Cézanne",
+        "Pierre Puvis de Chavannes",
+        "Georges Seurat",
+        "Auguste Renoir"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Seurat"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437658",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 51.112.6 à Georges Seurat.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437658",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Study for \"A Sunday on La Grande Jatte\" », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Paul Cézanne",
+        "Georges Seurat",
+        "Auguste Renoir",
+        "Pierre Puvis de Chavannes"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Seurat"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437749",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 58.89 à Jan Steen.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437749",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Merry Company on a Terrace », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jacob van Ruisdael",
+        "Johannes Vermeer",
+        "Jan Steen",
+        "Rembrandt (Rembrandt van Rijn)"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Steen"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437790",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1977.1.3 à Giovanni Battista Tiepolo.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437790",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Allegory of the Planets and Continents », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Paolo Veronese (Paolo Caliari)",
+        "Giovanni Battista Tiepolo",
+        "Piero di Cosimo (Piero di Lorenzo di Piero d'Antonio)",
+        "Vittore Carpaccio"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Tiepolo"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437835",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 67.187.108 à Henri de Toulouse-Lautrec.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437835",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Englishman (William Tom Warrener, 1861–1934) at the Moulin Rouge », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Auguste Renoir",
+        "Pierre Puvis de Chavannes",
+        "Henri de Toulouse-Lautrec",
+        "Paul Gauguin"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Toulouse-Lautrec"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437869",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1971.86 à Velázquez (Diego Rodríguez de Silva y Velázquez).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437869",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Juan de Pareja (ca. 1608–1670) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jusepe de Ribera (called Lo Spagnoletto)",
+        "Francisco de Zurbarán",
+        "Velázquez (Diego Rodríguez de Silva y Velázquez)",
+        "Luis Meléndez"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Velázquez"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437879",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1979.396.1 à Johannes Vermeer.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437879",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Study of a Young Woman », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jacob van Ruisdael",
+        "Johannes Vermeer",
+        "Jan Steen",
+        "Rembrandt (Rembrandt van Rijn)"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Vermeer"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437881",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 89.15.21 à Johannes Vermeer.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437881",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Young Woman with a Water Pitcher », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Pieter de Hooch",
+        "Johannes Vermeer",
+        "Rembrandt (Rembrandt van Rijn)",
+        "Gerard ter Borch the Younger"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Vermeer"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437891",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 10.189 à Paolo Veronese (Paolo Caliari).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437891",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Mars and Venus United by Love », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Piero di Cosimo (Piero di Lorenzo di Piero d'Antonio)",
+        "Vittore Carpaccio",
+        "Paolo Veronese (Paolo Caliari)",
+        "Jacometto (Jacometto Veneziano)"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Paolo Veronese",
+        "Véronèse"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437900",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 54.182 à Elisabeth Louise Vigée Le Brun.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437900",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Comtesse de la Châtre (Marie Charlotte Louise Perrette Aglaé Bontemps, 1762–1848) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jacques Louis David",
+        "Elisabeth Louise Vigée Le Brun",
+        "Guillaume Voiriot",
+        "Jean Auguste Dominique Ingres"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Vigée Le Brun"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-437971",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 27.137 à Francisco de Zurbarán.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-437971",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Young Virgin », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jusepe de Ribera (called Lo Spagnoletto)",
+        "Velázquez (Diego Rodríguez de Silva y Velázquez)",
+        "Luis Meléndez",
+        "Francisco de Zurbarán"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Zurbarán"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-438112",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2019.141.10 à Anthony van Dyck.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-438112",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Queen Henrietta Maria », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Peter Paul Rubens",
+        "Clara Peeters",
+        "Anthony van Dyck",
+        "Nicolas Poussin"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Van Dyck"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-438417",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2000.51 à Caspar David Friedrich.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-438417",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Two Men Contemplating the Moon », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Caspar David Friedrich",
+        "Hans Holbein the Younger",
+        "Camille Corot",
+        "Jean Auguste Dominique Ingres"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Friedrich"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-438816",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 11.4 à Théodore Rousseau.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-438816",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Forest in Winter at Sunset », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Théodore Rousseau",
+        "Gustave Courbet",
+        "Jean Auguste Dominique Ingres",
+        "Camille Corot"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Rousseau"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-438817",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1987.47.1 à Edgar Degas.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-438817",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Dance Class », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Edgar Degas",
+        "Jean-François Millet",
+        "Jean-Léon Gérôme",
+        "Camille Pissarro"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Degas"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-438818",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 29.100.23 à Jean Auguste Dominique Ingres.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-438818",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Joseph-Antoine Moltedo (born 1775) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jean Auguste Dominique Ingres",
+        "Elisabeth Louise Vigée Le Brun",
+        "Jacques Louis David",
+        "Guillaume Voiriot"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Ingres"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-438820",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 40.175 à Gustave Courbet.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-438820",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Young Ladies of the Village », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Gustave Courbet",
+        "Jean Auguste Dominique Ingres",
+        "Théodore Rousseau",
+        "Edouard Manet"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Courbet"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-438821",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 51.112.2 à Paul Gauguin.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-438821",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Ia Orana Maria (Hail Mary) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Paul Gauguin",
+        "Pierre Puvis de Chavannes",
+        "Henri de Toulouse-Lautrec",
+        "Auguste Renoir"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Gauguin"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-438822",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 51.112.5 à Henri Rousseau (le Douanier).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-438822",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Repast of the Lion », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Henri de Toulouse-Lautrec",
+        "Auguste Renoir",
+        "Henri Rousseau (le Douanier)",
+        "Pierre Puvis de Chavannes"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Henri Rousseau",
+        "Rousseau"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-439933",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2008.459 à Valentin de Boulogne.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-439933",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Lute Player », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Nicolas Poussin",
+        "Valentin de Boulogne",
+        "Claude Lorrain (Claude Gellée)",
+        "Charles Le Brun"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Valentin"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-440723",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2008.547.1 à Jean-Léon Gérôme.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-440723",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Bashi-Bazouk », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jean-François Millet",
+        "Camille Pissarro",
+        "Jean-Léon Gérôme",
+        "Gustave Courbet"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Gérôme"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-441769",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2013.155 à Joseph Wright (Wright of Derby).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-441769",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Virgil's Tomb by Moonlight, with Silius Italicus Declaiming », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Sir Joshua Reynolds",
+        "Sir Thomas Lawrence",
+        "Sir Edward Burne-Jones",
+        "Joseph Wright (Wright of Derby)"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Joseph Wright",
+        "Wright"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-458967",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.27 à Sano di Pietro (Ansano di Pietro di Mencio).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-458967",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Saint Anthony the Abbot in the Wilderness », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Sano di Pietro (Ansano di Pietro di Mencio)",
+        "Fra Filippo Lippi",
+        "Giovanni di ser Giovanni Guidi (called Scheggia)",
+        "Giovanni di Paolo (Giovanni di Paolo di Grazia)"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Sano di Pietro"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-458971",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.31 à Giovanni di Paolo (Giovanni di Paolo di Grazia).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-458971",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Creation of the World and the Expulsion from Paradise », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Giovanni di ser Giovanni Guidi (called Scheggia)",
+        "Fra Filippo Lippi",
+        "Giovanni di Paolo (Giovanni di Paolo di Grazia)",
+        "Sano di Pietro (Ansano di Pietro di Mencio)"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Giovanni di Paolo"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-458977",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.37 à Giovanni di Paolo (Giovanni di Paolo di Grazia).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-458977",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Annunciation to Zacharias; (verso) The Angel of the Annunciation », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Giovanni di Paolo (Giovanni di Paolo di Grazia)",
+        "Giovanni di ser Giovanni Guidi (called Scheggia)",
+        "Fra Filippo Lippi",
+        "Sano di Pietro (Ansano di Pietro di Mencio)"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Giovanni di Paolo"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459027",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.85 à Jacometto (Jacometto Veneziano).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459027",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Portrait of a Woman (possibly Daria Querini); Orpheus and Charon », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Vittore Carpaccio",
+        "Piero di Cosimo (Piero di Lorenzo di Piero d'Antonio)",
+        "Giovanni di Paolo (Giovanni di Paolo di Grazia)",
+        "Jacometto (Jacometto Veneziano)"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Jacometto"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459028",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.86 à Jacometto (Jacometto Veneziano).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459028",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Portrait of Alvise Contarini(?); (verso) A Tethered Roebuck », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Vittore Carpaccio",
+        "Piero di Cosimo (Piero di Lorenzo di Piero d'Antonio)",
+        "Giovanni di Paolo (Giovanni di Paolo di Grazia)",
+        "Jacometto (Jacometto Veneziano)"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Jacometto"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459045",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.103 à Giovanni Baronzio.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459045",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Feast of Herod and the Beheading of the Baptist », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Master of Saint Francis",
+        "Fra Filippo Lippi",
+        "Sano di Pietro (Ansano di Pietro di Mencio)",
+        "Giovanni Baronzio"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Baronzio"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459046",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.104 à Master of Saint Francis.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459046",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Saints Bartholomew and Simon », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Giovanni Baronzio",
+        "Fra Filippo Lippi",
+        "Master of Saint Francis",
+        "Sano di Pietro (Ansano di Pietro di Mencio)"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459052",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.110 à Petrus Christus.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459052",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « A Goldsmith in his Shop », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Rogier van der Weyden",
+        "Jan van Eyck",
+        "Hans Memling",
+        "Petrus Christus"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Christus"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459061",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.119A-B à Gerard David.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459061",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Christ Carrying the Cross, with the Crucifixion; The Resurrection, with the Pilgrims of Emmaus », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Gerard David",
+        "Joachim Patinir",
+        "Jean Hey (called Master of Moulins)",
+        "Hans Memling"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "David"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459062",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.120A-B à Gerard David.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459062",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Archangel Gabriel; The Virgin Annunciate », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Gerard David",
+        "Joachim Patinir",
+        "Jean Hey (called Master of Moulins)",
+        "Hans Memling"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "David"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459072",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.130 à Jean Hey (called Master of Moulins).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459072",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Margaret of Austria », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Gerard David",
+        "Hans Memling",
+        "Joachim Patinir",
+        "Jean Hey (called Master of Moulins)"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Hey",
+        "Jean Hey"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459082",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.140 à Rembrandt (Rembrandt van Rijn).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459082",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Portrait of Gerard de Lairesse », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Rembrandt (Rembrandt van Rijn)",
+        "Gerard ter Borch the Younger",
+        "Jacob van Ruisdael",
+        "Jan Steen"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Rembrandt"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459083",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.141 à Gerard ter Borch the Younger.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459083",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Burgomaster Jan van Duren (1613–1687) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Rembrandt (Rembrandt van Rijn)",
+        "Gerard ter Borch the Younger",
+        "Jacob van Ruisdael",
+        "Jan Steen"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459084",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.142 à Gerard ter Borch the Younger.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459084",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Margaretha van Haexbergen (1614–1676) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Gerard ter Borch the Younger",
+        "Rembrandt (Rembrandt van Rijn)",
+        "Jacob van Ruisdael",
+        "Jan Steen"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459086",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.144 à Pieter de Hooch.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459086",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Leisure Time in an Elegant Setting », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Pieter de Hooch",
+        "Johannes Vermeer",
+        "Rembrandt (Rembrandt van Rijn)",
+        "Gerard ter Borch the Younger"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "de Hooch"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459088",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.146 à El Greco (Domenikos Theotokopoulos).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459088",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Saint Jerome as Scholar », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Clara Peeters",
+        "Frans Hals",
+        "El Greco (Domenikos Theotokopoulos)",
+        "Anthony van Dyck"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "El Greco",
+        "Greco"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459090",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.148 à Goya (Francisco de Goya y Lucientes).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459090",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Condesa de Altamira and Her Daughter, María Agustina », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Luis Meléndez",
+        "Goya (Francisco de Goya y Lucientes)",
+        "Velázquez (Diego Rodríguez de Silva y Velázquez)",
+        "Jusepe de Ribera (called Lo Spagnoletto)"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Goya"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459092",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.160 à Paul Cézanne.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459092",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Trees and Houses Near the Jas de Bouffan », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Georges Seurat",
+        "Paul Cézanne",
+        "Auguste Renoir",
+        "Pierre Puvis de Chavannes"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Cézanne"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459093",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.162 à Camille Corot.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459093",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Diana and Actaeon (Diana Surprised in Her Bath) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Théodore Rousseau",
+        "Camille Corot",
+        "Gustave Courbet",
+        "Jean Auguste Dominique Ingres"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Corot"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459106",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.186 à Jean Auguste Dominique Ingres.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459106",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Joséphine-Éléonore-Marie-Pauline de Galard de Brassac de Béarn (1825–1860), Princesse de Broglie », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Gustave Courbet",
+        "Théodore Rousseau",
+        "Edouard Manet",
+        "Jean Auguste Dominique Ingres"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Ingres"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459110",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.199 à Auguste Renoir.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459110",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Young Girl Bathing », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Henri de Toulouse-Lautrec",
+        "Pierre Puvis de Chavannes",
+        "Paul Gauguin",
+        "Auguste Renoir"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Renoir"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459112",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.201 à Auguste Renoir.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459112",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Two Young Girls at the Piano », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Henri de Toulouse-Lautrec",
+        "Pierre Puvis de Chavannes",
+        "Auguste Renoir",
+        "Paul Gauguin"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Renoir"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459123",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.231 à Vincent van Gogh.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459123",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Madame Roulin and Her Baby », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Vincent van Gogh",
+        "Jacob van Ruisdael",
+        "Jan Steen",
+        "Johannes Vermeer"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Van Gogh"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459137",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.270 à Fra Bartolomeo (Bartolomeo di Paolo del Fattorino).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459137",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Approach to a Mountain Village with Horsemen on the Road », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Fra Bartolomeo (Bartolomeo di Paolo del Fattorino)",
+        "Leonardo da Vinci",
+        "Michelangelo Buonarroti",
+        "Francesco di Giorgio Martini"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Bartolomeo",
+        "Fra Bartolomeo"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459138",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.855 à Hans Baldung (called Hans Baldung Grien).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459138",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Ecstatic Christ », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Albrecht Dürer",
+        "Martin Schongauer",
+        "Franz Cleyn",
+        "Hans Baldung (called Hans Baldung Grien)"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Baldung",
+        "Hans Baldung"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459183",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.297 à Canaletto (Giovanni Antonio Canal).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459183",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Warwick Castle: The East Front », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Canaletto (Giovanni Antonio Canal)",
+        "Giovanni Paolo Panini",
+        "Giovanni Domenico Tiepolo",
+        "Francesco Guardi"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Canaletto"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459184",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.369 à Leonardo da Vinci.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459184",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « A Bear Walking », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Antonio Pollaiuolo",
+        "Francesco di Giorgio Martini",
+        "Fra Bartolomeo (Bartolomeo di Paolo del Fattorino)",
+        "Leonardo da Vinci"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Léonard de Vinci"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459185",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.376 à Francesco di Giorgio Martini.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459185",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Design for a Wall Monument », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Antonio Pollaiuolo",
+        "Francesco di Giorgio Martini",
+        "Leonardo da Vinci",
+        "Fra Bartolomeo (Bartolomeo di Paolo del Fattorino)"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Francesco di Giorgio"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459186",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.410 à Antonio Pollaiuolo.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459186",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Study for the Equestrian Monument to Francesco Sforza », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Leonardo da Vinci",
+        "Antonio Pollaiuolo",
+        "Francesco di Giorgio Martini",
+        "Fra Bartolomeo (Bartolomeo di Paolo del Fattorino)"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Pollaiuolo"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459187",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.473 à Giovanni Domenico Tiepolo.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459187",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Burial of Punchinello », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Francesco Guardi",
+        "Giovanni Domenico Tiepolo",
+        "Canaletto (Giovanni Antonio Canal)",
+        "Giovanni Paolo Panini"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Tiepolo"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459188",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.553 à Taddeo Zuccaro.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459188",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Martyrdom of Saint Paul », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Perino del Vaga (Pietro Buonaccorsi)",
+        "Michelangelo Buonarroti",
+        "Taddeo Zuccaro",
+        "Leonardo da Vinci"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Zuccaro"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459189",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.592 à Henri-Edmond Cross (Henri-Edmond Delacroix).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459189",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Landscape with Stars », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Paul Cézanne",
+        "Henri de Toulouse-Lautrec",
+        "Henri-Edmond Cross (Henri-Edmond Delacroix)",
+        "Paul Gauguin"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Henri-Edmond Cross"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459190",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.661 à Claude Lorrain (Claude Gellée).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459190",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Perseus and the Origin of Coral », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Philippe de Champaigne",
+        "Gabriel de Saint-Aubin",
+        "Claude Lorrain (Claude Gellée)",
+        "Jacques Louis David"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Claude Lorrain",
+        "Lorrain"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459191",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.704 à Georges Seurat.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459191",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Study for \"Poseuses\" », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Edgar Degas",
+        "Georges Seurat",
+        "Berthe Morisot",
+        "Odilon Redon"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Seurat"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459193",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.774 à Vincent van Gogh.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459193",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Road in Etten », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Adriaen van Ostade",
+        "Vincent van Gogh",
+        "Jacob van Ruisdael",
+        "Rembrandt (Rembrandt van Rijn)"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Van Gogh"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459194",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.794 à Rembrandt (Rembrandt van Rijn).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459194",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Last Supper, after Leonardo da Vinci », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Crispijn de Passe the Younger",
+        "Jacob van Ruisdael",
+        "Rembrandt (Rembrandt van Rijn)",
+        "Adriaen van Ostade"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Rembrandt"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459210",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.799 à Rembrandt (Rembrandt van Rijn).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459210",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Satire on Art Criticism », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jacob van Ruisdael",
+        "Crispijn de Passe the Younger",
+        "Adriaen van Ostade",
+        "Rembrandt (Rembrandt van Rijn)"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Rembrandt"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459213",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.647 à Jean Auguste Dominique Ingres.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459213",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Madame Félix Gallois », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Eugène Delacroix",
+        "Théodore Géricault",
+        "Berthe Morisot",
+        "Jean Auguste Dominique Ingres"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Ingres"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459232",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.872 à Martin Schongauer.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459232",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Bust of a Man in a Hat Gazing Upward », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Martin Schongauer",
+        "Hans Baldung (called Hans Baldung Grien)",
+        "Albrecht Dürer",
+        "Franz Cleyn"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Schongauer"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459235",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.342 à Francesco Guardi.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459235",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Panaromic View of the Bacino di San Marco, Looking up the Giudecca Canal », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Giovanni Domenico Tiepolo",
+        "Canaletto (Giovanni Antonio Canal)",
+        "Giovanni Paolo Panini",
+        "Francesco Guardi"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Guardi"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459237",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.514 à Giovanni Domenico Tiepolo.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459237",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Betrothal of the Virgin », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Francesco Guardi",
+        "Giovanni Domenico Tiepolo",
+        "Canaletto (Giovanni Antonio Canal)",
+        "Giovanni Paolo Panini"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Tiepolo"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459238",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.792 à Rembrandt (Rembrandt van Rijn).",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459238",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Cottage near the Entrance to a Wood », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jacob van Ruisdael",
+        "Crispijn de Passe the Younger",
+        "Adriaen van Ostade",
+        "Rembrandt (Rembrandt van Rijn)"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Rembrandt"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-459241",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1975.1.731 à Henri de Toulouse-Lautrec.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-459241",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « At the Circus: The Spanish Walk (Au Cirque: Le Pas espagnol) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Paul Cézanne",
+        "Henri-Edmond Cross (Henri-Edmond Delacroix)",
+        "Paul Gauguin",
+        "Henri de Toulouse-Lautrec"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Toulouse-Lautrec"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-485518",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 1990.38.1 à Umberto Boccioni.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-485518",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Antigraceful », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Giovanni Battista Foggini",
+        "Andrea della Robbia",
+        "Jean-Baptiste Carpeaux",
+        "Umberto Boccioni"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Boccioni"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-505722",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2007.442 à Guillaume Voiriot.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-505722",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Portrait of Monsieur Aublet », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Jacques Louis David",
+        "Elisabeth Louise Vigée Le Brun",
+        "Jean Honoré Fragonard",
+        "Guillaume Voiriot"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Voiriot"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-626692",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2014.250 à Charles Le Brun.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-626692",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Jabach Family », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Charles Le Brun",
+        "Nicolas Poussin",
+        "Claude Lorrain (Claude Gellée)",
+        "Valentin de Boulogne"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Brun"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-634108",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2013.1134 à Ferdinand Hodler.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-634108",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « The Dream of the Shepherd (Der Traum des Hirten) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Ferdinand Hodler",
+        "Henri de Toulouse-Lautrec",
+        "Auguste Renoir",
+        "Pierre Puvis de Chavannes"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Hodler"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-747611",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2017.252 à Samuel Palmer.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-747611",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Sabrina », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "John Ruskin",
+        "William Blake",
+        "Thomas Girtin",
+        "Samuel Palmer"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Palmer"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-820758",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2024.629.15 à Roelandt Savery.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-820758",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « A Mill with a Fortified Bridge, a Rowing Boat in the Foreground », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Peter Paul Rubens",
+        "Joris Hoefnagel",
+        "Hans Bol",
+        "Roelandt Savery"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Savery"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-827660",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2020.22 à Clara Peeters.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-827660",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « A Bouquet of Flowers », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Clara Peeters",
+        "Anthony van Dyck",
+        "Peter Paul Rubens",
+        "El Greco (Domenikos Theotokopoulos)"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Peeters"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-853194",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2022.432.8 à Sesson Shūkei.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-853194",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Daoist Master Fei Zhangfang », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Ogata Kōrin",
+        "Pieter Bruegel the Elder",
+        "Paolo Veronese (Paolo Caliari)",
+        "Sesson Shūkei"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Shūkei"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-853452",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2021.186a, b à Franz Cleyn.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-853452",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Border Designs for the Mortlake \"Acts of the Apostles\" Tapestries », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Albrecht Dürer",
+        "Hans Baldung (called Hans Baldung Grien)",
+        "Barbara Regina Dietzsch",
+        "Franz Cleyn"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Cleyn"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-896001",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2023.258 à Emilie Mediz-Pelikan.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-896001",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Willow trees at a brook (Weidenbach near Neuostra) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Paul Gauguin",
+        "Odilon Redon",
+        "Emilie Mediz-Pelikan",
+        "Henri de Toulouse-Lautrec"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Mediz-Pelikan"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-908466",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2024.114 à Barbara Regina Dietzsch.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-908466",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « A tulip, a butterfly of the species Arctia caja (garden tiger moth), and a beetle (possibly a longhorn) », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Franz Cleyn",
+        "Albrecht Dürer",
+        "Barbara Regina Dietzsch",
+        "Hans Baldung (called Hans Baldung Grien)"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Dietzsch"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-910730",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2024.340 à Hans Bol.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-910730",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Ice skaters on the Amstel in Amsterdam », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Hans Bol",
+        "Joris Hoefnagel",
+        "Jan Brueghel the Elder",
+        "Jacques de Gheyn II"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Bol"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-met-art-910733",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Collections du Met",
+      "explication": "Le Met attribue l’œuvre référencée 2024.631 à Crispijn de Passe the Younger.",
+      "tags": [],
+      "origine": {
+        "source": "met-openaccess",
+        "ref": "met-artiste-oeuvre-910733",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel artiste a réalisé « Portrait of a woman as a shepherdess », dans les collections du Metropolitan Museum of Art ?",
+      "choix": [
+        "Crispijn de Passe the Younger",
+        "Rembrandt (Rembrandt van Rijn)",
+        "Jacob van Ruisdael",
+        "Adriaen van Ostade"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    }
+  ]
+}

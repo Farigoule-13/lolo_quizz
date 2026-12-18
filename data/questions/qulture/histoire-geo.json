@@ -1,0 +1,168 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "qulture-histoire-geo",
+    "nom": "histoire-geo",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC-BY-4.0",
+    "attribution": "Qulture (Qulture / Martin Berbesson), questions adaptées pour Quiz Party. Qulture (2026), Qulture General Knowledge Question Dataset v1.0.0, https://doi.org/10.5281/zenodo.22108528. Texte adapté. https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.qulture-app.com/open-data/",
+    "importeLe": "2026-12-14"
+  },
+  "questions": [
+    {
+      "id": "qp-qulture-976",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Géographie mondiale",
+      "explication": "Wellington est la capitale depuis 1865. Auckland l’a précédée.",
+      "origine": {
+        "source": "qulture",
+        "ref": "qulture-json:976",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quelle est la capitale de la Nouvelle-Zélande ?",
+      "choix": [
+        "Wellington",
+        "Christchurch",
+        "Auckland",
+        "Dunedin"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-qulture-978",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Géographie mondiale",
+      "explication": "Reykjavík est la capitale islandaise et se trouve dans le sud-ouest du pays.",
+      "origine": {
+        "source": "qulture",
+        "ref": "qulture-json:978",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quelle est la capitale de l’Islande ?",
+      "choix": [
+        "Akureyri",
+        "Reykjavík",
+        "Keflavík",
+        "Hafnarfjörður"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-qulture-1399",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Histoire mondiale",
+      "explication": "Ferdinand Magellan a commandé le départ de l’expédition. Juan Sebastián Elcano l’a menée à son terme.",
+      "origine": {
+        "source": "qulture",
+        "ref": "qulture-json:1399",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quel navigateur a lancé l’expédition du premier tour du monde, achevée par Juan Sebastián Elcano ?",
+      "choix": [
+        "Marco Polo",
+        "Christophe Colomb",
+        "Ferdinand Magellan",
+        "Vasco da Gama"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Magellan"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-qulture-1400",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Histoire mondiale",
+      "explication": "Colomb voulait atteindre l’Asie par l’ouest. Son expédition est arrivée dans les Caraïbes.",
+      "origine": {
+        "source": "qulture",
+        "ref": "qulture-json:1400",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quel était le but du voyage de Christophe Colomb en 1492 ?",
+      "choix": [
+        "Contourner l’Afrique par le sud",
+        "Atteindre le Japon par le nord de l’Europe",
+        "Explorer la côte ouest de l’Afrique",
+        "Atteindre l’Asie en naviguant vers l’ouest"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-qulture-1399-vf",
+      "type": "vf",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Histoire mondiale",
+      "explication": "Ils ont terminé leur voyage en 1522, sous le commandement de Juan Sebastián Elcano.",
+      "origine": {
+        "source": "qulture",
+        "ref": "qulture-json:1399",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "affirmation": "Les survivants de l’expédition de Magellan ont achevé le premier tour du monde en 1532.",
+      "solution": false
+    },
+    {
+      "id": "qp-qulture-1262",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Saint-Domingue",
+      "question": "Dans la colonie de Saint-Domingue, comment appelait-on les personnes qui avaient fui l’esclavage ?",
+      "choix": [
+        "Les affranchis",
+        "Les engagés",
+        "Les marrons",
+        "Les colons"
+      ],
+      "solution": 2,
+      "variantes": [
+        "Marrons"
+      ],
+      "oralOk": true,
+      "explication": "On appelait marronnage la fuite hors de l’esclavage. À Saint-Domingue, des marrons ont formé leurs propres communautés.",
+      "origine": {
+        "source": "qulture",
+        "ref": "qulture-json:1262",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "tags": [],
+      "typeReponse": "autre"
+    }
+  ]
+}

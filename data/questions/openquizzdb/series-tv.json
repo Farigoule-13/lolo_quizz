@@ -1,0 +1,2109 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "openquizzdb-series-tv",
+    "nom": "series-tv",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC-BY-SA-4.0",
+    "attribution": "OpenQuizzDB (Philippe Bresoux), questions adaptées pour Quiz Party. OpenQuizzDB, Philippe Bresoux. Texte adapté. https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://www.openquizzdb.org/",
+    "importeLe": "2026-12-14"
+  },
+  "questions": [
+    {
+      "id": "qp-oq-187-2",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Comédies",
+      "explication": "Samantha Stephens est une sorcière. Son mari, prénommé Darrin en version originale, est un mortel.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-187:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Dans Ma sorcière bien-aimée, quel est le prénom de la sorcière mariée à un mortel ?",
+      "choix": [
+        "Samantha",
+        "Endora",
+        "Serena",
+        "Tabatha"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Samantha Stephens"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oq-187-3",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Séries policières",
+      "explication": "Les détectives travaillent pour Charlie Townsend.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-187:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quel prénom porte le patron des détectives dans la série Drôles de dames ?",
+      "choix": [
+        "Clayton",
+        "Charlie",
+        "Calvin",
+        "Chester"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Charlie Townsend"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oq-301-4",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Séries dramatiques",
+      "explication": "Walter White prend le nom du physicien Werner Heisenberg pour ses activités clandestines.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-301:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quel pseudonyme Walter White adopte-t-il dans Breaking Bad ?",
+      "choix": [
+        "Gutenberg",
+        "Einstein",
+        "Heisenberg",
+        "Iceberg"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oq-301-1",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Séries dramatiques",
+      "explication": "Hector Salamanca communique en actionnant une sonnette.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-301:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Dans Breaking Bad, quel objet Hector Salamanca utilise-t-il pour se faire comprendre ?",
+      "choix": [
+        "Clavier",
+        "Marqueur",
+        "Trompette",
+        "Sonnette"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Une cloche",
+        "Une sonnette"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oq-187-3-vf",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Séries policières",
+      "explication": "Au départ, l’équipe principale compte trois détectives.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-187:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "affirmation": "Au début de la série Drôles de dames, l’équipe principale se compose de quatre détectives.",
+      "solution": false
+    },
+    {
+      "id": "qp-oq-187-2-vf",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Comédies",
+      "explication": "Elizabeth Montgomery interprète la sorcière Samantha Stephens.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-187:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "affirmation": "Dans Ma sorcière bien-aimée, Elizabeth Montgomery joue Samantha.",
+      "solution": true
+    },
+    {
+      "id": "qp-oq-301-2-vf",
+      "type": "vf",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Séries dramatiques",
+      "explication": "Walter White est professeur de chimie au début de la série.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-301:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "affirmation": "Au début de Breaking Bad, Walter White enseigne la physique.",
+      "solution": false
+    },
+    {
+      "id": "qp-oq-301-3",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Séries dramatiques",
+      "explication": "Le premier épisode s’ouvre sur Walter White au volant d’un camping-car dans le désert.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-301:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Dans quel type de véhicule Walter apparaît-il au volant dans le désert au début de Breaking Bad ?",
+      "choix": [
+        "Camping-car",
+        "Ambulance",
+        "Autocar",
+        "Pick-up"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Un camping-car"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oq-187-4",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Séries d’action",
+      "explication": "Mr. T joue B. A. Baracus, appelé Barracuda dans la version française.",
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-187:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Dans L’Agence tous risques, quel personnage est incarné par Mr. T ?",
+      "choix": [
+        "Looping",
+        "Barracuda (B. A. Baracus)",
+        "Futé",
+        "Hannibal"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "B. A. Baracus",
+        "Baracus",
+        "Barracuda"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oq-327-2",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Sitcoms",
+      "explication": "Jennifer Aniston a remporté un Emmy pour son interprétation de Rachel Green.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-327:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle actrice joue Rachel Green dans Friends ?",
+      "choix": [
+        "Jennifer Aniston",
+        "Courteney Cox",
+        "Lisa Kudrow",
+        "Christina Applegate"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Aniston"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oq-602-4",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Dessins animés",
+      "explication": "Homer et Marge Simpson sont les parents de Bart, Lisa et Maggie.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-602:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le prénom du père de Bart, Lisa et Maggie dans Les Simpson ?",
+      "choix": [
+        "Ned",
+        "Moe",
+        "Homer",
+        "Seymour"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oq-3-2",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Séries médicales",
+      "explication": "Hugh Laurie tient le rôle de Gregory House, chef du service de médecine diagnostique.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-3:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel acteur incarne Gregory House dans la série Dr House ?",
+      "choix": [
+        "Hugh Laurie",
+        "Omar Epps",
+        "Jesse Spencer",
+        "Robert Sean Leonard"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Laurie"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oq-487-2",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Science-fiction",
+      "explication": "Spock a notamment des oreilles pointues, un signe de son ascendance vulcaine.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-487:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel membre de l’équipage de Kirk, à moitié vulcain, a les oreilles pointues dans Star Trek ?",
+      "choix": [
+        "Scotty",
+        "Sulu",
+        "McCoy",
+        "Spock"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oq-426-2",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Dessins animés",
+      "explication": "En version française, le jeune dresseur qui fait équipe avec Pikachu s’appelle Sacha.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-426:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le prénom français du dresseur qui voyage avec Pikachu dans la série Pokémon d’origine ?",
+      "choix": [
+        "Sacha",
+        "Pierre",
+        "James",
+        "Régis"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oq-602-3",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Science-fiction",
+      "explication": "Jean-Luc Picard commande l’Enterprise dans Star Trek : La Nouvelle Génération.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-602:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le prénom du capitaine Picard dans Star Trek : La Nouvelle Génération ?",
+      "choix": [
+        "Jean-Paul",
+        "Jean-Luc",
+        "Jean-Marc",
+        "Jean-Claude"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-31-7",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Science-fiction",
+      "explication": "Gillian Anderson joue Dana Scully face à David Duchovny dans le rôle de Fox Mulder.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-31:7",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle actrice incarne Dana Scully dans X-Files ?",
+      "choix": [
+        "Gillian Anderson",
+        "Lucy Lawless",
+        "Sarah Michelle Gellar",
+        "Jennifer Garner"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Anderson"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-147-7",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Séries policières",
+      "explication": "Columbo est lieutenant à la brigade criminelle de Los Angeles.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-147:7",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel grade porte Columbo, joué par Peter Falk dans la série américaine ?",
+      "choix": [
+        "Lieutenant",
+        "Capitaine",
+        "Sergent",
+        "Commandant"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-267-4",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Séries policières",
+      "explication": "Le masque des braqueurs figure le visage de Salvador Dalí, notamment sa moustache.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-267:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "De quel artiste les braqueurs de La Casa de Papel portent-ils le visage en guise de masque ?",
+      "choix": [
+        "Pablo Picasso",
+        "Joan Miró",
+        "René Magritte",
+        "Salvador Dalí"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Dalí"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oq-669-4",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Science-fiction",
+      "explication": "Millie Bobby Brown incarne Eleven, appelée Onze dans la version française.",
+      "tags": [],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-public-669:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel personnage Millie Bobby Brown interprète-t-elle dans Stranger Things ?",
+      "choix": [
+        "Max",
+        "Nancy",
+        "Eleven",
+        "Robin"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-41-1",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Game of Thrones",
+      "explication": "Le loup est l’emblème des Stark, le cerf celui des Baratheon et le dragon celui des Targaryen.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-41:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel animal figure sur le blason de la maison Lannister ?",
+      "choix": [
+        "Un lion",
+        "Un loup",
+        "Un cerf",
+        "Un dragon"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Lion"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-41-5",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Game of Thrones",
+      "explication": "Sa mort sur ordre du roi Joffrey a surpris de nombreux spectateurs.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-41:5",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Comment meurt Ned Stark à la fin de la première saison ?",
+      "choix": [
+        "Pendu",
+        "Poignardé",
+        "Décapité",
+        "Brûlé vif"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Décapité"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-41-6",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Game of Thrones",
+      "explication": "Haut de 700 pieds, il protège les Sept Couronnes de ce qui vit au-delà.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-41:6",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle immense muraille de glace la Garde de Nuit défend-elle ?",
+      "choix": [
+        "Le Donjon Rouge",
+        "Les Jumeaux",
+        "Harrenhal",
+        "Le Mur"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Mur"
+      ],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-41-7",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Game of Thrones",
+      "explication": "Castral Roc est le fief des Lannister et Peyredragon celui des Targaryen.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-41:7",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel château du Nord est le siège de la famille Stark ?",
+      "choix": [
+        "Port-Réal",
+        "Castral Roc",
+        "Winterfell",
+        "Peyredragon"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-41-8",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Game of Thrones",
+      "explication": "Elle est l’épouse du roi Robert Baratheon.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-41:8",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel titre porte Cersei Lannister au début de la série ?",
+      "choix": [
+        "Reine",
+        "Duchesse",
+        "Princesse",
+        "Main du roi"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-41-9",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Game of Thrones",
+      "explication": "Joffrey rompt ces fiançailles pour épouser Margaery Tyrell.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-41:9",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle jeune fille est d’abord fiancée au prince Joffrey ?",
+      "choix": [
+        "Sansa Stark",
+        "Arya Stark",
+        "Daenerys Targaryen",
+        "Margaery Tyrell"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-41-17",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Game of Thrones",
+      "explication": "On les appelle aussi les « corneilles ».",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-41:17",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quelle couleur sont vêtus les frères de la Garde de Nuit ?",
+      "choix": [
+        "Rouge",
+        "Blanc",
+        "Noir",
+        "Vert"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Noir"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-41-10",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Game of Thrones",
+      "explication": "Bran avait surpris Jaime avec sa sœur Cersei.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-41:10",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel enfant Stark Jaime Lannister pousse-t-il du haut d’une tour ?",
+      "choix": [
+        "Rickon",
+        "Robb",
+        "Bran",
+        "Arya"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Brandon"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-41-11",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Game of Thrones",
+      "explication": "Il a été bâti par la dynastie Targaryen.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-41:11",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle forteresse domine Port-Réal et abrite le Trône de fer ?",
+      "choix": [
+        "Les Murmures",
+        "Pointe-Vive",
+        "Fort Jaune",
+        "Le Donjon Rouge"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-41-18",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Game of Thrones",
+      "explication": "Grand-mère de Margaery, elle est connue pour ses répliques cinglantes.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-41:18",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qui est surnommée « la Reine des Épines » ?",
+      "choix": [
+        "Lysa Arryn",
+        "Olenna Tyrell",
+        "Cersei Lannister",
+        "Catelyn Stark"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Olenna"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-41-23",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Game of Thrones",
+      "explication": "Fantôme est le loup de Jon, Nymeria celui d’Arya et Vent Gris celui de Robb.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-41:23",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Comment s’appelle le loup géant de Bran Stark ?",
+      "choix": [
+        "Fantôme",
+        "Été",
+        "Nymeria",
+        "Vent Gris"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-41-28",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Game of Thrones",
+      "explication": "Il héberge parfois la Garde de Nuit dans son donjon et épouse ses propres filles.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-41:28",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qui est Craster ?",
+      "choix": [
+        "Un roi des Sept Couronnes",
+        "Un mestre de la Citadelle",
+        "Un frère de la Garde de Nuit",
+        "Un sauvageon vivant au-delà du Mur"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-41-15",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Game of Thrones",
+      "explication": "Tour Ombreuse et Fort-Levant sont les deux autres forts encore occupés.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-41:15",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel château du Mur sert de quartier général à la Garde de Nuit ?",
+      "choix": [
+        "Châteaunoir",
+        "Tour Ombreuse",
+        "Fort-Levant",
+        "Noirlac"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-oqh-41-16",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Game of Thrones",
+      "explication": "La corneille à trois yeux guide Bran vers ses pouvoirs de vision.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-41:16",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel animal à trois yeux apparaît dans les rêves de Bran ?",
+      "choix": [
+        "Une corneille",
+        "Un serpent",
+        "Un dragon",
+        "Une louve"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Corbeau",
+        "Corneille"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-41-21",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Game of Thrones",
+      "explication": "Il commande les patrouilles qui s’aventurent au-delà du Mur.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-41:21",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel titre Benjen Stark porte-t-il dans la Garde de Nuit ?",
+      "choix": [
+        "Premier Patrouilleur",
+        "Premier Constructeur",
+        "Lord Commandant",
+        "Maître d’armes"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-41-26",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Game of Thrones",
+      "explication": "Doreah trahira plus tard Daenerys à Qarth.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-41:26",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle servante enseigne à Daenerys l’art de séduire Khal Drogo ?",
+      "choix": [
+        "Missandei",
+        "Jhiqui",
+        "Doreah",
+        "Irri"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-41-27",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Game of Thrones",
+      "explication": "Arya inscrit dès lors le Limier sur sa liste de vengeance.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-41:27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qui tue Mycah, le fils du boucher, sur ordre de la reine ?",
+      "choix": [
+        "Sandor Clegane",
+        "Jorah Mormont",
+        "Jory Cassel",
+        "Ilyn Payne"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Le Limier"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-41-30",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Game of Thrones",
+      "explication": "Thoros sert le Maître de la Lumière, comme Mélisandre.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-41:30",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel prêtre rouge ramène plusieurs fois Beric Dondarrion à la vie ?",
+      "choix": [
+        "Thoros de Myr",
+        "Mélisandre",
+        "Qyburn",
+        "Moqorro"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Thoros"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-31-1",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Science-fiction",
+      "explication": "Ils sont chargés des affaires non classées, les « X-Files ».",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-31:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Pour quel service travaillent les agents Mulder et Scully dans X-Files ?",
+      "choix": [
+        "La NSA",
+        "La CIA",
+        "La police de New York",
+        "Le FBI"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Le FBI"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-31-5",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Science-fiction",
+      "explication": "Ses connaissances médicales en font la sceptique du duo.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-31:5",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel métier Dana Scully exerçait-elle avant de rejoindre le FBI ?",
+      "choix": [
+        "Photographe",
+        "Médecin",
+        "Avocate",
+        "Architecte"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Médecin"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-18-3",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Science-fiction",
+      "explication": "Leonard Nimoy joue Spock et DeForest Kelley le docteur McCoy.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-18:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel acteur incarne le capitaine Kirk dans la série Star Trek originale ?",
+      "choix": [
+        "DeForest Kelley",
+        "William Shatner",
+        "Leonard Nimoy",
+        "James Doohan"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Shatner"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-18-2",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Science-fiction",
+      "explication": "Certains fans préfèrent le terme « Trekkers ».",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-18:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Comment appelle-t-on les fans de Star Trek ?",
+      "choix": [
+        "Les Spockies",
+        "Les Starfans",
+        "Les Trekkies",
+        "Les Galaxiens"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Trekkers",
+        "Trekkie"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-18-5",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Science-fiction",
+      "explication": "« Beam me up, Scotty » est devenu une réplique culte.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-18:5",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel appareil permet aux personnages de Star Trek de passer du vaisseau à une planète en se dématérialisant ?",
+      "choix": [
+        "Le tricordeur",
+        "Le phaseur",
+        "Le réplicateur",
+        "Le téléporteur"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Téléporteur"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-18-10",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Science-fiction",
+      "explication": "Il est incarné par James Doohan.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-18:10",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Comment est surnommé l’ingénieur écossais de l’Enterprise ?",
+      "choix": [
+        "Benny",
+        "Scotty",
+        "Vinny",
+        "Jimmy"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Montgomery Scott"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-31-2",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Science-fiction",
+      "explication": "Le directeur adjoint Skinner finit par devenir leur allié.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-31:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qui est le supérieur direct de Mulder et Scully ?",
+      "choix": [
+        "Alex Krycek",
+        "Walter Skinner",
+        "John Doggett",
+        "Jeffrey Spender"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Skinner"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-31-9",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Science-fiction",
+      "explication": "Il avait incarné le T-1000 dans Terminator 2.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-31:9",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel acteur rejoint X-Files dans le rôle de l’agent Doggett après le départ de David Duchovny ?",
+      "choix": [
+        "Robert Downey Jr.",
+        "Robert Wagner",
+        "Robert Pattinson",
+        "Robert Patrick"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Patrick"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-31-14",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Science-fiction",
+      "explication": "Mulder est persuadé qu’elle a été enlevée par des extraterrestres quand il avait douze ans.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-31:14",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel est le prénom de la sœur disparue de Fox Mulder ?",
+      "choix": [
+        "Alicia",
+        "Joanna",
+        "Rita",
+        "Samantha"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-31-17",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Science-fiction",
+      "explication": "Il est amputé par des miliciens russes, au goulag.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-31:17",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel agent double perd un bras dans X-Files ?",
+      "choix": [
+        "Walter Skinner",
+        "Agent Pendrell",
+        "Alex Krycek",
+        "Jeffrey Spender"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-18-17",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Science-fiction",
+      "explication": "Il peut être réglé pour étourdir ou pour tuer.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-18:17",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle arme à faisceau d’énergie utilisent les membres de Starfleet ?",
+      "choix": [
+        "Le phaseur",
+        "Le blaster",
+        "Le sabre laser",
+        "Le pistolet à protons"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-18-19",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Science-fiction",
+      "explication": "La langue klingonne a été entièrement créée par le linguiste Marc Okrand.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-18:19",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel peuple guerrier vient de la planète Qo’noS, aussi appelée Kronos ?",
+      "choix": [
+        "Les Borgs",
+        "Les Klingons",
+        "Les Romuliens",
+        "Les Vulcains"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Klingon"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-18-9",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Science-fiction",
+      "explication": "Chris Pine y joue le jeune capitaine Kirk.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-18:9",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel acteur reprend le rôle de Spock dans les films Star Trek à partir de 2009 ?",
+      "choix": [
+        "Chris Pine",
+        "Zachary Quinto",
+        "Avery Brooks",
+        "Jonathan Frakes"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Quinto"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-18-7",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Science-fiction",
+      "explication": "Ricardo Montalbán y reprend son rôle de la série originale.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-18:7",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel est le sous-titre du deuxième film Star Trek, sorti en 1982 ?",
+      "choix": [
+        "Premier Contact",
+        "Terre inconnue",
+        "Retour sur Terre",
+        "La Colère de Khan"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Khan"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-18-22",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Science-fiction",
+      "explication": "« La résistance est inutile » est leur devise.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-18:22",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle espèce mi-organique mi-mécanique « assimile » les autres civilisations ?",
+      "choix": [
+        "Les Borgs",
+        "Les Klingons",
+        "Les Andoriens",
+        "Les Romuliens"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Borg"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-18-27",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Science-fiction",
+      "explication": "Data rêve de devenir humain.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-18:27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Comment s’appelle l’androïde de Star Trek : La Nouvelle Génération ?",
+      "choix": [
+        "Worf",
+        "Data",
+        "Soong",
+        "Q"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-18-24",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Science-fiction",
+      "explication": "Nyota est le prénom d’Uhura et Hikaru celui de Sulu.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-18:24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel est le prénom de Chekov, l’officier russe de l’Enterprise ?",
+      "choix": [
+        "Nyota",
+        "Hikaru",
+        "Pavel",
+        "Montgomery"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-31-19",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Science-fiction",
+      "explication": "Le nom vient d’un harponneur de Moby Dick, le roman préféré de Scully.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-31:19",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Comment s’appelle le chien de Dana Scully ?",
+      "choix": [
+        "Fox",
+        "Bobby",
+        "Queequeg",
+        "Achab"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-31-21",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Science-fiction",
+      "explication": "Ils ont eu droit à leur propre série dérivée en 2001.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-31:21",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Comment surnomme-t-on les trois amis paranoïaques de Mulder ?",
+      "choix": [
+        "Les Lone Rangers",
+        "Les Lone Gunmen",
+        "Les Lone Stars",
+        "Les Lone Riders"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Lone Gunmen"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-31-27",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Science-fiction",
+      "explication": "Il reprend la devise « Trust no one », « Ne faites confiance à personne ».",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-31:27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel est le mot de passe de l’ordinateur de Mulder ?",
+      "choix": [
+        "Samantha",
+        "IWantToBelieve",
+        "Scully",
+        "TrustNo1"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [
+        "Trust no one"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-114-1",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Dessins animés",
+      "explication": "Il vit dans un ananas, au fond de l’océan, à Bikini Bottom.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-114:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel animal marin est Bob l’éponge ?",
+      "choix": [
+        "Une palourde",
+        "Une étoile de mer",
+        "Un hippocampe",
+        "Une éponge de mer"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Éponge"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-114-6",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Dessins animés",
+      "explication": "Ce crabe avare ne pense qu’à l’argent.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-114:6",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qui est le patron de Bob l’éponge au Crabe Croustillant ?",
+      "choix": [
+        "M. Krabs",
+        "Plankton",
+        "Carlo Tentacule",
+        "Neptune"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Krabs"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-114-7",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Dessins animés",
+      "explication": "Elle porte une combinaison de plongée et un casque rempli d’air.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-114:7",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel écureuil, venu du Texas, vit sous l’eau dans un dôme avec Bob l’éponge comme voisin ?",
+      "choix": [
+        "Carlo",
+        "Patrick",
+        "Sandy",
+        "Plankton"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-114-8",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Dessins animés",
+      "explication": "Patrick vit sous un rocher, à côté de chez Bob.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-114:8",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quelle couleur est Patrick, l’étoile de mer meilleur ami de Bob ?",
+      "choix": [
+        "Rose",
+        "Jaune",
+        "Verte",
+        "Bleue"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Rose"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-114-10",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Dessins animés",
+      "explication": "Gary se comporte comme un chat domestique.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-114:10",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel cri pousse Gary, l’escargot de Bob l’éponge ?",
+      "choix": [
+        "Meuh",
+        "Ouaf",
+        "Bêê",
+        "Miaou"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Miaou"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-114-3",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 1,
+      "sousTheme": "Dessins animés",
+      "explication": "La série est devenue la plus regardée de la chaîne.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-114:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Sur quelle chaîne américaine Bob l’éponge a-t-il été diffusé pour la première fois, en 1999 ?",
+      "choix": [
+        "Cartoon Network",
+        "Nickelodeon",
+        "CBS",
+        "Fox"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-oqh-114-11",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Dessins animés",
+      "explication": "Plankton tente sans cesse d’en voler la recette secrète.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-114:11",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel est le célèbre hamburger vendu au Crabe Croustillant ?",
+      "choix": [
+        "Le pâté de crabe",
+        "Le burger aux huîtres",
+        "Le Neptune burger",
+        "Le sandwich au varech"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Krabby Patty",
+        "Pâté de crabe"
+      ],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-114-13",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Dessins animés",
+      "explication": "Il enseignait la biologie marine avant de devenir animateur.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-114:13",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel ancien biologiste marin a créé Bob l’éponge ?",
+      "choix": [
+        "Matt Groening",
+        "Stephen Hillenburg",
+        "Seth MacFarlane",
+        "Genndy Tartakovsky"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Hillenburg"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-114-15",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Dessins animés",
+      "explication": "Ce poisson-globe gonfle à chaque fois que Bob a un accident.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-114:15",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qui dirige l’auto-école où Bob l’éponge échoue sans cesse à son permis ?",
+      "choix": [
+        "Mme Puff",
+        "Sandy",
+        "Pearl",
+        "M. Krabs"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Madame Puff"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-114-12",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Dessins animés",
+      "explication": "Le nom était déjà déposé pour une marque de serpillière.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-114:12",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel nom anglais Bob l’éponge portait-il dans les premiers projets de son créateur ?",
+      "choix": [
+        "SpongeLarry",
+        "SpongeBoy",
+        "SpongeKid",
+        "SpongeFred"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-oqh-114-19",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Dessins animés",
+      "explication": "Carlo est caissier au Crabe Croustillant.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-114:19",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel voisin grincheux de Bob joue de la clarinette et peint des autoportraits ?",
+      "choix": [
+        "Plankton",
+        "Patrick",
+        "Carlo Tentacule",
+        "L’Homme-Sirène"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Carlo"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-114-9",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 2,
+      "sousTheme": "Dessins animés",
+      "explication": "Ils s’affrontent régulièrement avec gants et casques.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-114:9",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel sport de combat Bob l’éponge pratique-t-il avec Sandy ?",
+      "choix": [
+        "Le judo",
+        "La boxe",
+        "L’escrime",
+        "Le karaté"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Karaté"
+      ],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-oqh-114-24",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Dessins animés",
+      "explication": "Karen est l’ordinateur, épouse de Plankton.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-114:24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Comment s’appelle la fille de M. Krabs, qui est une baleine ?",
+      "choix": [
+        "Sharon",
+        "Pearl",
+        "Vanessa",
+        "Karen"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-114-27",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Dessins animés",
+      "explication": "Patchy présente des séquences en prises de vues réelles autour de la série.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-114:27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Comment s’appelle le perroquet de Patchy le pirate ?",
+      "choix": [
+        "Looney",
+        "Nutty",
+        "Marbles",
+        "Potty"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-oqh-114-30",
+      "type": "qcm",
+      "theme": "series-tv",
+      "niveau": 3,
+      "sousTheme": "Dessins animés",
+      "explication": "Il vit dans une maison de retraite avec son acolyte, Bernard l’Ermite.",
+      "tags": [
+        "connaissance-ia",
+        "theme-precis"
+      ],
+      "origine": {
+        "source": "openquizzdb",
+        "ref": "oq-historique-114:30",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel super-héros à la retraite possède un bateau invisible ?",
+      "choix": [
+        "L’Homme-Sirène",
+        "Bernard l’Ermite",
+        "Patrick",
+        "Plankton"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    }
+  ]
+}

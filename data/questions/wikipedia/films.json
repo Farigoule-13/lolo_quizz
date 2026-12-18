@@ -1,0 +1,4965 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "wikipedia-films",
+    "nom": "films",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC-BY-SA-4.0",
+    "attribution": "Wikipédia (Contributeurs de Wikipédia (Oscar du meilleur film); Contributeurs de Wikipédia — César du meilleur film; Contributeurs de Wikipédia — Palme d’or), questions adaptées pour Quiz Party. Contributeurs de Wikipédia (Oscar du meilleur film), https://fr.wikipedia.org/w/index.php?title=Oscar_du_meilleur_film&oldid=241778697 ; sélection et formulations françaises adaptées. https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://fr.wikipedia.org/",
+    "importeLe": "2026-12-15"
+  },
+  "questions": [
+    {
+      "id": "qp-palmares-osc-1",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Les Ailes a remporté l’Oscar du meilleur film à la 1re cérémonie des Oscars en 1929.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 1re cérémonie des Oscars, en 1929 ?",
+      "choix": [
+        "L'Heure suprême",
+        "Les Ailes",
+        "The Racket",
+        "Broadway Melody"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Wings"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-2",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Broadway Melody a remporté l’Oscar du meilleur film à la 2e cérémonie des Oscars en 1930.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 2e cérémonie des Oscars, en 1930 ?",
+      "choix": [
+        "Broadway Melody",
+        "À l'ouest rien de nouveau",
+        "Les Ailes",
+        "La Ruée vers l'Ouest"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "The Broadway Melody"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-3",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "À l'ouest rien de nouveau a remporté l’Oscar du meilleur film à la 3e cérémonie des Oscars en 1930.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "À l'ouest rien de nouveau a remporté l’Oscar du meilleur film à la 3e cérémonie des Oscars en 1930.",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-osc-4",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "La Ruée vers l'Ouest a remporté l’Oscar du meilleur film à la 4e cérémonie des Oscars en 1931.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 4e cérémonie des Oscars, en 1931 ?",
+      "choix": [
+        "East Lynne",
+        "La Ruée vers l'Ouest",
+        "The Front Page",
+        "Skippy"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Cimarron"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-5",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Grand Hotel a remporté l’Oscar du meilleur film à la 5e cérémonie des Oscars en 1932.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:5",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 5e cérémonie des Oscars, en 1932 ?",
+      "choix": [
+        "Arrowsmith",
+        "Bad Girl",
+        "Le Champion",
+        "Grand Hotel"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-6",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Cavalcade a remporté l’Oscar du meilleur film à la 6e cérémonie des Oscars en 1934.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:6",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "42e Rue a remporté l’Oscar du meilleur film à la 6e cérémonie des Oscars en 1934.",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-osc-7",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "New York-Miami a remporté l’Oscar du meilleur film à la 7e cérémonie des Oscars en 1935.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:7",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 7e cérémonie des Oscars, en 1935 ?",
+      "choix": [
+        "Cléopâtre",
+        "Images de la vie",
+        "L'Introuvable",
+        "New York-Miami"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "It Happened One Night"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-8",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Les Révoltés du Bounty a remporté l’Oscar du meilleur film à la 8e cérémonie des Oscars en 1936.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:8",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 8e cérémonie des Oscars, en 1936 ?",
+      "choix": [
+        "Broadway Melody 1936",
+        "Les Révoltés du Bounty",
+        "Capitaine Blood",
+        "Le Danseur du dessus"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Mutiny on the Bounty"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-9",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Le Grand Ziegfeld a remporté l’Oscar du meilleur film à la 9e cérémonie des Oscars en 1937.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:9",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 9e cérémonie des Oscars, en 1937 ?",
+      "choix": [
+        "Anthony Adverse",
+        "L'Extravagant Mr. Deeds",
+        "Une fine mouche",
+        "Le Grand Ziegfeld"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "The Great Ziegfeld"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-10",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "La Vie d'Émile Zola a remporté l’Oscar du meilleur film à la 10e cérémonie des Oscars en 1938.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:10",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 10e cérémonie des Oscars, en 1938 ?",
+      "choix": [
+        "Capitaines courageux",
+        "Cette sacrée vérité",
+        "La Vie d'Émile Zola",
+        "Deanna et ses boys"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "The Life of Emile Zola"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-11",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Vous ne l'emporterez pas avec vous a remporté l’Oscar du meilleur film à la 11e cérémonie des Oscars en 1939.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:11",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Vous ne l'emporterez pas avec vous a remporté l’Oscar du meilleur film à la 11e cérémonie des Oscars en 1939.",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-osc-12",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Autant en emporte le vent a remporté l’Oscar du meilleur film à la 12e cérémonie des Oscars en 1940.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:12",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 12e cérémonie des Oscars, en 1940 ?",
+      "choix": [
+        "Autant en emporte le vent",
+        "Au revoir Mr. Chips",
+        "La Chevauchée fantastique",
+        "Elle et lui"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Gone with the Wind"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-13",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Rebecca a remporté l’Oscar du meilleur film à la 13e cérémonie des Oscars en 1941.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:13",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 13e cérémonie des Oscars, en 1941 ?",
+      "choix": [
+        "Rebecca",
+        "Correspondant 17",
+        "Le Dictateur",
+        "L'Étrangère"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-14",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Qu'elle était verte ma vallée a remporté l’Oscar du meilleur film à la 14e cérémonie des Oscars en 1942.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:14",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Citizen Kane a remporté l’Oscar du meilleur film à la 14e cérémonie des Oscars en 1942.",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-osc-15",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Madame Miniver a remporté l’Oscar du meilleur film à la 15e cérémonie des Oscars en 1943.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:15",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 15e cérémonie des Oscars, en 1943 ?",
+      "choix": [
+        "49e Parallèle",
+        "Madame Miniver",
+        "Crimes sans châtiment",
+        "Enfants en exil"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Mrs. Miniver"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-16",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Casablanca a remporté l’Oscar du meilleur film à la 16e cérémonie des Oscars en 1944.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:16",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 16e cérémonie des Oscars, en 1944 ?",
+      "choix": [
+        "Ceux qui servent en mer",
+        "Casablanca",
+        "Le Chant de Bernadette",
+        "Le ciel peut attendre"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-17",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "La Route semée d'étoiles a remporté l’Oscar du meilleur film à la 17e cérémonie des Oscars en 1945.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:17",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 17e cérémonie des Oscars, en 1945 ?",
+      "choix": [
+        "Assurance sur la mort",
+        "Depuis ton départ",
+        "La Route semée d'étoiles",
+        "Hantise"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Going My Way"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-18",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Le Poison a remporté l’Oscar du meilleur film à la 18e cérémonie des Oscars en 1946.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:18",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 18e cérémonie des Oscars, en 1946 ?",
+      "choix": [
+        "Les Cloches de Sainte-Marie",
+        "Escale à Hollywood",
+        "La Maison du docteur Edwardes",
+        "Le Poison"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "The Lost Weekend"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-19",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Les Plus Belles Années de notre vie a remporté l’Oscar du meilleur film à la 19e cérémonie des Oscars en 1947.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:19",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Les Plus Belles Années de notre vie a remporté l’Oscar du meilleur film à la 19e cérémonie des Oscars en 1947.",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-osc-20",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Le Mur invisible a remporté l’Oscar du meilleur film à la 20e cérémonie des Oscars en 1948.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:20",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 20e cérémonie des Oscars, en 1948 ?",
+      "choix": [
+        "Le Mur invisible",
+        "Feux croisés",
+        "Les Grandes Espérances",
+        "Honni soit qui mal y pense"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Gentleman's Agreement"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-21",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Hamlet a remporté l’Oscar du meilleur film à la 21e cérémonie des Oscars en 1949.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:21",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 21e cérémonie des Oscars, en 1949 ?",
+      "choix": [
+        "Johnny Belinda",
+        "Les Chaussons rouges",
+        "Hamlet",
+        "La Fosse aux serpents"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-22",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Les Fous du roi a remporté l’Oscar du meilleur film à la 22e cérémonie des Oscars en 1950.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:22",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Bastogne a remporté l’Oscar du meilleur film à la 22e cérémonie des Oscars en 1950.",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-osc-23",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Ève a remporté l’Oscar du meilleur film à la 23e cérémonie des Oscars en 1951.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:23",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 23e cérémonie des Oscars, en 1951 ?",
+      "choix": [
+        "Boulevard du crépuscule",
+        "Comment l'esprit vient aux femmes",
+        "Ève",
+        "Les Mines du roi Salomon"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "All about Eve"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-24",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Un Américain à Paris a remporté l’Oscar du meilleur film à la 24e cérémonie des Oscars en 1952.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 24e cérémonie des Oscars, en 1952 ?",
+      "choix": [
+        "Un Américain à Paris",
+        "Quo Vadis",
+        "Le Traître",
+        "Un tramway nommé Désir"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "An American in Paris"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-25",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Sous le plus grand chapiteau du monde a remporté l’Oscar du meilleur film à la 25e cérémonie des Oscars en 1953.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:25",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 25e cérémonie des Oscars, en 1953 ?",
+      "choix": [
+        "L'Homme tranquille",
+        "Sous le plus grand chapiteau du monde",
+        "Ivanhoé",
+        "Moulin Rouge"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [
+        "The Greatest Show on Earth"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-26",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Tant qu'il y aura des hommes a remporté l’Oscar du meilleur film à la 26e cérémonie des Oscars en 1954.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:26",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 26e cérémonie des Oscars, en 1954 ?",
+      "choix": [
+        "L'Homme des vallées perdues",
+        "Jules César",
+        "Tant qu'il y aura des hommes",
+        "La Tunique"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "From Here to Eternity"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-27",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Sur les quais a remporté l’Oscar du meilleur film à la 27e cérémonie des Oscars en 1955.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Sur les quais a remporté l’Oscar du meilleur film à la 27e cérémonie des Oscars en 1955.",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-osc-28",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Marty a remporté l’Oscar du meilleur film à la 28e cérémonie des Oscars en 1956.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:28",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 28e cérémonie des Oscars, en 1956 ?",
+      "choix": [
+        "Marty",
+        "La Colline de l'adieu",
+        "Permission jusqu'à l'aube",
+        "Picnic"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-29",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Le Tour du monde en quatre-vingts jours a remporté l’Oscar du meilleur film à la 29e cérémonie des Oscars en 1957.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:29",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 29e cérémonie des Oscars, en 1957 ?",
+      "choix": [
+        "Les Dix Commandements",
+        "Géant",
+        "Le Tour du monde en quatre-vingts jours",
+        "La Loi du Seigneur"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [
+        "Around the World in 80 Days"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-30",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Le Pont de la rivière Kwaï a remporté l’Oscar du meilleur film à la 30e cérémonie des Oscars en 1958.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:30",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Douze Hommes en colère a remporté l’Oscar du meilleur film à la 30e cérémonie des Oscars en 1958.",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-osc-31",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Gigi a remporté l’Oscar du meilleur film à la 31e cérémonie des Oscars en 1959.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:31",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 31e cérémonie des Oscars, en 1959 ?",
+      "choix": [
+        "La Chaîne",
+        "La Chatte sur un toit brûlant",
+        "Gigi",
+        "Ma tante"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-32",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Ben-Hur a remporté l’Oscar du meilleur film à la 32e cérémonie des Oscars en 1960.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:32",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 32e cérémonie des Oscars, en 1960 ?",
+      "choix": [
+        "Ben-Hur",
+        "Au risque de se perdre",
+        "Autopsie d'un meurtre",
+        "Les Chemins de la haute ville"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-33",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "La Garçonnière a remporté l’Oscar du meilleur film à la 33e cérémonie des Oscars en 1961.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:33",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 33e cérémonie des Oscars, en 1961 ?",
+      "choix": [
+        "Alamo",
+        "Amants et Fils",
+        "Elmer Gantry le charlatan",
+        "La Garçonnière"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "The Apartment"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-34",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "West Side Story a remporté l’Oscar du meilleur film à la 34e cérémonie des Oscars en 1962.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:34",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 34e cérémonie des Oscars, en 1962 ?",
+      "choix": [
+        "L'Arnaqueur",
+        "Les Canons de Navarone",
+        "West Side Story",
+        "Fanny"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-35",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Lawrence d'Arabie a remporté l’Oscar du meilleur film à la 35e cérémonie des Oscars en 1963.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:35",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Lawrence d'Arabie a remporté l’Oscar du meilleur film à la 35e cérémonie des Oscars en 1963.",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-osc-36",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Tom Jones a remporté l’Oscar du meilleur film à la 36e cérémonie des Oscars en 1964.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:36",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 36e cérémonie des Oscars, en 1964 ?",
+      "choix": [
+        "America, America",
+        "Cléopâtre",
+        "La Conquête de l'Ouest",
+        "Tom Jones"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-37",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "My Fair Lady a remporté l’Oscar du meilleur film à la 37e cérémonie des Oscars en 1965.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:37",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 37e cérémonie des Oscars, en 1965 ?",
+      "choix": [
+        "Becket",
+        "Docteur Folamour",
+        "My Fair Lady",
+        "Mary Poppins"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-38",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "La Mélodie du bonheur a remporté l’Oscar du meilleur film à la 38e cérémonie des Oscars en 1966.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:38",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Darling chérie a remporté l’Oscar du meilleur film à la 38e cérémonie des Oscars en 1966.",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-osc-39",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Un homme pour l'éternité a remporté l’Oscar du meilleur film à la 39e cérémonie des Oscars en 1967.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:39",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 39e cérémonie des Oscars, en 1967 ?",
+      "choix": [
+        "Un homme pour l'éternité",
+        "Alfie le dragueur",
+        "La Canonnière du Yang-Tsé",
+        "Qui a peur de Virginia Woolf ?"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "A Man for All Seasons"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-40",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Dans la chaleur de la nuit a remporté l’Oscar du meilleur film à la 40e cérémonie des Oscars en 1968.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:40",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 40e cérémonie des Oscars, en 1968 ?",
+      "choix": [
+        "Dans la chaleur de la nuit",
+        "Bonnie et Clyde",
+        "Devine qui vient dîner...",
+        "L'Extravagant Docteur Dolittle"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "In the Heat of the Night"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-41",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Oliver ! a remporté l’Oscar du meilleur film à la 41e cérémonie des Oscars en 1969.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:41",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 41e cérémonie des Oscars, en 1969 ?",
+      "choix": [
+        "Funny Girl",
+        "Le Lion en hiver",
+        "Rachel, Rachel",
+        "Oliver !"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-42",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Macadam Cowboy a remporté l’Oscar du meilleur film à la 42e cérémonie des Oscars en 1970.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:42",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 42e cérémonie des Oscars, en 1970 ?",
+      "choix": [
+        "Macadam Cowboy",
+        "Anne des mille jours",
+        "Butch Cassidy et le Kid",
+        "Hello, Dolly !"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Midnight Cowboy"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-43",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Patton a remporté l’Oscar du meilleur film à la 43e cérémonie des Oscars en 1971.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:43",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Patton a remporté l’Oscar du meilleur film à la 43e cérémonie des Oscars en 1971.",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-osc-44",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "French Connection a remporté l’Oscar du meilleur film à la 44e cérémonie des Oscars en 1972.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:44",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 44e cérémonie des Oscars, en 1972 ?",
+      "choix": [
+        "La Dernière Séance",
+        "Nicolas et Alexandra",
+        "Orange mécanique",
+        "French Connection"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "The French Connection"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-45",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Le Parrain a remporté l’Oscar du meilleur film à la 45e cérémonie des Oscars en 1973.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:45",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 45e cérémonie des Oscars, en 1973 ?",
+      "choix": [
+        "Cabaret",
+        "Le Parrain",
+        "Délivrance",
+        "Les Émigrants"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "The Godfather"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-46",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "L'Arnaque a remporté l’Oscar du meilleur film à la 46e cérémonie des Oscars en 1974.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:46",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "American Graffiti a remporté l’Oscar du meilleur film à la 46e cérémonie des Oscars en 1974.",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-osc-47",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Le Parrain, 2e partie a remporté l’Oscar du meilleur film à la 47e cérémonie des Oscars en 1975.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:47",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 47e cérémonie des Oscars, en 1975 ?",
+      "choix": [
+        "Chinatown",
+        "Conversation secrète",
+        "Le Parrain, 2e partie",
+        "Lenny"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "The Godfather Part II"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-48",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Vol au-dessus d'un nid de coucou a remporté l’Oscar du meilleur film à la 48e cérémonie des Oscars en 1976.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:48",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 48e cérémonie des Oscars, en 1976 ?",
+      "choix": [
+        "Barry Lyndon",
+        "Les Dents de la mer",
+        "Vol au-dessus d'un nid de coucou",
+        "Nashville"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "One Flew over the Cuckoo's Nest"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-49",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Rocky a remporté l’Oscar du meilleur film à la 49e cérémonie des Oscars en 1977.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:49",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 49e cérémonie des Oscars, en 1977 ?",
+      "choix": [
+        "Rocky",
+        "En route pour la gloire",
+        "Les Hommes du président",
+        "Network : Main basse sur la télévision"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-50",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Annie Hall a remporté l’Oscar du meilleur film à la 50e cérémonie des Oscars en 1978.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:50",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 50e cérémonie des Oscars, en 1978 ?",
+      "choix": [
+        "Julia",
+        "Star Wars",
+        "Annie Hall",
+        "Adieu, je reste"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-51",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Voyage au bout de l'enfer a remporté l’Oscar du meilleur film à la 51e cérémonie des Oscars en 1979.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:51",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Voyage au bout de l'enfer a remporté l’Oscar du meilleur film à la 51e cérémonie des Oscars en 1979.",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-osc-52",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Kramer contre Kramer a remporté l’Oscar du meilleur film à la 52e cérémonie des Oscars en 1980.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:52",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 52e cérémonie des Oscars, en 1980 ?",
+      "choix": [
+        "Apocalypse Now",
+        "La Bande des quatre",
+        "Kramer contre Kramer",
+        "Norma Rae"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Kramer vs. Kramer"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-53",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Des gens comme les autres a remporté l’Oscar du meilleur film à la 53e cérémonie des Oscars en 1981.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:53",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 53e cérémonie des Oscars, en 1981 ?",
+      "choix": [
+        "Elephant Man",
+        "Nashville Lady",
+        "Raging Bull",
+        "Des gens comme les autres"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Ordinary People"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-54",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Les Chariots de feu a remporté l’Oscar du meilleur film à la 54e cérémonie des Oscars en 1982.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:54",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Atlantic City a remporté l’Oscar du meilleur film à la 54e cérémonie des Oscars en 1982.",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-osc-55",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Gandhi a remporté l’Oscar du meilleur film à la 55e cérémonie des Oscars en 1983.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:55",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 55e cérémonie des Oscars, en 1983 ?",
+      "choix": [
+        "Gandhi",
+        "E.T., l'extra-terrestre",
+        "Missing",
+        "Tootsie"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-56",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Tendres Passions a remporté l’Oscar du meilleur film à la 56e cérémonie des Oscars en 1984.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:56",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 56e cérémonie des Oscars, en 1984 ?",
+      "choix": [
+        "Les Copains d'abord",
+        "L'Étoffe des héros",
+        "L'Habilleur",
+        "Tendres Passions"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Terms of Endearment"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-57",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Amadeus a remporté l’Oscar du meilleur film à la 57e cérémonie des Oscars en 1985.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:57",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 57e cérémonie des Oscars, en 1985 ?",
+      "choix": [
+        "A Soldier's Story",
+        "Amadeus",
+        "La Déchirure",
+        "La Route des Indes"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-58",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Out of Africa a remporté l’Oscar du meilleur film à la 58e cérémonie des Oscars en 1986.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:58",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 58e cérémonie des Oscars, en 1986 ?",
+      "choix": [
+        "Le Baiser de la femme araignée",
+        "La Couleur pourpre",
+        "Out of Africa",
+        "L'Honneur des Prizzi"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-59",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Platoon a remporté l’Oscar du meilleur film à la 59e cérémonie des Oscars en 1987.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:59",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Platoon a remporté l’Oscar du meilleur film à la 59e cérémonie des Oscars en 1987.",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-osc-60",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Le Dernier Empereur a remporté l’Oscar du meilleur film à la 60e cérémonie des Oscars en 1988.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:60",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 60e cérémonie des Oscars, en 1988 ?",
+      "choix": [
+        "Le Dernier Empereur",
+        "Broadcast News",
+        "Éclair de lune",
+        "Hope and Glory"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "L’ultimo imperatore"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-61",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Rain Man a remporté l’Oscar du meilleur film à la 61e cérémonie des Oscars en 1989.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:61",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 61e cérémonie des Oscars, en 1989 ?",
+      "choix": [
+        "Les Liaisons dangereuses",
+        "Mississippi Burning",
+        "Voyageur malgré lui",
+        "Rain Man"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-62",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Miss Daisy et son chauffeur a remporté l’Oscar du meilleur film à la 62e cérémonie des Oscars en 1990.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:62",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Le Cercle des poètes disparus a remporté l’Oscar du meilleur film à la 62e cérémonie des Oscars en 1990.",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-osc-63",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Danse avec les loups a remporté l’Oscar du meilleur film à la 63e cérémonie des Oscars en 1991.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:63",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 63e cérémonie des Oscars, en 1991 ?",
+      "choix": [
+        "Les Affranchis",
+        "Danse avec les loups",
+        "L'Éveil",
+        "Ghost"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Dances With Wolves"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-64",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Le Silence des agneaux a remporté l’Oscar du meilleur film à la 64e cérémonie des Oscars en 1992.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:64",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 64e cérémonie des Oscars, en 1992 ?",
+      "choix": [
+        "Le Silence des agneaux",
+        "La Belle et la Bête",
+        "Bugsy",
+        "JFK"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "The Silence of the Lambs"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-65",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Impitoyable a remporté l’Oscar du meilleur film à la 65e cérémonie des Oscars en 1993.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:65",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 65e cérémonie des Oscars, en 1993 ?",
+      "choix": [
+        "Impitoyable",
+        "The Crying Game",
+        "Des hommes d'honneur",
+        "Retour à Howards End"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Unforgiven"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-66",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "La Liste de Schindler a remporté l’Oscar du meilleur film à la 66e cérémonie des Oscars en 1994.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:66",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 66e cérémonie des Oscars, en 1994 ?",
+      "choix": [
+        "Au nom du père",
+        "La Liste de Schindler",
+        "Le Fugitif",
+        "La Leçon de piano"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Schindler's List"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-67",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Forrest Gump a remporté l’Oscar du meilleur film à la 67e cérémonie des Oscars en 1995.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:67",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Forrest Gump a remporté l’Oscar du meilleur film à la 67e cérémonie des Oscars en 1995.",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-osc-68",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Braveheart a remporté l’Oscar du meilleur film à la 68e cérémonie des Oscars en 1996.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:68",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 68e cérémonie des Oscars, en 1996 ?",
+      "choix": [
+        "Apollo 13",
+        "Babe, le cochon devenu berger",
+        "Braveheart",
+        "Le Facteur"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-69",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Le Patient anglais a remporté l’Oscar du meilleur film à la 69e cérémonie des Oscars en 1997.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:69",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 69e cérémonie des Oscars, en 1997 ?",
+      "choix": [
+        "Fargo",
+        "Le Patient anglais",
+        "Jerry Maguire",
+        "Secrets et Mensonges"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "The English Patient"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-70",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Titanic a remporté l’Oscar du meilleur film à la 70e cérémonie des Oscars en 1998.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:70",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "The Full Monty - Le Grand Jeu a remporté l’Oscar du meilleur film à la 70e cérémonie des Oscars en 1998.",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-osc-71",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Shakespeare in Love a remporté l’Oscar du meilleur film à la 71e cérémonie des Oscars en 1999.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:71",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 71e cérémonie des Oscars, en 1999 ?",
+      "choix": [
+        "Elizabeth",
+        "Shakespeare in Love",
+        "Il faut sauver le soldat Ryan",
+        "La Ligne rouge"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-72",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "American Beauty a remporté l’Oscar du meilleur film à la 72e cérémonie des Oscars en 2000.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:72",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 72e cérémonie des Oscars, en 2000 ?",
+      "choix": [
+        "American Beauty",
+        "L'Œuvre de Dieu, la part du Diable",
+        "La Ligne verte",
+        "Révélations"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-73",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Gladiator a remporté l’Oscar du meilleur film à la 73e cérémonie des Oscars en 2001.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:73",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 73e cérémonie des Oscars, en 2001 ?",
+      "choix": [
+        "Le Chocolat",
+        "Gladiator",
+        "Erin Brockovich, seule contre tous",
+        "Tigre et Dragon"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-74",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Un homme d'exception a remporté l’Oscar du meilleur film à la 74e cérémonie des Oscars en 2002.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:74",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 74e cérémonie des Oscars, en 2002 ?",
+      "choix": [
+        "Gosford Park",
+        "In the Bedroom",
+        "Moulin Rouge",
+        "Un homme d'exception"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "A Beautiful Mind"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-75",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Chicago a remporté l’Oscar du meilleur film à la 75e cérémonie des Oscars en 2003.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:75",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Chicago a remporté l’Oscar du meilleur film à la 75e cérémonie des Oscars en 2003.",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-osc-76",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Le Seigneur des anneaux : Le Retour du roi a remporté l’Oscar du meilleur film à la 76e cérémonie des Oscars en 2004.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:76",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 76e cérémonie des Oscars, en 2004 ?",
+      "choix": [
+        "Lost in Translation",
+        "Master and Commander : De l'autre côté du monde",
+        "Mystic River",
+        "Le Seigneur des anneaux : Le Retour du roi"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [
+        "The Lord of the Rings: The Return of the King"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-77",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Million Dollar Baby a remporté l’Oscar du meilleur film à la 77e cérémonie des Oscars en 2005.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:77",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 77e cérémonie des Oscars, en 2005 ?",
+      "choix": [
+        "Million Dollar Baby",
+        "Aviator",
+        "Neverland",
+        "Ray"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-78",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Collision a remporté l’Oscar du meilleur film à la 78e cérémonie des Oscars en 2006.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:78",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Good Night and Good Luck a remporté l’Oscar du meilleur film à la 78e cérémonie des Oscars en 2006.",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-osc-79",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Les Infiltrés a remporté l’Oscar du meilleur film à la 79e cérémonie des Oscars en 2007.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:79",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 79e cérémonie des Oscars, en 2007 ?",
+      "choix": [
+        "Babel",
+        "Les Infiltrés",
+        "Lettres d'Iwo Jima",
+        "Little Miss Sunshine"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "The Departed"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-80",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "No Country for Old Men a remporté l’Oscar du meilleur film à la 80e cérémonie des Oscars en 2008.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:80",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 80e cérémonie des Oscars, en 2008 ?",
+      "choix": [
+        "No Country for Old Men",
+        "Juno",
+        "Michael Clayton",
+        "Reviens-moi"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-81",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Slumdog Millionaire a remporté l’Oscar du meilleur film à la 81e cérémonie des Oscars en 2009.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:81",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 81e cérémonie des Oscars, en 2009 ?",
+      "choix": [
+        "L'Étrange Histoire de Benjamin Button",
+        "Frost/Nixon : L'Heure de vérité",
+        "Slumdog Millionaire",
+        "Harvey Milk"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-82",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Démineurs a remporté l’Oscar du meilleur film à la 82e cérémonie des Oscars en 2010.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:82",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 82e cérémonie des Oscars, en 2010 ?",
+      "choix": [
+        "Démineurs",
+        "Avatar",
+        "The Blind Side",
+        "District 9"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "The Hurt Locker"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-83",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Le Discours d'un roi a remporté l’Oscar du meilleur film à la 83e cérémonie des Oscars en 2011.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:83",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Le Discours d'un roi a remporté l’Oscar du meilleur film à la 83e cérémonie des Oscars en 2011.",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-osc-84",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "The Artist a remporté l’Oscar du meilleur film à la 84e cérémonie des Oscars en 2012.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:84",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 84e cérémonie des Oscars, en 2012 ?",
+      "choix": [
+        "The Descendants",
+        "The Artist",
+        "Extrêmement fort et incroyablement près",
+        "La Couleur des sentiments"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-85",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Argo a remporté l’Oscar du meilleur film à la 85e cérémonie des Oscars en 2013.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:85",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 85e cérémonie des Oscars, en 2013 ?",
+      "choix": [
+        "Argo",
+        "Amour",
+        "Les Bêtes du Sud sauvage",
+        "Django Unchained"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-86",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Twelve Years a Slave a remporté l’Oscar du meilleur film à la 86e cérémonie des Oscars en 2014.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:86",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "American Bluff a remporté l’Oscar du meilleur film à la 86e cérémonie des Oscars en 2014.",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-osc-87",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Birdman a remporté l’Oscar du meilleur film à la 87e cérémonie des Oscars en 2015.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:87",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 87e cérémonie des Oscars, en 2015 ?",
+      "choix": [
+        "Birdman",
+        "American Sniper",
+        "Boyhood",
+        "The Grand Budapest Hotel"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-88",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Spotlight a remporté l’Oscar du meilleur film à la 88e cérémonie des Oscars en 2016.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:88",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 88e cérémonie des Oscars, en 2016 ?",
+      "choix": [
+        "The Big Short : Le Casse du siècle",
+        "Brooklyn",
+        "Mad Max: Fury Road",
+        "Spotlight"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-89",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Moonlight a remporté l’Oscar du meilleur film à la 89e cérémonie des Oscars en 2017.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:89",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 89e cérémonie des Oscars, en 2017 ?",
+      "choix": [
+        "Comancheria",
+        "Fences",
+        "Les Figures de l'ombre",
+        "Moonlight"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-90",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "La Forme de l'eau a remporté l’Oscar du meilleur film à la 90e cérémonie des Oscars en 2018.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:90",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 90e cérémonie des Oscars, en 2018 ?",
+      "choix": [
+        "La Forme de l'eau",
+        "Call Me by Your Name",
+        "Les Heures sombres",
+        "Dunkerque"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "The Shape of Water"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-91",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Green Book a remporté l’Oscar du meilleur film à la 91e cérémonie des Oscars en 2019.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:91",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Green Book a remporté l’Oscar du meilleur film à la 91e cérémonie des Oscars en 2019.",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-osc-92",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Parasite a remporté l’Oscar du meilleur film à la 92e cérémonie des Oscars en 2020.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:92",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 92e cérémonie des Oscars, en 2020 ?",
+      "choix": [
+        "Parasite",
+        "Le Mans 66",
+        "The Irishman",
+        "Jojo Rabbit"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-93",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Nomadland a remporté l’Oscar du meilleur film à la 93e cérémonie des Oscars en 2021.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:93",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 93e cérémonie des Oscars, en 2021 ?",
+      "choix": [
+        "The Father",
+        "Nomadland",
+        "Judas and the Black Messiah",
+        "Mank"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-94",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Coda a remporté l’Oscar du meilleur film à la 94e cérémonie des Oscars en 2022.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:94",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Belfast a remporté l’Oscar du meilleur film à la 94e cérémonie des Oscars en 2022.",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-osc-95",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Everything Everywhere All at Once a remporté l’Oscar du meilleur film à la 95e cérémonie des Oscars en 2023.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:95",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 95e cérémonie des Oscars, en 2023 ?",
+      "choix": [
+        "Everything Everywhere All at Once",
+        "À l'ouest rien de nouveau",
+        "Avatar : La Voie de l'eau",
+        "Les Banshees d'Inisherin"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-96",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Oppenheimer a remporté l’Oscar du meilleur film à la 96e cérémonie des Oscars en 2024.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:96",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 96e cérémonie des Oscars, en 2024 ?",
+      "choix": [
+        "Oppenheimer",
+        "Anatomie d'une chute",
+        "Barbie",
+        "Fiction à l'américaine"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-palmares-osc-97",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Oscars du meilleur film",
+      "explication": "Anora a remporté l’Oscar du meilleur film à la 97e cérémonie des Oscars en 2025.",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "osc:97",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel film a remporté l’Oscar du meilleur film à la 97e cérémonie des Oscars, en 2025 ?",
+      "choix": [
+        "Anora",
+        "The Brutalist",
+        "Conclave",
+        "Dune, deuxième partie"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-1976",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Le Vieux Fusil » a remporté le César du meilleur film en 1976.",
+      "tags": [
+        "1970"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-1976",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 1976 ?",
+      "choix": [
+        "Cousin, Cousine",
+        "Le Vieux Fusil",
+        "Que la fête commence...",
+        "Sept Morts sur ordonnance"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-1977",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Monsieur Klein » a remporté le César du meilleur film en 1977.",
+      "tags": [
+        "1970"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-1977",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 1977 ?",
+      "choix": [
+        "Barocco",
+        "Le Juge et l'Assassin",
+        "La Meilleure Façon de marcher",
+        "Monsieur Klein"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-1978",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Providence » a remporté le César du meilleur film en 1978.",
+      "tags": [
+        "1970"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-1978",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Le Crabe-Tambour » a remporté le César du meilleur film en 1978.",
+      "solution": false
+    },
+    {
+      "id": "qp-culture-cesar-1979",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "César du meilleur film",
+      "explication": "« L'Argent des autres » a remporté le César du meilleur film en 1979.",
+      "tags": [
+        "1970"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-1979",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 1979 ?",
+      "choix": [
+        "Le Dossier 51",
+        "Molière",
+        "L'Argent des autres",
+        "Une histoire simple"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-1980",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Tess » a remporté le César du meilleur film en 1980.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-1980",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 1980 ?",
+      "choix": [
+        "Clair de femme",
+        "Don Giovanni",
+        "I… comme Icare",
+        "Tess"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-1981",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Le Dernier Métro » a remporté le César du meilleur film en 1981.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-1981",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 1981 ?",
+      "choix": [
+        "Loulou",
+        "Mon oncle d'Amérique",
+        "Le Dernier Métro",
+        "Sauve qui peut (la vie)"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-1982",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "César du meilleur film",
+      "explication": "« La Guerre du feu » a remporté le César du meilleur film en 1982.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-1982",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 1982 ?",
+      "choix": [
+        "Coup de torchon",
+        "Garde à vue",
+        "Les Uns et les Autres",
+        "La Guerre du feu"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-1983",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "César du meilleur film",
+      "explication": "« La Balance » a remporté le César du meilleur film en 1983.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-1983",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 1983 ?",
+      "choix": [
+        "Danton",
+        "Passion",
+        "La Balance",
+        "Une chambre en ville"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-1985",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Les Ripoux » a remporté le César du meilleur film en 1985.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-1985",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Les Ripoux » a remporté le César du meilleur film en 1985.",
+      "solution": true
+    },
+    {
+      "id": "qp-culture-cesar-1986",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Trois Hommes et un couffin » a remporté le César du meilleur film en 1986.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-1986",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 1986 ?",
+      "choix": [
+        "L'Effrontée",
+        "Trois Hommes et un couffin",
+        "Péril en la demeure",
+        "Sans toit ni loi"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-1987",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Thérèse » a remporté le César du meilleur film en 1987.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-1987",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 1987 ?",
+      "choix": [
+        "Thérèse",
+        "37°2 le matin",
+        "Jean de Florette",
+        "Mélo"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-1988",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Au revoir les enfants » a remporté le César du meilleur film en 1988.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-1988",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 1988 ?",
+      "choix": [
+        "Le Grand Chemin",
+        "Les Innocents",
+        "Sous le soleil de Satan",
+        "Au revoir les enfants"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-1989",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Camille Claudel » a remporté le César du meilleur film en 1989.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-1989",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 1989 ?",
+      "choix": [
+        "Le Grand Bleu",
+        "Camille Claudel",
+        "La Lectrice",
+        "L'Ours"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-1990",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Trop belle pour toi » a remporté le César du meilleur film en 1990.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-1990",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 1990 ?",
+      "choix": [
+        "Monsieur Hire",
+        "Trop belle pour toi",
+        "Nocturne indien",
+        "Un monde sans pitié"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-1991",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Cyrano de Bergerac » a remporté le César du meilleur film en 1991.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-1991",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Le Mari de la coiffeuse » a remporté le César du meilleur film en 1991.",
+      "solution": false
+    },
+    {
+      "id": "qp-culture-cesar-1992",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Tous les matins du monde » a remporté le César du meilleur film en 1992.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-1992",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 1992 ?",
+      "choix": [
+        "Merci la vie",
+        "La Belle Noiseuse",
+        "Tous les matins du monde",
+        "Van Gogh"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-1993",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Les Nuits fauves » a remporté le César du meilleur film en 1993.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-1993",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 1993 ?",
+      "choix": [
+        "La Crise",
+        "Les Nuits fauves",
+        "Indochine",
+        "L.627"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-1994",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Smoking / No Smoking » a remporté le César du meilleur film en 1994.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-1994",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 1994 ?",
+      "choix": [
+        "Germinal",
+        "Ma saison préférée",
+        "Smoking / No Smoking",
+        "Trois Couleurs : Bleu"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-1995",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Les Roseaux sauvages » a remporté le César du meilleur film en 1995.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-1995",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 1995 ?",
+      "choix": [
+        "Le Fils préféré",
+        "Léon",
+        "La Reine Margot",
+        "Les Roseaux sauvages"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-1996",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« La Haine » a remporté le César du meilleur film en 1996.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-1996",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 1996 ?",
+      "choix": [
+        "Le bonheur est dans le pré",
+        "La Cérémonie",
+        "Gazon maudit",
+        "La Haine"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-1997",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Ridicule » a remporté le César du meilleur film en 1997.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-1997",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Ridicule » a remporté le César du meilleur film en 1997.",
+      "solution": true
+    },
+    {
+      "id": "qp-culture-cesar-1998",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« On connaît la chanson » a remporté le César du meilleur film en 1998.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-1998",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 1998 ?",
+      "choix": [
+        "Le Bossu",
+        "Le Cinquième Élément",
+        "On connaît la chanson",
+        "Marius et Jeannette"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-1999",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« La Vie rêvée des anges » a remporté le César du meilleur film en 1999.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-1999",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 1999 ?",
+      "choix": [
+        "Ceux qui m'aiment prendront le train",
+        "La Vie rêvée des anges",
+        "Le Dîner de cons",
+        "Place Vendôme"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-2000",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Vénus Beauté (Institut) » a remporté le César du meilleur film en 2000.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-2000",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 2000 ?",
+      "choix": [
+        "Les Enfants du marais",
+        "Vénus Beauté (Institut)",
+        "Est-Ouest",
+        "La Fille sur le pont"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-2001",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Le Goût des autres » a remporté le César du meilleur film en 2001.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-2001",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 2001 ?",
+      "choix": [
+        "Les Blessures assassines",
+        "Le Goût des autres",
+        "Harry, un ami qui vous veut du bien",
+        "Saint-Cyr"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-2002",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Le Fabuleux Destin d'Amélie Poulain » a remporté le César du meilleur film en 2002.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-2002",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 2002 ?",
+      "choix": [
+        "La Chambre des officiers",
+        "Le Fabuleux Destin d'Amélie Poulain",
+        "Chaos",
+        "Sous le sable"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-2003",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Le Pianiste » a remporté le César du meilleur film en 2003.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-2003",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Huit Femmes » a remporté le César du meilleur film en 2003.",
+      "solution": false
+    },
+    {
+      "id": "qp-culture-cesar-2004",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Les Invasions barbares » a remporté le César du meilleur film en 2004.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-2004",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 2004 ?",
+      "choix": [
+        "Les Invasions barbares",
+        "Bon Voyage",
+        "Pas sur la bouche",
+        "Les Sentiments"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-2005",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« L'Esquive » a remporté le César du meilleur film en 2005.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-2005",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 2005 ?",
+      "choix": [
+        "36 quai des Orfèvres",
+        "Les Choristes",
+        "Rois et Reine",
+        "L'Esquive"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-2006",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« De battre mon cœur s'est arrêté » a remporté le César du meilleur film en 2006.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-2006",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 2006 ?",
+      "choix": [
+        "L'Enfant",
+        "Joyeux Noël",
+        "De battre mon cœur s'est arrêté",
+        "Le Petit Lieutenant"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-2007",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Lady Chatterley » a remporté le César du meilleur film en 2007.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-2007",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 2007 ?",
+      "choix": [
+        "Lady Chatterley",
+        "Indigènes",
+        "Je vais bien, ne t'en fais pas",
+        "Ne le dis à personne"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-2008",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« La Graine et le Mulet » a remporté le César du meilleur film en 2008.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-2008",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 2008 ?",
+      "choix": [
+        "Un secret",
+        "La Môme",
+        "Le Scaphandre et le Papillon",
+        "La Graine et le Mulet"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-2009",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Séraphine » a remporté le César du meilleur film en 2009.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-2009",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Séraphine » a remporté le César du meilleur film en 2009.",
+      "solution": true
+    },
+    {
+      "id": "qp-culture-cesar-2010",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Un prophète » a remporté le César du meilleur film en 2010.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-2010",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 2010 ?",
+      "choix": [
+        "Un prophète",
+        "À l'origine",
+        "Le Concert",
+        "Les Herbes folles"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-2011",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Des hommes et des dieux » a remporté le César du meilleur film en 2011.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-2011",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 2011 ?",
+      "choix": [
+        "L'Arnacœur",
+        "Gainsbourg (vie héroïque)",
+        "The Ghost Writer",
+        "Des hommes et des dieux"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-2014",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Les Garçons et Guillaume, à table ! » a remporté le César du meilleur film en 2014.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-2014",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 2014 ?",
+      "choix": [
+        "9 Mois ferme",
+        "L'Inconnu du lac",
+        "Les Garçons et Guillaume, à table !",
+        "Jimmy P. (Psychothérapie d'un Indien des Plaines)"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-2015",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Timbuktu » a remporté le César du meilleur film en 2015.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-2015",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 2015 ?",
+      "choix": [
+        "Les Combattants",
+        "Eastern Boys",
+        "Timbuktu",
+        "La Famille Bélier"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-2016",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Fatima » a remporté le César du meilleur film en 2016.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-2016",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 2016 ?",
+      "choix": [
+        "Dheepan",
+        "La Loi du marché",
+        "Marguerite",
+        "Fatima"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-2017",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Elle » a remporté le César du meilleur film en 2017.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-2017",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Divines » a remporté le César du meilleur film en 2017.",
+      "solution": false
+    },
+    {
+      "id": "qp-culture-cesar-2018",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "César du meilleur film",
+      "explication": "« 120 Battements par minute » a remporté le César du meilleur film en 2018.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-2018",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 2018 ?",
+      "choix": [
+        "Le Sens de la fête",
+        "120 Battements par minute",
+        "Barbara",
+        "Patients"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-2019",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Jusqu'à la garde » a remporté le César du meilleur film en 2019.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-2019",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 2019 ?",
+      "choix": [
+        "Jusqu'à la garde",
+        "La Douleur",
+        "En liberté !",
+        "Les Frères Sisters"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-2020",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Les Misérables » a remporté le César du meilleur film en 2020.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-2020",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 2020 ?",
+      "choix": [
+        "La Belle Époque",
+        "Les Misérables",
+        "Grâce à Dieu",
+        "Hors normes"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-2021",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Adieu les cons » a remporté le César du meilleur film en 2021.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-2021",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 2021 ?",
+      "choix": [
+        "Adieu les cons",
+        "Adolescentes",
+        "Antoinette dans les Cévennes",
+        "Les choses qu'on dit, les choses qu'on fait"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-2022",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Illusions perdues » a remporté le César du meilleur film en 2022.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-2022",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 2022 ?",
+      "choix": [
+        "Illusions perdues",
+        "Aline",
+        "Annette",
+        "BAC Nord"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-2023",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« La Nuit du 12 » a remporté le César du meilleur film en 2023.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-2023",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« La Nuit du 12 » a remporté le César du meilleur film en 2023.",
+      "solution": true
+    },
+    {
+      "id": "qp-culture-cesar-2024",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Anatomie d'une chute » a remporté le César du meilleur film en 2024.",
+      "tags": [
+        "2020",
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-2024",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 2024 ?",
+      "choix": [
+        "Chien de la casse",
+        "Anatomie d'une chute",
+        "Je verrai toujours vos visages",
+        "Le Procès Goldman"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-cesar-2025",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "César du meilleur film",
+      "explication": "« Emilia Pérez » a remporté le César du meilleur film en 2025.",
+      "tags": [
+        "2020",
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-cesar-2025",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté le César du meilleur film en 2025 ?",
+      "choix": [
+        "Le Comte de Monte-Cristo",
+        "En Fanfare",
+        "L'Histoire de Souleymane",
+        "Emilia Pérez"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-1955",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Marty » a remporté la Palme d’or à Cannes en 1955.",
+      "tags": [
+        "1950"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1955",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 1955 ?",
+      "choix": [
+        "Le Monde du silence",
+        "Marty",
+        "La Loi du Seigneur",
+        "Quand passent les cigognes"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-1956",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Le Monde du silence » a remporté la Palme d’or à Cannes en 1956.",
+      "tags": [
+        "1950"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1956",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 1956 ?",
+      "choix": [
+        "Marty",
+        "La Loi du Seigneur",
+        "Quand passent les cigognes",
+        "Le Monde du silence"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-1957",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« La Loi du Seigneur » a remporté la Palme d’or à Cannes en 1957.",
+      "tags": [
+        "1950"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1957",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Le Monde du silence » a remporté la Palme d’or à Cannes en 1957.",
+      "solution": false
+    },
+    {
+      "id": "qp-culture-palme-1958",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Quand passent les cigognes » a remporté la Palme d’or à Cannes en 1958.",
+      "tags": [
+        "1950"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1958",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 1958 ?",
+      "choix": [
+        "La Loi du Seigneur",
+        "Quand passent les cigognes",
+        "Orfeu Negro",
+        "Le Monde du silence"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Letjât žuravli"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-1959",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Orfeu Negro » a remporté la Palme d’or à Cannes en 1959.",
+      "tags": [
+        "1950"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1959",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 1959 ?",
+      "choix": [
+        "Quand passent les cigognes",
+        "La dolce vita",
+        "La Loi du Seigneur",
+        "Orfeu Negro"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-1960",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« La dolce vita » a remporté la Palme d’or à Cannes en 1960.",
+      "tags": [
+        "1960"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1960",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 1960 ?",
+      "choix": [
+        "Orfeu Negro",
+        "Quand passent les cigognes",
+        "La Parole donnée",
+        "La dolce vita"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-1962",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« La Parole donnée » a remporté la Palme d’or à Cannes en 1962.",
+      "tags": [
+        "1960"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1962",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 1962 ?",
+      "choix": [
+        "Le Guépard",
+        "La Parole donnée",
+        "La dolce vita",
+        "Orfeu Negro"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "O Pagador de Promessas"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-1963",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Le Guépard » a remporté la Palme d’or à Cannes en 1963.",
+      "tags": [
+        "1960"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1963",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 1963 ?",
+      "choix": [
+        "La Parole donnée",
+        "La dolce vita",
+        "Le Guépard",
+        "Orfeu Negro"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Il gattopardo"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-1975",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Chronique des années de braise » a remporté la Palme d’or à Cannes en 1975.",
+      "tags": [
+        "1970"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1975",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Chronique des années de braise » a remporté la Palme d’or à Cannes en 1975.",
+      "solution": true
+    },
+    {
+      "id": "qp-culture-palme-1976",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Taxi Driver » a remporté la Palme d’or à Cannes en 1976.",
+      "tags": [
+        "1970"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1976",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 1976 ?",
+      "choix": [
+        "Chronique des années de braise",
+        "Padre padrone",
+        "L'Homme de fer",
+        "Taxi Driver"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-1977",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Padre padrone » a remporté la Palme d’or à Cannes en 1977.",
+      "tags": [
+        "1970"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1977",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 1977 ?",
+      "choix": [
+        "Padre padrone",
+        "Taxi Driver",
+        "Chronique des années de braise",
+        "L'Homme de fer"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-1981",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« L'Homme de fer » a remporté la Palme d’or à Cannes en 1981.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1981",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 1981 ?",
+      "choix": [
+        "La Ballade de Narayama",
+        "Paris, Texas",
+        "Padre padrone",
+        "L'Homme de fer"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Człowiek z żelaza"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-1983",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« La Ballade de Narayama » a remporté la Palme d’or à Cannes en 1983.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1983",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 1983 ?",
+      "choix": [
+        "Paris, Texas",
+        "L'Homme de fer",
+        "La Ballade de Narayama",
+        "Papa est en voyage d'affaires"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Narayama bushiko"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-1984",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Paris, Texas » a remporté la Palme d’or à Cannes en 1984.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1984",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 1984 ?",
+      "choix": [
+        "La Ballade de Narayama",
+        "Papa est en voyage d'affaires",
+        "Mission",
+        "Paris, Texas"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-1985",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Papa est en voyage d'affaires » a remporté la Palme d’or à Cannes en 1985.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1985",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Paris, Texas » a remporté la Palme d’or à Cannes en 1985.",
+      "solution": false
+    },
+    {
+      "id": "qp-culture-palme-1986",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Mission » a remporté la Palme d’or à Cannes en 1986.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1986",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 1986 ?",
+      "choix": [
+        "Papa est en voyage d'affaires",
+        "Sous le soleil de Satan",
+        "Paris, Texas",
+        "Mission"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "The Mission"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-1987",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Sous le soleil de Satan » a remporté la Palme d’or à Cannes en 1987.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1987",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 1987 ?",
+      "choix": [
+        "Mission",
+        "Pelle le Conquérant",
+        "Papa est en voyage d'affaires",
+        "Sous le soleil de Satan"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-1988",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Pelle le Conquérant » a remporté la Palme d’or à Cannes en 1988.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1988",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 1988 ?",
+      "choix": [
+        "Sous le soleil de Satan",
+        "Pelle le Conquérant",
+        "Sexe, Mensonges et Vidéo",
+        "Mission"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Pelle erobreren"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-1989",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Sexe, Mensonges et Vidéo » a remporté la Palme d’or à Cannes en 1989.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1989",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 1989 ?",
+      "choix": [
+        "Pelle le Conquérant",
+        "Sexe, Mensonges et Vidéo",
+        "Sous le soleil de Satan",
+        "Mission"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Sex, Lies, and Videotape"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-1992",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 3,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Les Meilleures Intentions » a remporté la Palme d’or à Cannes en 1992.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1992",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 1992 ?",
+      "choix": [
+        "Pulp Fiction",
+        "Sexe, Mensonges et Vidéo",
+        "Underground",
+        "Les Meilleures Intentions"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Den Goda viljan"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-1994",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Pulp Fiction » a remporté la Palme d’or à Cannes en 1994.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1994",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Pulp Fiction » a remporté la Palme d’or à Cannes en 1994.",
+      "solution": true
+    },
+    {
+      "id": "qp-culture-palme-1995",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Underground » a remporté la Palme d’or à Cannes en 1995.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1995",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 1995 ?",
+      "choix": [
+        "Underground",
+        "Pulp Fiction",
+        "Secrets et Mensonges",
+        "Les Meilleures Intentions"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Podzemlje"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-1996",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Secrets et Mensonges » a remporté la Palme d’or à Cannes en 1996.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1996",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 1996 ?",
+      "choix": [
+        "Underground",
+        "Pulp Fiction",
+        "Secrets et Mensonges",
+        "L'Éternité et Un Jour"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Secrets and Lies"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-1998",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« L'Éternité et Un Jour » a remporté la Palme d’or à Cannes en 1998.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1998",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 1998 ?",
+      "choix": [
+        "L'Éternité et Un Jour",
+        "Rosetta",
+        "Secrets et Mensonges",
+        "Dancer in the Dark"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Mia eôniótêta kai mia méra"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-1999",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Rosetta » a remporté la Palme d’or à Cannes en 1999.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-1999",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 1999 ?",
+      "choix": [
+        "L'Éternité et Un Jour",
+        "Dancer in the Dark",
+        "La Chambre du fils",
+        "Rosetta"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-2000",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Dancer in the Dark » a remporté la Palme d’or à Cannes en 2000.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-2000",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 2000 ?",
+      "choix": [
+        "Rosetta",
+        "La Chambre du fils",
+        "L'Éternité et Un Jour",
+        "Dancer in the Dark"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-2001",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« La Chambre du fils » a remporté la Palme d’or à Cannes en 2001.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-2001",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Dancer in the Dark » a remporté la Palme d’or à Cannes en 2001.",
+      "solution": false
+    },
+    {
+      "id": "qp-culture-palme-2002",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Le Pianiste » a remporté la Palme d’or à Cannes en 2002.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-2002",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 2002 ?",
+      "choix": [
+        "Le Pianiste",
+        "La Chambre du fils",
+        "Elephant",
+        "Dancer in the Dark"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "The Pianist"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-2003",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Elephant » a remporté la Palme d’or à Cannes en 2003.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-2003",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 2003 ?",
+      "choix": [
+        "Le Pianiste",
+        "Elephant",
+        "La Chambre du fils",
+        "L'Enfant"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-2005",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« L'Enfant » a remporté la Palme d’or à Cannes en 2005.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-2005",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 2005 ?",
+      "choix": [
+        "Le vent se lève",
+        "Elephant",
+        "L'Enfant",
+        "Quatre mois, trois semaines, deux jours"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-2006",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Le vent se lève » a remporté la Palme d’or à Cannes en 2006.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-2006",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 2006 ?",
+      "choix": [
+        "L'Enfant",
+        "Quatre mois, trois semaines, deux jours",
+        "Le vent se lève",
+        "Entre les murs"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "The Wind That Shakes the Barley"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-2007",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Quatre mois, trois semaines, deux jours » a remporté la Palme d’or à Cannes en 2007.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-2007",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 2007 ?",
+      "choix": [
+        "Le vent se lève",
+        "Entre les murs",
+        "Quatre mois, trois semaines, deux jours",
+        "L'Enfant"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Patru luni, trei săptămâni şi două zile"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-2008",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Entre les murs » a remporté la Palme d’or à Cannes en 2008.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-2008",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Entre les murs » a remporté la Palme d’or à Cannes en 2008.",
+      "solution": true
+    },
+    {
+      "id": "qp-culture-palme-2009",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Le Ruban blanc » a remporté la Palme d’or à Cannes en 2009.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-2009",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 2009 ?",
+      "choix": [
+        "Entre les murs",
+        "Le Ruban blanc",
+        "Oncle Boonmee, celui qui se souvient de ses vies antérieures",
+        "Quatre mois, trois semaines, deux jours"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [
+        "Das weiße Band"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-2010",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Oncle Boonmee, celui qui se souvient de ses vies antérieures » a remporté la Palme d’or à Cannes en 2010.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-2010",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 2010 ?",
+      "choix": [
+        "Le Ruban blanc",
+        "Oncle Boonmee, celui qui se souvient de ses vies antérieures",
+        "The Tree of Life",
+        "Entre les murs"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [
+        "Lung Boonmee raluek chat"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-2011",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« The Tree of Life » a remporté la Palme d’or à Cannes en 2011.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-2011",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 2011 ?",
+      "choix": [
+        "Oncle Boonmee, celui qui se souvient de ses vies antérieures",
+        "The Tree of Life",
+        "Amour",
+        "Le Ruban blanc"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-2012",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Amour » a remporté la Palme d’or à Cannes en 2012.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-2012",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 2012 ?",
+      "choix": [
+        "Amour",
+        "The Tree of Life",
+        "La Vie d'Adèle",
+        "Oncle Boonmee, celui qui se souvient de ses vies antérieures"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-2013",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« La Vie d'Adèle » a remporté la Palme d’or à Cannes en 2013.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-2013",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 2013 ?",
+      "choix": [
+        "Amour",
+        "Winter Sleep",
+        "La Vie d'Adèle",
+        "The Tree of Life"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-2014",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Winter Sleep » a remporté la Palme d’or à Cannes en 2014.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-2014",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« La Vie d'Adèle » a remporté la Palme d’or à Cannes en 2014.",
+      "solution": false
+    },
+    {
+      "id": "qp-culture-palme-2015",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Dheepan » a remporté la Palme d’or à Cannes en 2015.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-2015",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 2015 ?",
+      "choix": [
+        "Winter Sleep",
+        "Dheepan",
+        "Moi, Daniel Blake",
+        "La Vie d'Adèle"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-2016",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Moi, Daniel Blake » a remporté la Palme d’or à Cannes en 2016.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-2016",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 2016 ?",
+      "choix": [
+        "Dheepan",
+        "The Square",
+        "Moi, Daniel Blake",
+        "Winter Sleep"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "I, Daniel Blake"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-2017",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« The Square » a remporté la Palme d’or à Cannes en 2017.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-2017",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 2017 ?",
+      "choix": [
+        "Moi, Daniel Blake",
+        "The Square",
+        "Dheepan",
+        "Parasite"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-2019",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Parasite » a remporté la Palme d’or à Cannes en 2019.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-2019",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 2019 ?",
+      "choix": [
+        "The Square",
+        "Titane",
+        "Parasite",
+        "Moi, Daniel Blake"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Gisaengchung"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-2021",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Titane » a remporté la Palme d’or à Cannes en 2021.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-2021",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 2021 ?",
+      "choix": [
+        "Sans filtre",
+        "Parasite",
+        "Anatomie d'une chute",
+        "Titane"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-2022",
+      "type": "vf",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Sans filtre » a remporté la Palme d’or à Cannes en 2022.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-2022",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Sans filtre » a remporté la Palme d’or à Cannes en 2022.",
+      "solution": true
+    },
+    {
+      "id": "qp-culture-palme-2023",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 1,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Anatomie d'une chute » a remporté la Palme d’or à Cannes en 2023.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-2023",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 2023 ?",
+      "choix": [
+        "Anatomie d'une chute",
+        "Sans filtre",
+        "Anora",
+        "Titane"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-2024",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Anora » a remporté la Palme d’or à Cannes en 2024.",
+      "tags": [
+        "2020",
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-2024",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 2024 ?",
+      "choix": [
+        "Anora",
+        "Anatomie d'une chute",
+        "Un simple accident",
+        "Sans filtre"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-palme-2025",
+      "type": "qcm",
+      "theme": "films",
+      "niveau": 2,
+      "sousTheme": "Festival de Cannes",
+      "explication": "« Un simple accident » a remporté la Palme d’or à Cannes en 2025.",
+      "tags": [
+        "2020",
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-palme-2025",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel film a remporté la Palme d’or à Cannes en 2025 ?",
+      "choix": [
+        "Anora",
+        "Anatomie d'une chute",
+        "Sans filtre",
+        "Un simple accident"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Yek tasadef sadeh"
+      ],
+      "typeReponse": "titre"
+    }
+  ]
+}

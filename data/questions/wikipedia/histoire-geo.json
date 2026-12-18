@@ -1,0 +1,1324 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "wikipedia-histoire-geo",
+    "nom": "histoire-geo",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC-BY-SA-4.0",
+    "attribution": "Wikipédia (Contributeurs de Wikipédia — List of national parks of the United States), questions adaptées pour Quiz Party. Contributeurs de Wikipédia — List of national parks of the United States. Révision https://en.wikipedia.org/w/index.php?title=List_of_national_parks_of_the_United_States&oldid=1385124391. Questions adaptées. https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://fr.wikipedia.org",
+    "importeLe": "2026-12-15"
+  },
+  "questions": [
+    {
+      "id": "qp-nps-acadia",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Acadia », le National Park Service indique l’État « Maine ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "acadia",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Acadia » ?",
+      "choix": [
+        "Minnesota",
+        "Indiana",
+        "Maine",
+        "Alaska"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-arches",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Arches », le National Park Service indique l’État « Utah ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "arches",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Arches » ?",
+      "choix": [
+        "Utah",
+        "Montana",
+        "Nouveau-Mexique",
+        "Idaho"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-badlands",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Badlands », le National Park Service indique l’État « Dakota du Sud ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "badlands",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Badlands » ?",
+      "choix": [
+        "Texas",
+        "Dakota du Sud",
+        "Missouri",
+        "Dakota du Nord"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-big-bend",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Big Bend », le National Park Service indique l’État « Texas ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "big-bend",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Big Bend » ?",
+      "choix": [
+        "Minnesota",
+        "Dakota du Sud",
+        "Texas",
+        "Arkansas"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-biscayne",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Biscayne », le National Park Service indique l’État « Floride ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "biscayne",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Biscayne » ?",
+      "choix": [
+        "Floride",
+        "Indiana",
+        "Michigan",
+        "Tennessee"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-black-canyon-of-the-gunnison",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Black Canyon of the Gunnison », le National Park Service indique l’État « Colorado ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "black-canyon-of-the-gunnison",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Black Canyon of the Gunnison » ?",
+      "choix": [
+        "Montana",
+        "Utah",
+        "Idaho",
+        "Colorado"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-bryce-canyon",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Bryce Canyon », le National Park Service indique l’État « Utah ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "bryce-canyon",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Bryce Canyon » ?",
+      "choix": [
+        "Utah",
+        "Nouveau-Mexique",
+        "Idaho",
+        "Colorado"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-canyonlands",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Canyonlands », le National Park Service indique l’État « Utah ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "canyonlands",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Canyonlands » ?",
+      "choix": [
+        "Nouveau-Mexique",
+        "Colorado",
+        "Montana",
+        "Utah"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-capitol-reef",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Capitol Reef », le National Park Service indique l’État « Utah ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "capitol-reef",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Capitol Reef » ?",
+      "choix": [
+        "Utah",
+        "Idaho",
+        "Colorado",
+        "Wyoming"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-carlsbad-caverns",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Carlsbad Caverns », le National Park Service indique l’État « Nouveau-Mexique ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "carlsbad-caverns",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Carlsbad Caverns » ?",
+      "choix": [
+        "Utah",
+        "Idaho",
+        "Nouveau-Mexique",
+        "Wyoming"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-channel-islands",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Channel Islands », le National Park Service indique l’État « Californie ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "channel-islands",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Channel Islands » ?",
+      "choix": [
+        "Oregon",
+        "Californie",
+        "Alaska",
+        "Washington"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-congaree",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Congaree », le National Park Service indique l’État « Caroline du Sud ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "congaree",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Congaree » ?",
+      "choix": [
+        "Tennessee",
+        "Caroline du Sud",
+        "Indiana",
+        "Floride"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-crater-lake",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Crater Lake », le National Park Service indique l’État « Oregon ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "crater-lake",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Crater Lake » ?",
+      "choix": [
+        "Oregon",
+        "Washington",
+        "Hawaï",
+        "Alaska"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-cuyahoga-valley",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Cuyahoga Valley », le National Park Service indique l’État « Ohio ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "cuyahoga-valley",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Cuyahoga Valley » ?",
+      "choix": [
+        "Floride",
+        "Ohio",
+        "Caroline du Nord",
+        "Tennessee"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-dry-tortugas",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Dry Tortugas », le National Park Service indique l’État « Floride ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "dry-tortugas",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Dry Tortugas » ?",
+      "choix": [
+        "Caroline du Nord",
+        "Ohio",
+        "Kentucky",
+        "Floride"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-everglades",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Everglades », le National Park Service indique l’État « Floride ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "everglades",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Everglades » ?",
+      "choix": [
+        "Caroline du Sud",
+        "Indiana",
+        "Floride",
+        "Virginie"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-gateway-arch",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Gateway Arch », le National Park Service indique l’État « Missouri ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "gateway-arch",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Gateway Arch » ?",
+      "choix": [
+        "Arkansas",
+        "Texas",
+        "Missouri",
+        "Dakota du Nord"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-glacier",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Glacier », le National Park Service indique l’État « Montana ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "glacier",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Glacier » ?",
+      "choix": [
+        "Utah",
+        "Wyoming",
+        "Nouveau-Mexique",
+        "Montana"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-grand-canyon",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national du Grand Canyon, le National Park Service indique l’État « Arizona ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "grand-canyon",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national du Grand Canyon ?",
+      "choix": [
+        "Arizona",
+        "Colorado",
+        "Montana",
+        "Nouveau-Mexique"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-grand-teton",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Grand Teton », le National Park Service indique l’État « Wyoming ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "grand-teton",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Grand Teton » ?",
+      "choix": [
+        "Montana",
+        "Utah",
+        "Wyoming",
+        "Colorado"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-great-basin",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Great Basin », le National Park Service indique l’État « Nevada ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "great-basin",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Great Basin » ?",
+      "choix": [
+        "Oregon",
+        "Californie",
+        "Washington",
+        "Nevada"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-guadalupe-mountains",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Guadalupe Mountains », le National Park Service indique l’État « Texas ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "guadalupe-mountains",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Guadalupe Mountains » ?",
+      "choix": [
+        "Texas",
+        "Dakota du Nord",
+        "Missouri",
+        "Minnesota"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-haleakala",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Haleakalā », le National Park Service indique l’État « Hawaï ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "haleakala",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Haleakalā » ?",
+      "choix": [
+        "Hawaï",
+        "Californie",
+        "Alaska",
+        "Washington"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Hawaii"
+      ],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-hot-springs",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Hot Springs », le National Park Service indique l’État « Arkansas ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "hot-springs",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Hot Springs » ?",
+      "choix": [
+        "Dakota du Nord",
+        "Arkansas",
+        "Dakota du Sud",
+        "Texas"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-isle-royale",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Isle Royale », le National Park Service indique l’État « Michigan ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "isle-royale",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Isle Royale » ?",
+      "choix": [
+        "Kentucky",
+        "Indiana",
+        "Michigan",
+        "Virginie-Occidentale"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-joshua-tree",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Joshua Tree », le National Park Service indique l’État « Californie ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "joshua-tree",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Joshua Tree » ?",
+      "choix": [
+        "Hawaï",
+        "Californie",
+        "Alaska",
+        "Washington"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-kenai-fjords",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Kenai Fjords », le National Park Service indique l’État « Alaska ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "kenai-fjords",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Kenai Fjords » ?",
+      "choix": [
+        "Alaska",
+        "Hawaï",
+        "Californie",
+        "Washington"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-kobuk-valley",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Kobuk Valley », le National Park Service indique l’État « Alaska ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "kobuk-valley",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Kobuk Valley » ?",
+      "choix": [
+        "Alaska",
+        "Washington",
+        "Oregon",
+        "Nevada"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-lassen-volcanic",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Lassen Volcanic », le National Park Service indique l’État « Californie ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "lassen-volcanic",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Lassen Volcanic » ?",
+      "choix": [
+        "Californie",
+        "Alaska",
+        "Washington",
+        "Nevada"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-mammoth-cave",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Mammoth Cave », le National Park Service indique l’État « Kentucky ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "mammoth-cave",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Mammoth Cave » ?",
+      "choix": [
+        "Caroline du Nord",
+        "Caroline du Sud",
+        "Michigan",
+        "Kentucky"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-mesa-verde",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Mesa Verde », le National Park Service indique l’État « Colorado ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "mesa-verde",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Mesa Verde » ?",
+      "choix": [
+        "Arizona",
+        "Utah",
+        "Colorado",
+        "Montana"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-mount-rainier",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Mount Rainier », le National Park Service indique l’État « Washington ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "mount-rainier",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Mount Rainier » ?",
+      "choix": [
+        "Nevada",
+        "Washington",
+        "Californie",
+        "Hawaï"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-north-cascades",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « North Cascades », le National Park Service indique l’État « Washington ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "north-cascades",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « North Cascades » ?",
+      "choix": [
+        "Californie",
+        "Washington",
+        "Oregon",
+        "Nevada"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-olympic",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Olympic », le National Park Service indique l’État « Washington ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "olympic",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Olympic » ?",
+      "choix": [
+        "Californie",
+        "Washington",
+        "Oregon",
+        "Alaska"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-petrified-forest",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Petrified Forest », le National Park Service indique l’État « Arizona ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "petrified-forest",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Petrified Forest » ?",
+      "choix": [
+        "Arizona",
+        "Wyoming",
+        "Colorado",
+        "Nouveau-Mexique"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-pinnacles",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Pinnacles », le National Park Service indique l’État « Californie ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "pinnacles",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Pinnacles » ?",
+      "choix": [
+        "Nevada",
+        "Californie",
+        "Alaska",
+        "Hawaï"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-rocky-mountain",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Rocky Mountain », le National Park Service indique l’État « Colorado ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "rocky-mountain",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Rocky Mountain » ?",
+      "choix": [
+        "Idaho",
+        "Colorado",
+        "Arizona",
+        "Nouveau-Mexique"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-saguaro",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Saguaro », le National Park Service indique l’État « Arizona ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "saguaro",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Saguaro » ?",
+      "choix": [
+        "Colorado",
+        "Arizona",
+        "Nouveau-Mexique",
+        "Utah"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-shenandoah",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Shenandoah », le National Park Service indique l’État « Virginie ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "shenandoah",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Shenandoah » ?",
+      "choix": [
+        "Floride",
+        "Kentucky",
+        "Virginie",
+        "Indiana"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-theodore-roosevelt",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Theodore Roosevelt », le National Park Service indique l’État « Dakota du Nord ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "theodore-roosevelt",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Theodore Roosevelt » ?",
+      "choix": [
+        "Arkansas",
+        "Dakota du Nord",
+        "Dakota du Sud",
+        "Missouri"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-voyageurs",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Voyageurs », le National Park Service indique l’État « Minnesota ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "voyageurs",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Voyageurs » ?",
+      "choix": [
+        "Minnesota",
+        "Dakota du Sud",
+        "Texas",
+        "Dakota du Nord"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-white-sands",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « White Sands », le National Park Service indique l’État « Nouveau-Mexique ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "white-sands",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « White Sands » ?",
+      "choix": [
+        "Arizona",
+        "Utah",
+        "Nouveau-Mexique",
+        "Colorado"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-wind-cave",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Wind Cave », le National Park Service indique l’État « Dakota du Sud ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "wind-cave",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Wind Cave » ?",
+      "choix": [
+        "Dakota du Sud",
+        "Texas",
+        "Arkansas",
+        "Missouri"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-yosemite",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 1,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national de Yosemite, le National Park Service indique l’État « Californie ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "yosemite",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national de Yosemite ?",
+      "choix": [
+        "Oregon",
+        "Californie",
+        "Hawaï",
+        "Nevada"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-nps-zion",
+      "type": "qcm",
+      "theme": "histoire-geo",
+      "niveau": 2,
+      "sousTheme": "Parcs nationaux des États-Unis",
+      "explication": "Pour le parc national « Zion », le National Park Service indique l’État « Utah ».",
+      "tags": [
+        "etats-unis",
+        "parcs-nationaux"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "zion",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel État américain se trouve le parc national « Zion » ?",
+      "choix": [
+        "Utah",
+        "Colorado",
+        "Idaho",
+        "Montana"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    }
+  ]
+}

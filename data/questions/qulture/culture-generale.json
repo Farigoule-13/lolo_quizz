@@ -1,0 +1,90 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "qulture-culture-generale",
+    "nom": "culture-generale",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC-BY-4.0",
+    "attribution": "Qulture (Qulture / Martin Berbesson), questions adaptées pour Quiz Party. Qulture (2026), Qulture General Knowledge Question Dataset v1.0.0, https://doi.org/10.5281/zenodo.22108528. Texte adapté. https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.qulture-app.com/open-data/",
+    "importeLe": "2026-12-14"
+  },
+  "questions": [
+    {
+      "id": "qp-qulture-656",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 1,
+      "sousTheme": "Peinture",
+      "explication": "Vincent van Gogh a peint cette Nuit étoilée en juin 1889, à Saint-Rémy-de-Provence.",
+      "origine": {
+        "source": "qulture",
+        "ref": "qulture-json:656",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Qui a peint La Nuit étoilée en 1889 à Saint-Rémy-de-Provence ?",
+      "choix": [
+        "Pablo Picasso",
+        "Claude Monet",
+        "Léonard de Vinci",
+        "Vincent van Gogh"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [
+        "Van Gogh"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-qulture-665",
+      "type": "qcm",
+      "theme": "culture-generale",
+      "niveau": 3,
+      "sousTheme": "Peinture",
+      "explication": "Dans Nighthawks, trois clients et un serveur se trouvent derrière la vitre d’un restaurant.",
+      "origine": {
+        "source": "qulture",
+        "ref": "qulture-json:665",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quel tableau d’Edward Hopper montre quatre personnes dans un restaurant éclairé la nuit ?",
+      "choix": [
+        "Nighthawks",
+        "Early Sunday Morning",
+        "New York Movie",
+        "Automat"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [
+        "Les Noctambules"
+      ],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-qulture-656-vf",
+      "type": "vf",
+      "theme": "culture-generale",
+      "niveau": 2,
+      "sousTheme": "Peinture",
+      "explication": "Cette Nuit étoilée appartient à la collection du Museum of Modern Art de New York.",
+      "origine": {
+        "source": "qulture",
+        "ref": "qulture-json:656",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "affirmation": "La Nuit étoilée peinte par Van Gogh en 1889 est conservée au musée d’Orsay.",
+      "solution": false
+    }
+  ]
+}

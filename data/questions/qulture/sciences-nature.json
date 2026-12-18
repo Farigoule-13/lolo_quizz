@@ -1,0 +1,71 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "qulture-sciences-nature",
+    "nom": "sciences-nature",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC-BY-4.0",
+    "attribution": "Qulture (Qulture / Martin Berbesson), questions adaptées pour Quiz Party. Qulture (2026), Qulture General Knowledge Question Dataset v1.0.0, https://doi.org/10.5281/zenodo.22108528. Texte adapté. https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.qulture-app.com/open-data/",
+    "importeLe": "2026-12-14"
+  },
+  "questions": [
+    {
+      "id": "qp-qulture-3063",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Astronomie",
+      "explication": "Galilée a amélioré la lunette et l’a utilisée pour observer le ciel.",
+      "origine": {
+        "source": "qulture",
+        "ref": "qulture-json:3063",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "Quel savant a perfectionné la lunette pour observer le ciel à partir de 1609 ?",
+      "choix": [
+        "Johannes Kepler",
+        "Isaac Newton",
+        "Galilée",
+        "Albert Einstein"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [
+        "Galileo Galilei"
+      ],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-qulture-1047",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Oiseaux",
+      "explication": "L’Amazone verte, de nom scientifique Amazona agilis, est un perroquet endémique de la Jamaïque.",
+      "origine": {
+        "source": "qulture",
+        "ref": "qulture-json:1047",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "tags": [],
+      "question": "De quelle île l’Amazone verte, un perroquet du genre Amazona, est-elle endémique ?",
+      "choix": [
+        "Cuba",
+        "Jamaïque",
+        "Hispaniola",
+        "Porto Rico"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    }
+  ]
+}

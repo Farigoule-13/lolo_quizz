@@ -1,0 +1,3930 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "wikipedia-sciences-nature",
+    "nom": "sciences-nature",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC-BY-SA-4.0",
+    "attribution": "Wikipédia (Contributeurs de Wikipédia — Liste des éléments chimiques; Contributeurs de Wikipédia — Parc national en France; Contributeurs de Wikipédia — Système international d’unités), questions adaptées pour Quiz Party. Contributeurs de Wikipédia — Liste des éléments chimiques. Révision https://fr.wikipedia.org/w/index.php?title=Liste_des_éléments_chimiques&oldid=236403091. Questions adaptées. https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://fr.wikipedia.org",
+    "importeLe": "2026-12-14"
+  },
+  "questions": [
+    {
+      "id": "qp-element-1",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Hydrogène a pour symbole H et occupe la case 1 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-1",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Hydrogène » ?",
+      "choix": [
+        "H",
+        "He",
+        "Ho",
+        "Hf"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-2",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Hélium a pour symbole He et occupe la case 2 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-2",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Hélium » ?",
+      "choix": [
+        "He",
+        "H",
+        "Ho",
+        "Hf"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-3",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Lithium a pour symbole Li et occupe la case 3 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-3",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Li ?",
+      "choix": [
+        "Lanthane",
+        "Lutécium",
+        "Lawrencium",
+        "Lithium"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-4",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Béryllium a pour symbole Be et occupe la case 4 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-4",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Béryllium » ?",
+      "choix": [
+        "Be",
+        "B",
+        "Br",
+        "Ba"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-6",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Carbone a pour symbole C et occupe la case 6 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-6",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole C ?",
+      "choix": [
+        "Chlore",
+        "Carbone",
+        "Calcium",
+        "Chrome"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-7",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Azote a pour symbole N et occupe la case 7 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-7",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Azote » ?",
+      "choix": [
+        "N",
+        "Ne",
+        "Na",
+        "Ni"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-8",
+      "type": "vf",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Oxygène a pour symbole O et occupe la case 8 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-8",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "L’élément chimique « Oxygène » a pour symbole O.",
+      "solution": true
+    },
+    {
+      "id": "qp-element-9",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Fluor a pour symbole F et occupe la case 9 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-9",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole F ?",
+      "choix": [
+        "Fer",
+        "Francium",
+        "Fermium",
+        "Fluor"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-10",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Néon a pour symbole Ne et occupe la case 10 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-10",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Néon » ?",
+      "choix": [
+        "Na",
+        "N",
+        "Ne",
+        "Ni"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-12",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Magnésium a pour symbole Mg et occupe la case 12 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-12",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Mg ?",
+      "choix": [
+        "Manganèse",
+        "Magnésium",
+        "Molybdène",
+        "Mendélévium"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-13",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Aluminium a pour symbole Al et occupe la case 13 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-13",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Aluminium » ?",
+      "choix": [
+        "Ar",
+        "As",
+        "Ag",
+        "Al"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-14",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Silicium a pour symbole Si et occupe la case 14 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-14",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Silicium » ?",
+      "choix": [
+        "S",
+        "Sc",
+        "Se",
+        "Si"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-15",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Phosphore a pour symbole P et occupe la case 15 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-15",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole P ?",
+      "choix": [
+        "Palladium",
+        "Phosphore",
+        "Praséodyme",
+        "Prométhium"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-16",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Soufre a pour symbole S et occupe la case 16 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-16",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Soufre » ?",
+      "choix": [
+        "Si",
+        "Sc",
+        "S",
+        "Se"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-17",
+      "type": "vf",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Chlore a pour symbole Cl et occupe la case 17 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-17",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "L’élément chimique « Chlore » a pour symbole Ca.",
+      "solution": false
+    },
+    {
+      "id": "qp-element-18",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Argon a pour symbole Ar et occupe la case 18 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-18",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Ar ?",
+      "choix": [
+        "Aluminium",
+        "Arsenic",
+        "Argent",
+        "Argon"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-20",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Calcium a pour symbole Ca et occupe la case 20 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-20",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Calcium » ?",
+      "choix": [
+        "Cl",
+        "Cr",
+        "Ca",
+        "Co"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-21",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Scandium a pour symbole Sc et occupe la case 21 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-21",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Sc ?",
+      "choix": [
+        "Soufre",
+        "Silicium",
+        "Scandium",
+        "Sélénium"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-22",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Titane a pour symbole Ti et occupe la case 22 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-22",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Titane » ?",
+      "choix": [
+        "Tc",
+        "Te",
+        "Ti",
+        "Tb"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-23",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Vanadium a pour symbole V et occupe la case 23 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-23",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Vanadium » ?",
+      "choix": [
+        "V",
+        "Ti",
+        "Cr",
+        "Sc"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-24",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Chrome a pour symbole Cr et occupe la case 24 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-24",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Cr ?",
+      "choix": [
+        "Cobalt",
+        "Calcium",
+        "Cuivre",
+        "Chrome"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-25",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Manganèse a pour symbole Mn et occupe la case 25 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-25",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Manganèse » ?",
+      "choix": [
+        "Mg",
+        "Mo",
+        "Md",
+        "Mn"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-26",
+      "type": "vf",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Fer a pour symbole Fe et occupe la case 26 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-26",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "L’élément chimique « Fer » a pour symbole Fe.",
+      "solution": true
+    },
+    {
+      "id": "qp-element-27",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Cobalt a pour symbole Co et occupe la case 27 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-27",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Co ?",
+      "choix": [
+        "Cuivre",
+        "Chrome",
+        "Cobalt",
+        "Calcium"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-28",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Nickel a pour symbole Ni et occupe la case 28 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-28",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Nickel » ?",
+      "choix": [
+        "Nb",
+        "Ni",
+        "Na",
+        "Ne"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-29",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Cuivre a pour symbole Cu et occupe la case 29 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-29",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Cuivre » ?",
+      "choix": [
+        "Cu",
+        "Co",
+        "Cr",
+        "Ca"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-30",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Zinc a pour symbole Zn et occupe la case 30 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-30",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Zn ?",
+      "choix": [
+        "Zinc",
+        "Zirconium",
+        "Cuivre",
+        "Gallium"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-31",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Gallium a pour symbole Ga et occupe la case 31 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-31",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Gallium » ?",
+      "choix": [
+        "Ge",
+        "Gd",
+        "Ga",
+        "Zn"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-32",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Germanium a pour symbole Ge et occupe la case 32 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-32",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Germanium » ?",
+      "choix": [
+        "Ga",
+        "Gd",
+        "Ge",
+        "As"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-33",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Arsenic a pour symbole As et occupe la case 33 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-33",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole As ?",
+      "choix": [
+        "Arsenic",
+        "Argent",
+        "Argon",
+        "Aluminium"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-34",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Sélénium a pour symbole Se et occupe la case 34 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-34",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Sélénium » ?",
+      "choix": [
+        "Sr",
+        "Se",
+        "Sc",
+        "Sn"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-35",
+      "type": "vf",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Brome a pour symbole Br et occupe la case 35 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-35",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "L’élément chimique « Brome » a pour symbole Ba.",
+      "solution": false
+    },
+    {
+      "id": "qp-element-36",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Krypton a pour symbole Kr et occupe la case 36 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-36",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Kr ?",
+      "choix": [
+        "Potassium",
+        "Brome",
+        "Krypton",
+        "Rubidium"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-37",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Rubidium a pour symbole Rb et occupe la case 37 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-37",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Rubidium » ?",
+      "choix": [
+        "Ru",
+        "Rh",
+        "Re",
+        "Rb"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-38",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Strontium a pour symbole Sr et occupe la case 38 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-38",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Strontium » ?",
+      "choix": [
+        "Sr",
+        "Se",
+        "Sn",
+        "Sb"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-39",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Yttrium a pour symbole Y et occupe la case 39 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-39",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Y ?",
+      "choix": [
+        "Ytterbium",
+        "Strontium",
+        "Zirconium",
+        "Yttrium"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-40",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Zirconium a pour symbole Zr et occupe la case 40 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-40",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Zirconium » ?",
+      "choix": [
+        "Zn",
+        "Y",
+        "Nb",
+        "Zr"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-41",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Niobium a pour symbole Nb et occupe la case 41 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-41",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Niobium » ?",
+      "choix": [
+        "Ni",
+        "Nd",
+        "Nb",
+        "Na"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-42",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Molybdène a pour symbole Mo et occupe la case 42 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-42",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Mo ?",
+      "choix": [
+        "Manganèse",
+        "Magnésium",
+        "Molybdène",
+        "Mendélévium"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-43",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Technétium a pour symbole Tc et occupe la case 43 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-43",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Technétium » ?",
+      "choix": [
+        "Te",
+        "Tc",
+        "Ti",
+        "Tb"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-44",
+      "type": "vf",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Ruthénium a pour symbole Ru et occupe la case 44 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-44",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "L’élément chimique « Ruthénium » a pour symbole Ru.",
+      "solution": true
+    },
+    {
+      "id": "qp-element-45",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Rhodium a pour symbole Rh et occupe la case 45 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-45",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Rh ?",
+      "choix": [
+        "Ruthénium",
+        "Rubidium",
+        "Rhodium",
+        "Rhénium"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-46",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Palladium a pour symbole Pd et occupe la case 46 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-46",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Palladium » ?",
+      "choix": [
+        "Pd",
+        "Pr",
+        "Pm",
+        "P"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-47",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Argent a pour symbole Ag et occupe la case 47 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-47",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Argent » ?",
+      "choix": [
+        "Ag",
+        "As",
+        "Ar",
+        "Au"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-48",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Cadmium a pour symbole Cd et occupe la case 48 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-48",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Cd ?",
+      "choix": [
+        "Césium",
+        "Cérium",
+        "Cuivre",
+        "Cadmium"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-49",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Indium a pour symbole In et occupe la case 49 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-49",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Indium » ?",
+      "choix": [
+        "I",
+        "In",
+        "Ir",
+        "Cd"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-50",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Étain a pour symbole Sn et occupe la case 50 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-50",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Étain » ?",
+      "choix": [
+        "Sb",
+        "Sr",
+        "Sn",
+        "Sm"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-51",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Antimoine a pour symbole Sb et occupe la case 51 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-51",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Sb ?",
+      "choix": [
+        "Étain",
+        "Samarium",
+        "Strontium",
+        "Antimoine"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-52",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Tellure a pour symbole Te et occupe la case 52 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-52",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Tellure » ?",
+      "choix": [
+        "Tc",
+        "Tb",
+        "Tm",
+        "Te"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-53",
+      "type": "vf",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Iode a pour symbole I et occupe la case 53 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-53",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "L’élément chimique « Iode » a pour symbole In.",
+      "solution": false
+    },
+    {
+      "id": "qp-element-54",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Xénon a pour symbole Xe et occupe la case 54 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-54",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Xe ?",
+      "choix": [
+        "Xénon",
+        "Iode",
+        "Césium",
+        "Tellure"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-55",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Césium a pour symbole Cs et occupe la case 55 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-55",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Césium » ?",
+      "choix": [
+        "Cs",
+        "Ce",
+        "Cd",
+        "Cu"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-56",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Baryum a pour symbole Ba et occupe la case 56 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-56",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Baryum » ?",
+      "choix": [
+        "Br",
+        "Ba",
+        "Bi",
+        "Bk"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-57",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Lanthane a pour symbole La et occupe la case 57 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-57",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole La ?",
+      "choix": [
+        "Lutécium",
+        "Lanthane",
+        "Lawrencium",
+        "Lithium"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-58",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Cérium a pour symbole Ce et occupe la case 58 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-58",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Cérium » ?",
+      "choix": [
+        "Cs",
+        "Cd",
+        "Cu",
+        "Ce"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-59",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Praséodyme a pour symbole Pr et occupe la case 59 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-59",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Praséodyme » ?",
+      "choix": [
+        "Pr",
+        "Pm",
+        "Pd",
+        "Pt"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-60",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Néodyme a pour symbole Nd et occupe la case 60 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-60",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Nd ?",
+      "choix": [
+        "Niobium",
+        "Nickel",
+        "Neptunium",
+        "Néodyme"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-61",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Prométhium a pour symbole Pm et occupe la case 61 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-61",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Prométhium » ?",
+      "choix": [
+        "Pr",
+        "Pd",
+        "Pt",
+        "Pm"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-62",
+      "type": "vf",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Samarium a pour symbole Sm et occupe la case 62 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-62",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "L’élément chimique « Samarium » a pour symbole Sm.",
+      "solution": true
+    },
+    {
+      "id": "qp-element-63",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Europium a pour symbole Eu et occupe la case 63 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-63",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Eu ?",
+      "choix": [
+        "Erbium",
+        "Einsteinium",
+        "Samarium",
+        "Europium"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-64",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Gadolinium a pour symbole Gd et occupe la case 64 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-64",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Gadolinium » ?",
+      "choix": [
+        "Ge",
+        "Gd",
+        "Ga",
+        "Eu"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-65",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Terbium a pour symbole Tb et occupe la case 65 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-65",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Terbium » ?",
+      "choix": [
+        "Tm",
+        "Ta",
+        "Tb",
+        "Te"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-66",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Dysprosium a pour symbole Dy et occupe la case 66 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-66",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Dy ?",
+      "choix": [
+        "Dubnium",
+        "Darmstadtium",
+        "Terbium",
+        "Dysprosium"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-67",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Holmium a pour symbole Ho et occupe la case 67 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-67",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Holmium » ?",
+      "choix": [
+        "Hf",
+        "Ho",
+        "Hg",
+        "Hs"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-68",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Erbium a pour symbole Er et occupe la case 68 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-68",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Erbium » ?",
+      "choix": [
+        "Eu",
+        "Es",
+        "Er",
+        "Ho"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-69",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Thulium a pour symbole Tm et occupe la case 69 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-69",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Tm ?",
+      "choix": [
+        "Terbium",
+        "Tantale",
+        "Thulium",
+        "Thallium"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-70",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Ytterbium a pour symbole Yb et occupe la case 70 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-70",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Ytterbium » ?",
+      "choix": [
+        "Y",
+        "Tm",
+        "Lu",
+        "Yb"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-71",
+      "type": "vf",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Lutécium a pour symbole Lu et occupe la case 71 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-71",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "L’élément chimique « Lutécium » a pour symbole La.",
+      "solution": false
+    },
+    {
+      "id": "qp-element-72",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Hafnium a pour symbole Hf et occupe la case 72 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-72",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Hf ?",
+      "choix": [
+        "Hafnium",
+        "Holmium",
+        "Mercure",
+        "Hassium"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-73",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Tantale a pour symbole Ta et occupe la case 73 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-73",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Tantale » ?",
+      "choix": [
+        "Tm",
+        "Tb",
+        "Tl",
+        "Ta"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-74",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Tungstène a pour symbole W et occupe la case 74 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-74",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Tungstène » ?",
+      "choix": [
+        "W",
+        "Ta",
+        "Re",
+        "Hf"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-75",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Rhénium a pour symbole Re et occupe la case 75 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-75",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Re ?",
+      "choix": [
+        "Rhénium",
+        "Radon",
+        "Radium",
+        "Rutherfordium"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-76",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Osmium a pour symbole Os et occupe la case 76 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-76",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Osmium » ?",
+      "choix": [
+        "Og",
+        "O",
+        "Re",
+        "Os"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-77",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Iridium a pour symbole Ir et occupe la case 77 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-77",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Iridium » ?",
+      "choix": [
+        "I",
+        "In",
+        "Os",
+        "Ir"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-78",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Platine a pour symbole Pt et occupe la case 78 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-78",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Pt ?",
+      "choix": [
+        "Plomb",
+        "Polonium",
+        "Protactinium",
+        "Platine"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-79",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Or a pour symbole Au et occupe la case 79 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-79",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Or » ?",
+      "choix": [
+        "At",
+        "Ac",
+        "Am",
+        "Au"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-80",
+      "type": "vf",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Mercure a pour symbole Hg et occupe la case 80 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-80",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "L’élément chimique « Mercure » a pour symbole Hg.",
+      "solution": true
+    },
+    {
+      "id": "qp-element-81",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Thallium a pour symbole Tl et occupe la case 81 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-81",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Tl ?",
+      "choix": [
+        "Thallium",
+        "Tantale",
+        "Thorium",
+        "Thulium"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-82",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Plomb a pour symbole Pb et occupe la case 82 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-82",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Plomb » ?",
+      "choix": [
+        "Po",
+        "Pb",
+        "Pt",
+        "Pa"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-83",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Bismuth a pour symbole Bi et occupe la case 83 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-83",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Bismuth » ?",
+      "choix": [
+        "Bk",
+        "Bh",
+        "Bi",
+        "Ba"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-84",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Polonium a pour symbole Po et occupe la case 84 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-84",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Po ?",
+      "choix": [
+        "Plomb",
+        "Platine",
+        "Protactinium",
+        "Polonium"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-85",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Astate a pour symbole At et occupe la case 85 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-85",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Astate » ?",
+      "choix": [
+        "Ac",
+        "Au",
+        "At",
+        "Am"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-86",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Radon a pour symbole Rn et occupe la case 86 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-86",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Radon » ?",
+      "choix": [
+        "Ra",
+        "Re",
+        "Rf",
+        "Rn"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-87",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Francium a pour symbole Fr et occupe la case 87 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-87",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Fr ?",
+      "choix": [
+        "Fermium",
+        "Francium",
+        "Flérovium",
+        "Fer"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-88",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Radium a pour symbole Ra et occupe la case 88 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-88",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Radium » ?",
+      "choix": [
+        "Ra",
+        "Rn",
+        "Re",
+        "Rf"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-89",
+      "type": "vf",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Actinium a pour symbole Ac et occupe la case 89 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-89",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "L’élément chimique « Actinium » a pour symbole At.",
+      "solution": false
+    },
+    {
+      "id": "qp-element-90",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Thorium a pour symbole Th et occupe la case 90 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-90",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Th ?",
+      "choix": [
+        "Thallium",
+        "Tantale",
+        "Thorium",
+        "Thulium"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-91",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Protactinium a pour symbole Pa et occupe la case 91 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-91",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Protactinium » ?",
+      "choix": [
+        "Pu",
+        "Pa",
+        "Po",
+        "Pb"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-92",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Uranium a pour symbole U et occupe la case 92 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-92",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Uranium » ?",
+      "choix": [
+        "Pa",
+        "U",
+        "Np",
+        "Th"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-93",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Neptunium a pour symbole Np et occupe la case 93 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-93",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Np ?",
+      "choix": [
+        "Nobélium",
+        "Neptunium",
+        "Nihonium",
+        "Néodyme"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-94",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Plutonium a pour symbole Pu et occupe la case 94 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-94",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Plutonium » ?",
+      "choix": [
+        "Pa",
+        "Pu",
+        "Po",
+        "Pb"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-95",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Américium a pour symbole Am et occupe la case 95 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-95",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Américium » ?",
+      "choix": [
+        "Ac",
+        "Am",
+        "At",
+        "Au"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-96",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Curium a pour symbole Cm et occupe la case 96 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-96",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Cm ?",
+      "choix": [
+        "Curium",
+        "Californium",
+        "Copernicium",
+        "Cérium"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-97",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Berkélium a pour symbole Bk et occupe la case 97 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-97",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Berkélium » ?",
+      "choix": [
+        "Bk",
+        "Bh",
+        "Bi",
+        "Ba"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-98",
+      "type": "vf",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Californium a pour symbole Cf et occupe la case 98 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-98",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "L’élément chimique « Californium » a pour symbole Cf.",
+      "solution": true
+    },
+    {
+      "id": "qp-element-99",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Einsteinium a pour symbole Es et occupe la case 99 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-99",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Es ?",
+      "choix": [
+        "Erbium",
+        "Einsteinium",
+        "Europium",
+        "Californium"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-100",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Fermium a pour symbole Fm et occupe la case 100 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-100",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Fermium » ?",
+      "choix": [
+        "Fm",
+        "Fr",
+        "Fl",
+        "Fe"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-101",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Mendélévium a pour symbole Md et occupe la case 101 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-101",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Mendélévium » ?",
+      "choix": [
+        "Mt",
+        "Md",
+        "Mc",
+        "Mo"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-102",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Nobélium a pour symbole No et occupe la case 102 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-102",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole No ?",
+      "choix": [
+        "Neptunium",
+        "Nihonium",
+        "Néodyme",
+        "Nobélium"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-103",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Lawrencium a pour symbole Lr et occupe la case 103 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-103",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Lawrencium » ?",
+      "choix": [
+        "Lr",
+        "Lv",
+        "Lu",
+        "La"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-104",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Rutherfordium a pour symbole Rf et occupe la case 104 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-104",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Rutherfordium » ?",
+      "choix": [
+        "Rf",
+        "Rg",
+        "Ra",
+        "Rn"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-105",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Dubnium a pour symbole Db et occupe la case 105 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-105",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Db ?",
+      "choix": [
+        "Darmstadtium",
+        "Dysprosium",
+        "Dubnium",
+        "Rutherfordium"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-106",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Seaborgium a pour symbole Sg et occupe la case 106 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-106",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Seaborgium » ?",
+      "choix": [
+        "Sm",
+        "Sb",
+        "Sg",
+        "Sn"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-107",
+      "type": "vf",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Bohrium a pour symbole Bh et occupe la case 107 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-107",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "L’élément chimique « Bohrium » a pour symbole Bk.",
+      "solution": false
+    },
+    {
+      "id": "qp-element-108",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Hassium a pour symbole Hs et occupe la case 108 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-108",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Hs ?",
+      "choix": [
+        "Mercure",
+        "Hafnium",
+        "Hassium",
+        "Holmium"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-109",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Meitnérium a pour symbole Mt et occupe la case 109 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-109",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Meitnérium » ?",
+      "choix": [
+        "Mc",
+        "Md",
+        "Mt",
+        "Mo"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-110",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Darmstadtium a pour symbole Ds et occupe la case 110 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-110",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Darmstadtium » ?",
+      "choix": [
+        "Db",
+        "Dy",
+        "Mt",
+        "Ds"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-111",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Roentgenium a pour symbole Rg et occupe la case 111 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-111",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Rg ?",
+      "choix": [
+        "Rutherfordium",
+        "Radium",
+        "Radon",
+        "Roentgenium"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-112",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Copernicium a pour symbole Cn et occupe la case 112 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-112",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Copernicium » ?",
+      "choix": [
+        "Cf",
+        "Cn",
+        "Cm",
+        "Ce"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-113",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Nihonium a pour symbole Nh et occupe la case 113 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-113",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Nihonium » ?",
+      "choix": [
+        "Nh",
+        "No",
+        "Np",
+        "Nd"
+      ],
+      "solution": 0,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-114",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Flérovium a pour symbole Fl et occupe la case 114 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-114",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Fl ?",
+      "choix": [
+        "Fermium",
+        "Francium",
+        "Fer",
+        "Flérovium"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-115",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Moscovium a pour symbole Mc et occupe la case 115 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-115",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Moscovium » ?",
+      "choix": [
+        "Mt",
+        "Md",
+        "Mo",
+        "Mc"
+      ],
+      "solution": 3,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-116",
+      "type": "vf",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Livermorium a pour symbole Lv et occupe la case 116 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-116",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "L’élément chimique « Livermorium » a pour symbole Lv.",
+      "solution": true
+    },
+    {
+      "id": "qp-element-117",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Tennesse a pour symbole Ts et occupe la case 117 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-117",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel élément chimique est représenté par le symbole Ts ?",
+      "choix": [
+        "Thorium",
+        "Thallium",
+        "Tennesse",
+        "Tantale"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-element-118",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Symboles chimiques",
+      "explication": "Oganesson a pour symbole Og et occupe la case 118 du tableau périodique.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "element-symbole-atome-118",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel est le symbole chimique de l’élément « Oganesson » ?",
+      "choix": [
+        "Os",
+        "O",
+        "Og",
+        "Ts"
+      ],
+      "solution": 2,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-metre",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité de base associée à « Longueur » est « mètre », de symbole m.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-metre",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité de base du SI associée à la grandeur « Longueur » ?",
+      "choix": [
+        "mètre",
+        "ampère",
+        "mole",
+        "kelvin"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-ampere",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité de base associée à « Courant électrique » est « ampère », de symbole A.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-ampere",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité de base du SI associée à la grandeur « Courant électrique » ?",
+      "choix": [
+        "kelvin",
+        "mètre",
+        "ampère",
+        "candela"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-candela",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité de base associée à « Intensité lumineuse » est « candela », de symbole cd.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-candela",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité de base du SI associée à la grandeur « Intensité lumineuse » ?",
+      "choix": [
+        "seconde",
+        "ampère",
+        "candela",
+        "kelvin"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-kilogramme",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité de base associée à « Masse » est « kilogramme », de symbole kg.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-kilogramme",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité de base du SI associée à la grandeur « Masse » ?",
+      "choix": [
+        "candela",
+        "seconde",
+        "ampère",
+        "kilogramme"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-mole",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité de base associée à « Quantité de matière » est « mole », de symbole mol.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-mole",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité de base du SI associée à la grandeur « Quantité de matière » ?",
+      "choix": [
+        "mètre",
+        "mole",
+        "ampère",
+        "kelvin"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-kelvin",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité de base associée à « Température thermodynamique » est « kelvin », de symbole K.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-kelvin",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité de base du SI associée à la grandeur « Température thermodynamique » ?",
+      "choix": [
+        "ampère",
+        "kelvin",
+        "mètre",
+        "candela"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-seconde",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité de base associée à « Temps » est « seconde », de symbole s.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-seconde",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité de base du SI associée à la grandeur « Temps » ?",
+      "choix": [
+        "candela",
+        "seconde",
+        "ampère",
+        "kelvin"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-radian",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité dérivée associée à « angle » est « radian », de symbole rad.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-radian",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité dérivée du SI associée à la grandeur « angle » ?",
+      "choix": [
+        "newton",
+        "radian",
+        "pascal",
+        "hertz"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-steradian",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité dérivée associée à « angle solide » est « stéradian », de symbole sr.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-steradian",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité dérivée du SI associée à la grandeur « angle solide » ?",
+      "choix": [
+        "stéradian",
+        "becquerel",
+        "coulomb",
+        "siemens"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-hertz",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité dérivée associée à « fréquence » est « hertz », de symbole Hz.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-hertz",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité dérivée du SI associée à la grandeur « fréquence » ?",
+      "choix": [
+        "joule",
+        "farad",
+        "hertz",
+        "weber"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-newton",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité dérivée associée à « force, poids » est « newton », de symbole N.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-newton",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité dérivée du SI associée à la grandeur « force, poids » ?",
+      "choix": [
+        "radian",
+        "pascal",
+        "hertz",
+        "newton"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-pascal",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité dérivée associée à « pression, contrainte » est « pascal », de symbole Pa.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-pascal",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité dérivée du SI associée à la grandeur « pression, contrainte » ?",
+      "choix": [
+        "pascal",
+        "radian",
+        "newton",
+        "hertz"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-joule",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité dérivée associée à « énergie, travail » est « joule », de symbole J.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-joule",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité dérivée du SI associée à la grandeur « énergie, travail » ?",
+      "choix": [
+        "hertz",
+        "farad",
+        "joule",
+        "weber"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-watt",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité dérivée associée à « puissance, flux énergétique » est « watt », de symbole W.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-watt",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité dérivée du SI associée à la grandeur « puissance, flux énergétique » ?",
+      "choix": [
+        "volt",
+        "gray",
+        "watt",
+        "hertz"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-coulomb",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité dérivée associée à « charge électrique » est « coulomb », de symbole C.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-coulomb",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité dérivée du SI associée à la grandeur « charge électrique » ?",
+      "choix": [
+        "siemens",
+        "sievert",
+        "radian",
+        "coulomb"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-volt",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité dérivée associée à « potentiel électrique (tension électrique), f.é.m. » est « volt », de symbole V.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-volt",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité dérivée du SI associée à la grandeur « potentiel électrique (tension électrique), f.é.m. » ?",
+      "choix": [
+        "volt",
+        "watt",
+        "gray",
+        "hertz"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-farad",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité dérivée associée à « capacité électrique » est « farad », de symbole F.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-farad",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité dérivée du SI associée à la grandeur « capacité électrique » ?",
+      "choix": [
+        "hertz",
+        "farad",
+        "joule",
+        "weber"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-ohm",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité dérivée associée à « résistance, impédance, réactance » est « ohm », de symbole Ω.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-ohm",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité dérivée du SI associée à la grandeur « résistance, impédance, réactance » ?",
+      "choix": [
+        "lux",
+        "ohm",
+        "watt",
+        "volt"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-siemens",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité dérivée associée à « conductance électrique » est « siemens », de symbole S.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-siemens",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité dérivée du SI associée à la grandeur « conductance électrique » ?",
+      "choix": [
+        "coulomb",
+        "sievert",
+        "radian",
+        "siemens"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-weber",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité dérivée associée à « flux magnétique » est « weber », de symbole Wb.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-weber",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité dérivée du SI associée à la grandeur « flux magnétique » ?",
+      "choix": [
+        "hertz",
+        "joule",
+        "farad",
+        "weber"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-tesla",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité dérivée associée à « induction magnétique » est « tesla », de symbole T.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-tesla",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité dérivée du SI associée à la grandeur « induction magnétique » ?",
+      "choix": [
+        "tesla",
+        "hertz",
+        "joule",
+        "farad"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-henry",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité dérivée associée à « inductance » est « henry », de symbole H.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-henry",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité dérivée du SI associée à la grandeur « inductance » ?",
+      "choix": [
+        "hertz",
+        "henry",
+        "joule",
+        "farad"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-degre-celsius",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 1,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité dérivée associée à « température Celsius » est « degré Celsius », de symbole °C.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-degre-celsius",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité dérivée du SI associée à la grandeur « température Celsius » ?",
+      "choix": [
+        "degré Celsius",
+        "stéradian",
+        "becquerel",
+        "coulomb"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-lumen",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité dérivée associée à « flux lumineux » est « lumen », de symbole lm.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-lumen",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité dérivée du SI associée à la grandeur « flux lumineux » ?",
+      "choix": [
+        "hertz",
+        "joule",
+        "lumen",
+        "farad"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-lux",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité dérivée associée à « éclairement lumineux » est « lux », de symbole lx.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-lux",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité dérivée du SI associée à la grandeur « éclairement lumineux » ?",
+      "choix": [
+        "lux",
+        "ohm",
+        "watt",
+        "volt"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-becquerel",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité dérivée associée à « radioactivité (désintégrations par seconde) » est « becquerel », de symbole Bq.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-becquerel",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité dérivée du SI associée à la grandeur « radioactivité (désintégrations par seconde) » ?",
+      "choix": [
+        "stéradian",
+        "coulomb",
+        "siemens",
+        "becquerel"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-gray",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité dérivée associée à « dose absorbée (de rayonnement ionisant) » est « gray », de symbole Gy.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-gray",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité dérivée du SI associée à la grandeur « dose absorbée (de rayonnement ionisant) » ?",
+      "choix": [
+        "watt",
+        "volt",
+        "hertz",
+        "gray"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-sievert",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité dérivée associée à « dose équivalente (de rayonnement ionisant) » est « sievert », de symbole Sv.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-sievert",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité dérivée du SI associée à la grandeur « dose équivalente (de rayonnement ionisant) » ?",
+      "choix": [
+        "coulomb",
+        "sievert",
+        "siemens",
+        "radian"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-si-unit-katal",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Unités de mesure",
+      "explication": "L’unité dérivée associée à « catalyse » est « katal », de symbole kat.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "si-unite-katal",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel nom porte l’unité dérivée du SI associée à la grandeur « catalyse » ?",
+      "choix": [
+        "hertz",
+        "katal",
+        "joule",
+        "farad"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-pn-de-la-vanoise",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Parcs nationaux de France",
+      "explication": "Le site « Parc national de la Vanoise » est recensé comme parc national depuis 1963.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "parc-national-creation-de-la-vanoise",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle est l’année de création de ce parc protégé : « Parc national de la Vanoise » ?",
+      "choix": [
+        "1967",
+        "1963",
+        "1970",
+        "1973"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-pn-de-port-cros",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux de France",
+      "explication": "Le site « Parc national de Port-Cros » est recensé comme parc national depuis 1963.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "parc-national-creation-de-port-cros",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle est l’année de création de ce parc protégé : « Parc national de Port-Cros » ?",
+      "choix": [
+        "1967",
+        "1970",
+        "1973",
+        "1963"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-pn-des-pyrenees",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux de France",
+      "explication": "Le site « Parc national des Pyrénées » est recensé comme parc national depuis 1967.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "parc-national-creation-des-pyrenees",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle est l’année de création de ce parc protégé : « Parc national des Pyrénées » ?",
+      "choix": [
+        "1970",
+        "1963",
+        "1967",
+        "1973"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-pn-des-cevennes",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux de France",
+      "explication": "Le site « Parc national des Cévennes » est recensé comme parc national depuis 1970.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "parc-national-creation-des-cevennes",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle est l’année de création de ce parc protégé : « Parc national des Cévennes » ?",
+      "choix": [
+        "1967",
+        "1973",
+        "1970",
+        "1963"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-pn-des-ecrins",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux de France",
+      "explication": "Le site « Parc national des Écrins » est recensé comme parc national depuis 1973.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "parc-national-creation-des-ecrins",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle est l’année de création de ce parc protégé : « Parc national des Écrins » ?",
+      "choix": [
+        "1973",
+        "1970",
+        "1967",
+        "1979"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-pn-du-mercantour",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux de France",
+      "explication": "Le site « Parc national du Mercantour » est recensé comme parc national depuis 1979.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "parc-national-creation-du-mercantour",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle est l’année de création de ce parc protégé : « Parc national du Mercantour » ?",
+      "choix": [
+        "1973",
+        "1970",
+        "1989",
+        "1979"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-pn-de-la-guadeloupe",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Parcs nationaux de France",
+      "explication": "Le site « Parc national de la Guadeloupe » est recensé comme parc national depuis 1989.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "parc-national-creation-de-la-guadeloupe",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle est l’année de création de ce parc protégé : « Parc national de la Guadeloupe » ?",
+      "choix": [
+        "1989",
+        "1979",
+        "1973",
+        "2007"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-pn-parc-amazonien-de-guyane",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Parcs nationaux de France",
+      "explication": "Le site « Parc amazonien de Guyane » est recensé comme parc national depuis 2007.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "parc-national-creation-parc-amazonien-de-guyane",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle est l’année de création de ce parc protégé : « Parc amazonien de Guyane » ?",
+      "choix": [
+        "2012",
+        "2019",
+        "1989",
+        "2007"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-pn-de-la-reunion",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Parcs nationaux de France",
+      "explication": "Le site « Parc national de La Réunion » est recensé comme parc national depuis 2007.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "parc-national-creation-de-la-reunion",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle est l’année de création de ce parc protégé : « Parc national de La Réunion » ?",
+      "choix": [
+        "2012",
+        "2019",
+        "2007",
+        "1989"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-pn-des-calanques",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 2,
+      "sousTheme": "Parcs nationaux de France",
+      "explication": "Le site « Parc national des Calanques » est recensé comme parc national depuis 2012.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "parc-national-creation-des-calanques",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle est l’année de création de ce parc protégé : « Parc national des Calanques » ?",
+      "choix": [
+        "2007",
+        "2019",
+        "2012",
+        "1989"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "date"
+    },
+    {
+      "id": "qp-pn-de-forets",
+      "type": "qcm",
+      "theme": "sciences-nature",
+      "niveau": 3,
+      "sousTheme": "Parcs nationaux de France",
+      "explication": "Le site « Parc national de forêts » est recensé comme parc national depuis 2019.",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "parc-national-creation-de-forets",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quelle est l’année de création de ce parc protégé : « Parc national de forêts » ?",
+      "choix": [
+        "2012",
+        "2007",
+        "2019",
+        "1989"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "date"
+    }
+  ]
+}

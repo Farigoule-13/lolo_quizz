@@ -1,0 +1,719 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "unesco-ich-insolite",
+    "nom": "insolite",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC-BY-SA-4.0",
+    "attribution": "UNESCO (UNESCO), questions adaptées pour Quiz Party. UNESCO DataHub, Liste du patrimoine immatériel, https://data.unesco.org/explore/assets/ich001/ · CC BY-SA 4.0. Questions adaptées.",
+    "sourceUrl": "https://data.unesco.org/explore/assets/ich001/",
+    "importeLe": "2026-12-15"
+  },
+  "questions": [
+    {
+      "id": "qp-ich-1991",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Fêtes et coutumes",
+      "explication": "Sumpango et Santiago Sacatepéquez sont connus pour leurs cerfs-volants géants, décorés puis présentés lors de foires.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1991",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quels objets géants font voler les habitants de Sumpango lors d’une fête traditionnelle au Guatemala ?",
+      "choix": [
+        "Des ballons à air chaud",
+        "Des lanternes",
+        "Des cerfs-volants",
+        "Des planeurs"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-1994",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Arts insolites",
+      "explication": "Les sona sont des dessins tracés dans le sable, notamment pour transmettre des récits, des idées et des croyances.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1994",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Sur quelle surface trace-t-on les figures géométriques appelées « sona » dans l’est de l’Angola ?",
+      "choix": [
+        "De l’argile humide",
+        "Des feuilles de bananier",
+        "Des dalles de pierre",
+        "Du sable"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-1846",
+      "type": "vf",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Fêtes et coutumes",
+      "explication": "Dans les villages concernés, des participants se déguisent en ours et poursuivent les autres pendant les festivités.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1846",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "Les personnages qui courent dans les rues lors des fêtes de l’Ours des Pyrénées sont des gens costumés.",
+      "solution": true
+    },
+    {
+      "id": "qp-ich-1878",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Arts insolites",
+      "explication": "Dans l’ortéké, une marionnette en bois figurant une chèvre des montagnes danse au son de la dombra.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1878",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel animal la marionnette de l’ortéké, spectacle traditionnel du Kazakhstan, représente-t-elle ?",
+      "choix": [
+        "Un renard des steppes",
+        "Une antilope des steppes",
+        "Une chèvre des montagnes",
+        "Un mouton sauvage"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-1559",
+      "type": "vf",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Objets et inventions",
+      "explication": "Les artisans assemblent de petites perles de verre soufflé pour créer des ornements destinés au sapin.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1559",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "Dans une tradition tchèque, on utilise des perles de verre soufflé pour fabriquer des décorations de Noël.",
+      "solution": true
+    },
+    {
+      "id": "qp-ich-1566",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Savoir-faire insolites",
+      "explication": "Sur ces îles tunisiennes, des barrières de palmes guident les poissons vers un piège au fil de la marée.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1566",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel matériau végétal forme les barrières de la charfiya, une pêcherie des îles Kerkennah ?",
+      "choix": [
+        "Des roseaux",
+        "Des branches de saule",
+        "Des tiges de bambou",
+        "Des palmes"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-1496",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Objets et inventions",
+      "explication": "L’ak-kalpak est un chapeau masculin traditionnel en feutre blanc.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1496",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qu’est-ce qu’un ak-kalpak, dans l’artisanat kirghiz ?",
+      "choix": [
+        "Un manteau",
+        "Une ceinture",
+        "Une paire de bottes",
+        "Un chapeau"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-673",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Savoir-faire insolites",
+      "explication": "Les pêcheurs de cette localité belge montent des chevaux de trait brabançons pour tirer les filets dans l’eau.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "673",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel animal les pêcheurs d’Oostduinkerke montent-ils pour pêcher la crevette ?",
+      "choix": [
+        "Un âne",
+        "Un mulet",
+        "Un cheval",
+        "Un bœuf"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-172",
+      "type": "vf",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Langages insolites",
+      "explication": "Sur l’île de La Gomera, le Silbo Gomero transpose des sons du castillan en sifflements.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "172",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "Le Silbo Gomero est une façon de communiquer par sifflements.",
+      "solution": true
+    },
+    {
+      "id": "qp-ich-73",
+      "type": "vf",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Arts insolites",
+      "explication": "Les dessins sur sable du Vanuatu servent notamment à transmettre des connaissances et peuvent avoir un rôle rituel.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "73",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "Au Vanuatu, les dessins sur le sable sont uniquement destinés à décorer les plages.",
+      "solution": false
+    },
+    {
+      "id": "qp-ich-1707",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Fêtes et coutumes",
+      "explication": "Le corso est un défilé de chars ou de bateaux décorés, notamment avec des fleurs, des fruits ou des légumes.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1707",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quels véhicules décorés peut-on voir dans les défilés traditionnels du corso aux Pays-Bas ?",
+      "choix": [
+        "Des vélos et des trains",
+        "Des chars et des bateaux",
+        "Des avions et des tramways",
+        "Des motos et des montgolfières"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-1743",
+      "type": "vf",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Fêtes et coutumes",
+      "explication": "La tradition consiste à composer des motifs floraux le long du passage de la procession.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1743",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "En Pologne, certaines processions de la Fête-Dieu passent sur des tapis de fleurs.",
+      "solution": true
+    },
+    {
+      "id": "qp-ich-721",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Fêtes et coutumes",
+      "explication": "La procession de Nola compte huit grands obélisques fabriqués en bois et en papier mâché.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "721",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "À Nola, en Italie, quelle forme ont les structures portées sur les épaules lors de la fête de saint Paulin ?",
+      "choix": [
+        "Des arches",
+        "Des sphères",
+        "Des obélisques",
+        "Des pyramides"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-243",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Fêtes et coutumes",
+      "explication": "Les sonneurs parcourent les villages en portant une ceinture de cloches, avec des vêtements en peaux de mouton.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "243",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Que portent à la ceinture les sonneurs du carnaval de Kastav, en Croatie ?",
+      "choix": [
+        "Des cloches",
+        "Des tambourins",
+        "Des castagnettes",
+        "Des grelots de traîneau"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-1089",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Fêtes et coutumes",
+      "explication": "Les communautés Aawambo se réunissent autour de l’omagongo, une boisson à base de fruits du marula.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1089",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel fruit sert à préparer la boisson du festival oshituthi shomagongo, en Namibie ?",
+      "choix": [
+        "Le tamarin",
+        "Le marula",
+        "La mangue",
+        "La goyave"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-644",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Arts insolites",
+      "explication": "L’ebru est une technique de papier marbré. L’artisan réalise d’abord le motif sur l’eau puis le transfère sur le papier.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "644",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Sur quel support transfère-t-on les motifs préalablement créés à la surface de l’eau dans la technique de l’ebru ?",
+      "choix": [
+        "Du papier",
+        "De la toile de lin",
+        "De la cire",
+        "De la porcelaine"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-1582",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Objets et inventions",
+      "explication": "La yole martiniquaise est une embarcation légère et rapide, qui peut porter une ou deux voiles.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1582",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qu’est-ce qu’une yole dans le savoir-faire traditionnel martiniquais ?",
+      "choix": [
+        "Une embarcation",
+        "Une coiffure",
+        "Une nasse de pêche",
+        "Un moulin à canne"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-1073",
+      "type": "vf",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Fêtes et coutumes",
+      "explication": "Ces fêtes du feu ont lieu au solstice d’été, autour de la période où les jours sont les plus longs.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1073",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "Dans les fêtes du feu des Pyrénées, les habitants descendent des montagnes avec des flambeaux au solstice d’hiver.",
+      "solution": false
+    },
+    {
+      "id": "qp-ich-1687",
+      "type": "vf",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Animaux et curiosités",
+      "explication": "À l’origine, on élevait ces chevaux pour la cour des Habsbourg. Ces traditions sont aujourd’hui partagées entre plusieurs pays.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1687",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "Les traditions d’élevage des lipizzans concernaient à l’origine les écuries de la cour impériale à Vienne.",
+      "solution": true
+    },
+    {
+      "id": "qp-ich-1589",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Objets et inventions",
+      "explication": "Le rickshaw traditionnel de Dacca est un véhicule à trois roues. Ses décors peints font partie du savoir-faire inscrit à l’UNESCO.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1589",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Combien de roues possède le rickshaw traditionnel décoré de Dacca, au Bangladesh ?",
+      "choix": [
+        "Trois",
+        "Deux",
+        "Quatre",
+        "Cinq"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "nombre"
+    },
+    {
+      "id": "qp-ich-1888",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Animaux et curiosités",
+      "explication": "Le festival d’Armila soutient la transmission de pratiques locales et la protection des tortues marines.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1888",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel animal a donné son nom au festival culturel et écologique d’Armila, au Panama ?",
+      "choix": [
+        "Le lamantin",
+        "La tortue marine",
+        "Le dauphin",
+        "Le crocodile"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-ich-882",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Fêtes et coutumes",
+      "explication": "Le Yeondeunghoe est une fête des lanternes célébrée autour de l’anniversaire de Bouddha.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "882",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel événement marque la fête des lanternes Yeondeunghoe en Corée du Sud ?",
+      "choix": [
+        "Le solstice d’hiver",
+        "L’anniversaire de Bouddha",
+        "La première pleine lune de l’année",
+        "La fête nationale"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-1576",
+      "type": "vf",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Animaux et curiosités",
+      "explication": "Cette inscription commune aux Émirats arabes unis et à Oman porte sur les courses de dromadaires.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1576",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "Le patrimoine festif présenté par l’UNESCO dans le dossier sur les courses du Golfe concerne des courses de lamas.",
+      "solution": false
+    },
+    {
+      "id": "qp-ich-1597",
+      "type": "vf",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Jeux et traditions",
+      "explication": "Le Togyzqumalaq est un jeu de stratégie qui peut se jouer sur un plateau fabriqué ou improvisé.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1597",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "Le Togyzqumalaq se joue sur un plateau, qui peut parfois être improvisé.",
+      "solution": true
+    },
+    {
+      "id": "qp-ich-1189",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Jeux et traditions",
+      "explication": "Le tahteeb utilise un bâton. Il est devenu un jeu festif après avoir été pratiqué comme technique de combat.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "1189",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel objet sert au tahteeb, jeu traditionnel égyptien ?",
+      "choix": [
+        "Un disque",
+        "Un anneau",
+        "Un ballon",
+        "Un bâton"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ich-951",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Savoir-faire insolites",
+      "explication": "Cette tradition de sauna à fumée appartient à la communauté võro, dans le sud-est de l’Estonie.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "951",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans quel pays trouve-t-on la tradition du sauna à fumée de Võromaa ?",
+      "choix": [
+        "L’Estonie",
+        "La Finlande",
+        "La Suède",
+        "La Lettonie"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-ich-225",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Fêtes et coutumes",
+      "explication": "Le festival du Bateau-Dragon a lieu le cinquième jour du cinquième mois du calendrier lunaire.",
+      "tags": [
+        "patrimoine-immateriel",
+        "unesco"
+      ],
+      "origine": {
+        "source": "unesco-ich",
+        "ref": "225",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel animal donne son nom aux bateaux d’une fête traditionnelle chinoise du cinquième mois lunaire ?",
+      "choix": [
+        "Le dragon",
+        "Le tigre",
+        "La grue",
+        "Le cheval"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    }
+  ]
+}

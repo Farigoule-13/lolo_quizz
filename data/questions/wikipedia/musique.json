@@ -1,0 +1,4831 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "wikipedia-musique",
+    "nom": "musique",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC-BY-SA-4.0",
+    "attribution": "Wikipédia (Contributeurs de Wikipédia (Vainqueurs du Concours Eurovision de la chanson); Contributeurs de Wikipédia — Grammy Award for Album of the Year; Contributeurs de Wikipédia — Victoire de la chanson originale; Contributeurs de Wikipédia — Victoire de l’album), questions adaptées pour Quiz Party. Contributeurs de Wikipédia (Vainqueurs du Concours Eurovision de la chanson), https://fr.wikipedia.org/w/index.php?title=Vainqueurs_du_Concours_Eurovision_de_la_chanson&oldid=240606171 ; sélection et formulations françaises adaptées. https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://fr.wikipedia.org/",
+    "importeLe": "2026-12-15"
+  },
+  "questions": [
+    {
+      "id": "qp-palmares-euro-1956",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Suisse a remporté l’Eurovision 1956 avec « Refrain ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1956",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1956 avec « Refrain » ?",
+      "choix": [
+        "Pays-Bas",
+        "France",
+        "Suisse",
+        "Luxembourg"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1957",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Pays-Bas a remporté l’Eurovision 1957 avec « Net als toen ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1957",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1957 avec « Net als toen » ?",
+      "choix": [
+        "Suisse",
+        "France",
+        "Pays-Bas",
+        "Luxembourg"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1958",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "France a remporté l’Eurovision 1958 avec « Dors, mon amour ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1958",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "France a remporté l’Eurovision 1958 avec « Dors, mon amour ».",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-euro-1959",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Pays-Bas a remporté l’Eurovision 1959 avec « Een beetje ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1959",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1959 avec « Een beetje » ?",
+      "choix": [
+        "Pays-Bas",
+        "France",
+        "Luxembourg",
+        "Suisse"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1960",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "France a remporté l’Eurovision 1960 avec « Tom Pillibi ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1960",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1960 avec « Tom Pillibi » ?",
+      "choix": [
+        "France",
+        "Pays-Bas",
+        "Luxembourg",
+        "Danemark"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1961",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Luxembourg a remporté l’Eurovision 1961 avec « Nous les amoureux ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1961",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "France a remporté l’Eurovision 1961 avec « Nous les amoureux ».",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-euro-1962",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "France a remporté l’Eurovision 1962 avec « Un premier amour ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1962",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1962 avec « Un premier amour » ?",
+      "choix": [
+        "France",
+        "Luxembourg",
+        "Danemark",
+        "Italie"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1963",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Danemark a remporté l’Eurovision 1963 avec « Dansevise ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1963",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1963 avec « Dansevise » ?",
+      "choix": [
+        "France",
+        "Danemark",
+        "Italie",
+        "Luxembourg"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1964",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Italie a remporté l’Eurovision 1964 avec « Non ho l'età ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1964",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1964 avec « Non ho l'età » ?",
+      "choix": [
+        "Danemark",
+        "Italie",
+        "Luxembourg",
+        "France"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1965",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Luxembourg a remporté l’Eurovision 1965 avec « Poupée de cire, poupée de son ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1965",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1965 avec « Poupée de cire, poupée de son » ?",
+      "choix": [
+        "Italie",
+        "Luxembourg",
+        "Autriche",
+        "Danemark"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1966",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Autriche a remporté l’Eurovision 1966 avec « Merci, Chérie ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1966",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Autriche a remporté l’Eurovision 1966 avec « Merci, Chérie ».",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-euro-1967",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Royaume-Uni a remporté l’Eurovision 1967 avec « Puppet on a String ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1967",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1967 avec « Puppet on a String » ?",
+      "choix": [
+        "Autriche",
+        "Espagne",
+        "Luxembourg",
+        "Royaume-Uni"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1968",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Espagne a remporté l’Eurovision 1968 avec « La, la, la ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1968",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1968 avec « La, la, la » ?",
+      "choix": [
+        "Royaume-Uni",
+        "Espagne",
+        "Autriche",
+        "Irlande"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1970",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Irlande a remporté l’Eurovision 1970 avec « All Kinds of Everything ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1970",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Monaco a remporté l’Eurovision 1970 avec « All Kinds of Everything ».",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-euro-1971",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Monaco a remporté l’Eurovision 1971 avec « Un banc, un arbre, une rue ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1971",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1971 avec « Un banc, un arbre, une rue » ?",
+      "choix": [
+        "Irlande",
+        "Luxembourg",
+        "Monaco",
+        "Espagne"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1972",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Luxembourg a remporté l’Eurovision 1972 avec « Après toi ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1972",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1972 avec « Après toi » ?",
+      "choix": [
+        "Monaco",
+        "Luxembourg",
+        "Irlande",
+        "Suède"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1973",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Luxembourg a remporté l’Eurovision 1973 avec « Tu te reconnaîtras ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1973",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1973 avec « Tu te reconnaîtras » ?",
+      "choix": [
+        "Suède",
+        "Luxembourg",
+        "Monaco",
+        "Pays-Bas"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1974",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Eurovision",
+      "explication": "Suède a remporté l’Eurovision 1974 avec « Waterloo ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1974",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1974 avec « Waterloo » ?",
+      "choix": [
+        "Suède",
+        "Luxembourg",
+        "Pays-Bas",
+        "Royaume-Uni"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1975",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Pays-Bas a remporté l’Eurovision 1975 avec « Ding-A-Dong ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1975",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Pays-Bas a remporté l’Eurovision 1975 avec « Ding-A-Dong ».",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-euro-1976",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Royaume-Uni a remporté l’Eurovision 1976 avec « Save Your Kisses for Me ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1976",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1976 avec « Save Your Kisses for Me » ?",
+      "choix": [
+        "Royaume-Uni",
+        "Pays-Bas",
+        "France",
+        "Suède"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1977",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "France a remporté l’Eurovision 1977 avec « L'Oiseau et l'Enfant ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1977",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1977 avec « L'Oiseau et l'Enfant » ?",
+      "choix": [
+        "Royaume-Uni",
+        "France",
+        "Israël",
+        "Pays-Bas"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1978",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Israël a remporté l’Eurovision 1978 avec « A-Ba-Ni-Bi(א-ב-ני-בי) ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1978",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "France a remporté l’Eurovision 1978 avec « A-Ba-Ni-Bi(א-ב-ני-בי) ».",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-euro-1979",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Israël a remporté l’Eurovision 1979 avec « Hallelujah(הללויה) ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1979",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1979 avec « Hallelujah(הללויה) » ?",
+      "choix": [
+        "Irlande",
+        "Israël",
+        "France",
+        "Royaume-Uni"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1980",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Irlande a remporté l’Eurovision 1980 avec « What's Another Year ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1980",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1980 avec « What's Another Year » ?",
+      "choix": [
+        "Israël",
+        "Irlande",
+        "Royaume-Uni",
+        "Allemagne"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1981",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Royaume-Uni a remporté l’Eurovision 1981 avec « Making Your Mind Up ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1981",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1981 avec « Making Your Mind Up » ?",
+      "choix": [
+        "Irlande",
+        "Allemagne",
+        "Israël",
+        "Royaume-Uni"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1982",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Allemagne a remporté l’Eurovision 1982 avec « Ein bißchen Frieden ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1982",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1982 avec « Ein bißchen Frieden » ?",
+      "choix": [
+        "Royaume-Uni",
+        "Luxembourg",
+        "Irlande",
+        "Allemagne"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1983",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Luxembourg a remporté l’Eurovision 1983 avec « Si la vie est cadeau ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1983",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Luxembourg a remporté l’Eurovision 1983 avec « Si la vie est cadeau ».",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-euro-1984",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Suède a remporté l’Eurovision 1984 avec « Diggi-Loo Diggi-Ley ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1984",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1984 avec « Diggi-Loo Diggi-Ley » ?",
+      "choix": [
+        "Luxembourg",
+        "Norvège",
+        "Suède",
+        "Allemagne"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1985",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Norvège a remporté l’Eurovision 1985 avec « La det swinge ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1985",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1985 avec « La det swinge » ?",
+      "choix": [
+        "Suède",
+        "Belgique",
+        "Norvège",
+        "Luxembourg"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1986",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Belgique a remporté l’Eurovision 1986 avec « J'aime la vie ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1986",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Norvège a remporté l’Eurovision 1986 avec « J'aime la vie ».",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-euro-1987",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Eurovision",
+      "explication": "Irlande a remporté l’Eurovision 1987 avec « Hold Me Now ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1987",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1987 avec « Hold Me Now » ?",
+      "choix": [
+        "Belgique",
+        "Suisse",
+        "Irlande",
+        "Norvège"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1988",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Eurovision",
+      "explication": "Suisse a remporté l’Eurovision 1988 avec « Ne partez pas sans moi ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1988",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1988 avec « Ne partez pas sans moi » ?",
+      "choix": [
+        "Irlande",
+        "Yougoslavie",
+        "Belgique",
+        "Suisse"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1989",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Eurovision",
+      "explication": "Yougoslavie a remporté l’Eurovision 1989 avec « Rock Me ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1989",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1989 avec « Rock Me » ?",
+      "choix": [
+        "Suisse",
+        "Yougoslavie",
+        "Italie",
+        "Irlande"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1990",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Eurovision",
+      "explication": "Italie a remporté l’Eurovision 1990 avec « Insieme: 1992 ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1990",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1990 avec « Insieme: 1992 » ?",
+      "choix": [
+        "Yougoslavie",
+        "Italie",
+        "Suède",
+        "Suisse"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1991",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Eurovision",
+      "explication": "Suède a remporté l’Eurovision 1991 avec « Fångad av en stormvind ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1991",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Suède a remporté l’Eurovision 1991 avec « Fångad av en stormvind ».",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-euro-1992",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Eurovision",
+      "explication": "Irlande a remporté l’Eurovision 1992 avec « Why Me? ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1992",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1992 avec « Why Me? » ?",
+      "choix": [
+        "Suède",
+        "Irlande",
+        "Italie",
+        "Yougoslavie"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1993",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Eurovision",
+      "explication": "Irlande a remporté l’Eurovision 1993 avec « In Your Eyes ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1993",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1993 avec « In Your Eyes » ?",
+      "choix": [
+        "Suède",
+        "Norvège",
+        "Italie",
+        "Irlande"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1994",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Eurovision",
+      "explication": "Irlande a remporté l’Eurovision 1994 avec « Rock 'n' Roll Kids ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1994",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Norvège a remporté l’Eurovision 1994 avec « Rock 'n' Roll Kids ».",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-euro-1995",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Eurovision",
+      "explication": "Norvège a remporté l’Eurovision 1995 avec « Nocturne ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1995",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1995 avec « Nocturne » ?",
+      "choix": [
+        "Irlande",
+        "Royaume-Uni",
+        "Israël",
+        "Norvège"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1996",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Eurovision",
+      "explication": "Irlande a remporté l’Eurovision 1996 avec « The Voice ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1996",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1996 avec « The Voice » ?",
+      "choix": [
+        "Irlande",
+        "Norvège",
+        "Royaume-Uni",
+        "Israël"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1997",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Eurovision",
+      "explication": "Royaume-Uni a remporté l’Eurovision 1997 avec « Love Shine a Light ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1997",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1997 avec « Love Shine a Light » ?",
+      "choix": [
+        "Irlande",
+        "Royaume-Uni",
+        "Israël",
+        "Norvège"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1998",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Eurovision",
+      "explication": "Israël a remporté l’Eurovision 1998 avec « Diva(דיווה) ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1998",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 1998 avec « Diva(דיווה) » ?",
+      "choix": [
+        "Royaume-Uni",
+        "Suède",
+        "Israël",
+        "Irlande"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-1999",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Eurovision",
+      "explication": "Suède a remporté l’Eurovision 1999 avec « Take Me to Your Heaven ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:1999",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Suède a remporté l’Eurovision 1999 avec « Take Me to Your Heaven ».",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-euro-2000",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Eurovision",
+      "explication": "Danemark a remporté l’Eurovision 2000 avec « Fly on the Wings of Love ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2000",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 2000 avec « Fly on the Wings of Love » ?",
+      "choix": [
+        "Suède",
+        "Danemark",
+        "Estonie",
+        "Israël"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-2001",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Eurovision",
+      "explication": "Estonie a remporté l’Eurovision 2001 avec « Everybody ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2001",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 2001 avec « Everybody » ?",
+      "choix": [
+        "Danemark",
+        "Lettonie",
+        "Suède",
+        "Estonie"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-2002",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Eurovision",
+      "explication": "Lettonie a remporté l’Eurovision 2002 avec « I Wanna ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2002",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Estonie a remporté l’Eurovision 2002 avec « I Wanna ».",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-euro-2003",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Eurovision",
+      "explication": "Turquie a remporté l’Eurovision 2003 avec « Everyway That I Can ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2003",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 2003 avec « Everyway That I Can » ?",
+      "choix": [
+        "Lettonie",
+        "Ukraine",
+        "Turquie",
+        "Estonie"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-2004",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Eurovision",
+      "explication": "Ukraine a remporté l’Eurovision 2004 avec « Wild Dances ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2004",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 2004 avec « Wild Dances » ?",
+      "choix": [
+        "Turquie",
+        "Ukraine",
+        "Grèce",
+        "Lettonie"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-2005",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Eurovision",
+      "explication": "Grèce a remporté l’Eurovision 2005 avec « My Number One ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2005",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 2005 avec « My Number One » ?",
+      "choix": [
+        "Ukraine",
+        "Finlande",
+        "Grèce",
+        "Turquie"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-2006",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Eurovision",
+      "explication": "Finlande a remporté l’Eurovision 2006 avec « Hard Rock Hallelujah ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2006",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 2006 avec « Hard Rock Hallelujah » ?",
+      "choix": [
+        "Finlande",
+        "Grèce",
+        "Serbie",
+        "Ukraine"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-2007",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Eurovision",
+      "explication": "Serbie a remporté l’Eurovision 2007 avec « Molitva(Молитва) ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2007",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Serbie a remporté l’Eurovision 2007 avec « Molitva(Молитва) ».",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-euro-2008",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Eurovision",
+      "explication": "Russie a remporté l’Eurovision 2008 avec « Believe ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2008",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 2008 avec « Believe » ?",
+      "choix": [
+        "Russie",
+        "Serbie",
+        "Norvège",
+        "Finlande"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-2009",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Eurovision",
+      "explication": "Norvège a remporté l’Eurovision 2009 avec « Fairytale ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2009",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 2009 avec « Fairytale » ?",
+      "choix": [
+        "Russie",
+        "Allemagne",
+        "Serbie",
+        "Norvège"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-2010",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Eurovision",
+      "explication": "Allemagne a remporté l’Eurovision 2010 avec « Satellite ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2010",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Norvège a remporté l’Eurovision 2010 avec « Satellite ».",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-euro-2011",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Eurovision",
+      "explication": "Azerbaïdjan a remporté l’Eurovision 2011 avec « Running Scared ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2011",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 2011 avec « Running Scared » ?",
+      "choix": [
+        "Allemagne",
+        "Suède",
+        "Azerbaïdjan",
+        "Norvège"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-2012",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Eurovision",
+      "explication": "Suède a remporté l’Eurovision 2012 avec « Euphoria ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2012",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 2012 avec « Euphoria » ?",
+      "choix": [
+        "Azerbaïdjan",
+        "Danemark",
+        "Suède",
+        "Allemagne"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-2013",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Eurovision",
+      "explication": "Danemark a remporté l’Eurovision 2013 avec « Only Teardrops ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2013",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 2013 avec « Only Teardrops » ?",
+      "choix": [
+        "Suède",
+        "Autriche",
+        "Azerbaïdjan",
+        "Danemark"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-2014",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Eurovision",
+      "explication": "Autriche a remporté l’Eurovision 2014 avec « Rise like a Phoenix ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2014",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 2014 avec « Rise like a Phoenix » ?",
+      "choix": [
+        "Danemark",
+        "Autriche",
+        "Suède",
+        "Ukraine"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-2015",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Eurovision",
+      "explication": "Suède a remporté l’Eurovision 2015 avec « Heroes ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2015",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Suède a remporté l’Eurovision 2015 avec « Heroes ».",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-euro-2016",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Eurovision",
+      "explication": "Ukraine a remporté l’Eurovision 2016 avec « 1944 ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2016",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 2016 avec « 1944 » ?",
+      "choix": [
+        "Suède",
+        "Ukraine",
+        "Portugal",
+        "Autriche"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-2017",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Eurovision",
+      "explication": "Portugal a remporté l’Eurovision 2017 avec « Amar pelos dois ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2017",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 2017 avec « Amar pelos dois » ?",
+      "choix": [
+        "Portugal",
+        "Ukraine",
+        "Israël",
+        "Suède"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-2018",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Eurovision",
+      "explication": "Israël a remporté l’Eurovision 2018 avec « Toy ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2018",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Portugal a remporté l’Eurovision 2018 avec « Toy ».",
+      "solution": false
+    },
+    {
+      "id": "qp-palmares-euro-2019",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Eurovision",
+      "explication": "Pays-Bas a remporté l’Eurovision 2019 avec « Arcade ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2019",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 2019 avec « Arcade » ?",
+      "choix": [
+        "Pays-Bas",
+        "Israël",
+        "Portugal",
+        "Italie"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-2021",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Eurovision",
+      "explication": "Italie a remporté l’Eurovision 2021 avec « Zitti e buoni ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2021",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 2021 avec « Zitti e buoni » ?",
+      "choix": [
+        "Ukraine",
+        "Italie",
+        "Pays-Bas",
+        "Suède"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-2022",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Eurovision",
+      "explication": "Ukraine a remporté l’Eurovision 2022 avec « Stefania ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2022",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 2022 avec « Stefania » ?",
+      "choix": [
+        "Italie",
+        "Suède",
+        "Ukraine",
+        "Suisse"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-2023",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Eurovision",
+      "explication": "Suède a remporté l’Eurovision 2023 avec « Tattoo ».",
+      "tags": [],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2023",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 2023 avec « Tattoo » ?",
+      "choix": [
+        "Ukraine",
+        "Suisse",
+        "Suède",
+        "Italie"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-palmares-euro-2024",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Eurovision",
+      "explication": "Suisse a remporté l’Eurovision 2024 avec « The Code ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2024",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "affirmation": "Suisse a remporté l’Eurovision 2024 avec « The Code ».",
+      "solution": true
+    },
+    {
+      "id": "qp-palmares-euro-2025",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Eurovision",
+      "explication": "Autriche a remporté l’Eurovision 2025 avec « Wasted Love ».",
+      "tags": [
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "euro:2025",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-14",
+      "question": "Quel pays a remporté l’Eurovision 2025 avec « Wasted Love » ?",
+      "choix": [
+        "Suisse",
+        "Autriche",
+        "Suède",
+        "Ukraine"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-culture-chanson-1985",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Chanson francophone",
+      "explication": "« La Boîte de jazz » a remporté la Victoire de la chanson originale en 1985.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-1985",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 1985 ?",
+      "choix": [
+        "Belle-Île-en-Mer",
+        "La Boîte de jazz",
+        "Musulmanes",
+        "Né quelque part"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-1986",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Belle-Île-en-Mer » a remporté la Victoire de la chanson originale en 1986.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-1986",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 1986 ?",
+      "choix": [
+        "La Boîte de jazz",
+        "Musulmanes",
+        "Né quelque part",
+        "Belle-Île-en-Mer"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-1987",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Musulmanes » a remporté la Victoire de la chanson originale en 1987.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-1987",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Belle-Île-en-Mer » a remporté la Victoire de la chanson originale en 1987.",
+      "solution": false
+    },
+    {
+      "id": "qp-culture-chanson-1988",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Né quelque part » a remporté la Victoire de la chanson originale en 1988.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-1988",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 1988 ?",
+      "choix": [
+        "Né quelque part",
+        "Musulmanes",
+        "Belle-Île-en-Mer",
+        "Quand j'serai K.O."
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-1990",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Quand j'serai K.O. » a remporté la Victoire de la chanson originale en 1990.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-1990",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 1990 ?",
+      "choix": [
+        "Fais-moi une place",
+        "Quand j'serai K.O.",
+        "Né quelque part",
+        "Un homme heureux"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-1991",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Fais-moi une place » a remporté la Victoire de la chanson originale en 1991.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-1991",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 1991 ?",
+      "choix": [
+        "Fais-moi une place",
+        "Quand j'serai K.O.",
+        "Un homme heureux",
+        "Le Chat"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-1992",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Un homme heureux » a remporté la Victoire de la chanson originale en 1992.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-1992",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 1992 ?",
+      "choix": [
+        "Un homme heureux",
+        "Fais-moi une place",
+        "Le Chat",
+        "Quand j'serai K.O."
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-1993",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Le Chat » a remporté la Victoire de la chanson originale en 1993.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-1993",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 1993 ?",
+      "choix": [
+        "Le Chat",
+        "Un homme heureux",
+        "Foule sentimentale",
+        "Fais-moi une place"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-1994",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Foule sentimentale » a remporté la Victoire de la chanson originale en 1994.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-1994",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Foule sentimentale » a remporté la Victoire de la chanson originale en 1994.",
+      "solution": true
+    },
+    {
+      "id": "qp-culture-chanson-1995",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Juste quelqu'un de bien » a remporté la Victoire de la chanson originale en 1995.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-1995",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 1995 ?",
+      "choix": [
+        "Foule sentimentale",
+        "Pour que tu m'aimes encore",
+        "Juste quelqu'un de bien",
+        "Le Chat"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-1996",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Pour que tu m'aimes encore » a remporté la Victoire de la chanson originale en 1996.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-1996",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 1996 ?",
+      "choix": [
+        "Pour que tu m'aimes encore",
+        "Juste quelqu'un de bien",
+        "Aïcha",
+        "Foule sentimentale"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-1997",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Aïcha » a remporté la Victoire de la chanson originale en 1997.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-1997",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 1997 ?",
+      "choix": [
+        "Aïcha",
+        "Pour que tu m'aimes encore",
+        "L'Homme pressé",
+        "Juste quelqu'un de bien"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-1998",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Chanson francophone",
+      "explication": "« L'Homme pressé » a remporté la Victoire de la chanson originale en 1998.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-1998",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 1998 ?",
+      "choix": [
+        "L'Homme pressé",
+        "Aïcha",
+        "Pour que tu m'aimes encore",
+        "Tomber la chemise"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-2000",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Tomber la chemise » a remporté la Victoire de la chanson originale en 2000.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2000",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 2000 ?",
+      "choix": [
+        "L'Homme pressé",
+        "Sous le vent",
+        "Aïcha",
+        "Tomber la chemise"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-2002",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Sous le vent » a remporté la Victoire de la chanson originale en 2002.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2002",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Manhattan-Kaboul » a remporté la Victoire de la chanson originale en 2002.",
+      "solution": false
+    },
+    {
+      "id": "qp-culture-chanson-2003",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Manhattan-Kaboul » a remporté la Victoire de la chanson originale en 2003.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2003",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 2003 ?",
+      "choix": [
+        "Sous le vent",
+        "Respire",
+        "Si seulement je pouvais lui manquer",
+        "Manhattan-Kaboul"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-2004",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Respire » a remporté la Victoire de la chanson originale en 2004.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2004",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 2004 ?",
+      "choix": [
+        "Manhattan-Kaboul",
+        "Si seulement je pouvais lui manquer",
+        "Respire",
+        "Sous le vent"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-2005",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Si seulement je pouvais lui manquer » a remporté la Victoire de la chanson originale en 2005.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2005",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 2005 ?",
+      "choix": [
+        "Respire",
+        "Caravane",
+        "Si seulement je pouvais lui manquer",
+        "Manhattan-Kaboul"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-2006",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Caravane » a remporté la Victoire de la chanson originale en 2006.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2006",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 2006 ?",
+      "choix": [
+        "Si seulement je pouvais lui manquer",
+        "Le Dîner",
+        "Caravane",
+        "Respire"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-2007",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Le Dîner » a remporté la Victoire de la chanson originale en 2007.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2007",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 2007 ?",
+      "choix": [
+        "Caravane",
+        "Double je",
+        "Si seulement je pouvais lui manquer",
+        "Le Dîner"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-2008",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Double je » a remporté la Victoire de la chanson originale en 2008.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2008",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Double je » a remporté la Victoire de la chanson originale en 2008.",
+      "solution": true
+    },
+    {
+      "id": "qp-culture-chanson-2009",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Comme un manouche sans guitare » a remporté la Victoire de la chanson originale en 2009.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2009",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 2009 ?",
+      "choix": [
+        "Double je",
+        "Comme un manouche sans guitare",
+        "Comme des enfants",
+        "Le Dîner"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-2010",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Comme des enfants » a remporté la Victoire de la chanson originale en 2010.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2010",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 2010 ?",
+      "choix": [
+        "Comme un manouche sans guitare",
+        "Je veux",
+        "Double je",
+        "Comme des enfants"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-2011",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Je veux » a remporté la Victoire de la chanson originale en 2011.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2011",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 2011 ?",
+      "choix": [
+        "Je veux",
+        "Comme des enfants",
+        "Jeanne",
+        "Comme un manouche sans guitare"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-2012",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Jeanne » a remporté la Victoire de la chanson originale en 2012.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2012",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 2012 ?",
+      "choix": [
+        "Jeanne",
+        "Je veux",
+        "Allez allez allez",
+        "Comme des enfants"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-2013",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Allez allez allez » a remporté la Victoire de la chanson originale en 2013.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2013",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 2013 ?",
+      "choix": [
+        "Allez allez allez",
+        "Jeanne",
+        "20 ans",
+        "Je veux"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-2014",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« 20 ans » a remporté la Victoire de la chanson originale en 2014.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2014",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Allez allez allez » a remporté la Victoire de la chanson originale en 2014.",
+      "solution": false
+    },
+    {
+      "id": "qp-culture-chanson-2015",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Un jour au mauvais endroit » a remporté la Victoire de la chanson originale en 2015.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2015",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 2015 ?",
+      "choix": [
+        "20 ans",
+        "Sapés comme jamais",
+        "Allez allez allez",
+        "Un jour au mauvais endroit"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-2016",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Sapés comme jamais » a remporté la Victoire de la chanson originale en 2016.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2016",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 2016 ?",
+      "choix": [
+        "Sapés comme jamais",
+        "Un jour au mauvais endroit",
+        "Je m'en vais",
+        "20 ans"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-2017",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Je m'en vais » a remporté la Victoire de la chanson originale en 2017.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2017",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 2017 ?",
+      "choix": [
+        "Sapés comme jamais",
+        "Dommage",
+        "Je m'en vais",
+        "Un jour au mauvais endroit"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-2018",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Dommage » a remporté la Victoire de la chanson originale en 2018.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2018",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 2018 ?",
+      "choix": [
+        "Dommage",
+        "Je m'en vais",
+        "Je me dis que toi aussi",
+        "Sapés comme jamais"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-2019",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Je me dis que toi aussi » a remporté la Victoire de la chanson originale en 2019.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2019",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 2019 ?",
+      "choix": [
+        "Je me dis que toi aussi",
+        "Dommage",
+        "Ça va ça vient",
+        "Je m'en vais"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-2020",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Ça va ça vient » a remporté la Victoire de la chanson originale en 2020.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2020",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Ça va ça vient » a remporté la Victoire de la chanson originale en 2020.",
+      "solution": true
+    },
+    {
+      "id": "qp-culture-chanson-2021",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Mais je t’aime » a remporté la Victoire de la chanson originale en 2021.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2021",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 2021 ?",
+      "choix": [
+        "Ça va ça vient",
+        "L'Odeur de l'essence",
+        "Je me dis que toi aussi",
+        "Mais je t’aime"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-2022",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Chanson francophone",
+      "explication": "« L'Odeur de l'essence » a remporté la Victoire de la chanson originale en 2022.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2022",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 2022 ?",
+      "choix": [
+        "Mais je t’aime",
+        "L'Odeur de l'essence",
+        "La Quête",
+        "Ça va ça vient"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-2023",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« La Quête » a remporté la Victoire de la chanson originale en 2023.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2023",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 2023 ?",
+      "choix": [
+        "La Quête",
+        "L'Odeur de l'essence",
+        "La Symphonie des éclairs",
+        "Mais je t’aime"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-2024",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Chanson francophone",
+      "explication": "« La Symphonie des éclairs » a remporté la Victoire de la chanson originale en 2024.",
+      "tags": [
+        "2020",
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2024",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 2024 ?",
+      "choix": [
+        "La Quête",
+        "Ceux qu'on était",
+        "L'Odeur de l'essence",
+        "La Symphonie des éclairs"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-chanson-2025",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Chanson francophone",
+      "explication": "« Ceux qu'on était » a remporté la Victoire de la chanson originale en 2025.",
+      "tags": [
+        "2020",
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-chanson-2025",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle chanson a remporté la Victoire de la chanson originale en 2025 ?",
+      "choix": [
+        "La Symphonie des éclairs",
+        "La Quête",
+        "Ceux qu'on était",
+        "L'Odeur de l'essence"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-album-1985",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Albums francophones",
+      "explication": "« Love on the Beat » (Serge Gainsbourg) a remporté la Victoire de l’album en 1985.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-album-1985",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté la Victoire de l’album en 1985 ?",
+      "choix": [
+        "Sauver l'amour",
+        "Love on the Beat",
+        "The No Comprendo",
+        "Nougayork"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-album-1986",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Albums francophones",
+      "explication": "« Sauver l'amour » (Daniel Balavoine) a remporté la Victoire de l’album en 1986.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-album-1986",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté la Victoire de l’album en 1986 ?",
+      "choix": [
+        "Love on the Beat",
+        "The No Comprendo",
+        "Sauver l'amour",
+        "Nougayork"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-album-1987",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Albums francophones",
+      "explication": "« The No Comprendo » (Rita Mitsouko) a remporté la Victoire de l’album en 1987.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-album-1987",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Sauver l'amour » a remporté la Victoire de l’album en 1987.",
+      "solution": false
+    },
+    {
+      "id": "qp-culture-album-1988",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Albums francophones",
+      "explication": "« Nougayork » (Claude Nougaro) a remporté la Victoire de l’album en 1988.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-album-1988",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté la Victoire de l’album en 1988 ?",
+      "choix": [
+        "Nougayork",
+        "The No Comprendo",
+        "Sauver l'amour",
+        "Sarbacane"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-album-1990",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Albums francophones",
+      "explication": "« Sarbacane » (Francis Cabrel) a remporté la Victoire de l’album en 1990.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-album-1990",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté la Victoire de l’album en 1990 ?",
+      "choix": [
+        "Nickel",
+        "Sarbacane",
+        "Nougayork",
+        "Sheller en solitaire"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-album-1991",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Albums francophones",
+      "explication": "« Nickel » (Alain Souchon) a remporté la Victoire de l’album en 1991.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-album-1991",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté la Victoire de l’album en 1991 ?",
+      "choix": [
+        "Sarbacane",
+        "Nickel",
+        "Sheller en solitaire",
+        "Caché derrière"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-album-1992",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Albums francophones",
+      "explication": "« Sheller en solitaire » (William Sheller) a remporté la Victoire de l’album en 1992.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-album-1992",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté la Victoire de l’album en 1992 ?",
+      "choix": [
+        "Nickel",
+        "Caché derrière",
+        "Sheller en solitaire",
+        "Sarbacane"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-album-1993",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Albums francophones",
+      "explication": "« Caché derrière » (Laurent Voulzy) a remporté la Victoire de l’album en 1993.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-album-1993",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté la Victoire de l’album en 1993 ?",
+      "choix": [
+        "Sheller en solitaire",
+        "Rio Grande",
+        "Nickel",
+        "Caché derrière"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-album-1994",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Albums francophones",
+      "explication": "« Rio Grande » (Eddy Mitchell) a remporté la Victoire de l’album en 1994.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-album-1994",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Rio Grande » a remporté la Victoire de l’album en 1994.",
+      "solution": true
+    },
+    {
+      "id": "qp-culture-album-1995",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Albums francophones",
+      "explication": "« Samedi soir sur la Terre » (Francis Cabrel) a remporté la Victoire de l’album en 1995.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-album-1995",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté la Victoire de l’album en 1995 ?",
+      "choix": [
+        "Samedi soir sur la Terre",
+        "Rio Grande",
+        "Défoule sentimentale",
+        "Caché derrière"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-album-1996",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Albums francophones",
+      "explication": "« Défoule sentimentale » (Alain Souchon) a remporté la Victoire de l’album en 1996.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-album-1996",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté la Victoire de l’album en 1996 ?",
+      "choix": [
+        "Samedi soir sur la Terre",
+        "Défoule sentimentale",
+        "Mr. Eddy",
+        "Rio Grande"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-album-1997",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Albums francophones",
+      "explication": "« Mr. Eddy » (Eddy Mitchell) a remporté la Victoire de l’album en 1997.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-album-1997",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté la Victoire de l’album en 1997 ?",
+      "choix": [
+        "Mr. Eddy",
+        "Défoule sentimentale",
+        "L'École du micro d'argent",
+        "Samedi soir sur la Terre"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-album-1998",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Albums francophones",
+      "explication": "« L'École du micro d'argent » (IAM) a remporté la Victoire de l’album en 1998.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-album-1998",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté la Victoire de l’album en 1998 ?",
+      "choix": [
+        "Mr. Eddy",
+        "Défoule sentimentale",
+        "Samedi soir sur la Terre",
+        "L'École du micro d'argent"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-album-2011",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Albums francophones",
+      "explication": "« Ginger » (Gaëtan Roussel) a remporté la Victoire de l’album en 2011.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-album-2011",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté la Victoire de l’album en 2011 ?",
+      "choix": [
+        "Âme fifties",
+        "Grand Prix",
+        "Cœur",
+        "Ginger"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-album-2020",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Albums francophones",
+      "explication": "« Âme fifties » (Alain Souchon) a remporté la Victoire de l’album en 2020.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-album-2020",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Grand Prix » a remporté la Victoire de l’album en 2020.",
+      "solution": false
+    },
+    {
+      "id": "qp-culture-album-2021",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Albums francophones",
+      "explication": "« Grand Prix » (Benjamin Biolay) a remporté la Victoire de l’album en 2021.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-album-2021",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté la Victoire de l’album en 2021 ?",
+      "choix": [
+        "Âme fifties",
+        "Cœur",
+        "Multitude",
+        "Grand Prix"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-album-2022",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Albums francophones",
+      "explication": "« Cœur » (Clara Luciani) a remporté la Victoire de l’album en 2022.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-album-2022",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté la Victoire de l’album en 2022 ?",
+      "choix": [
+        "Grand Prix",
+        "Cœur",
+        "Multitude",
+        "Âme fifties"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-album-2023",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Albums francophones",
+      "explication": "« Multitude » (Stromae) a remporté la Victoire de l’album en 2023.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-album-2023",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté la Victoire de l’album en 2023 ?",
+      "choix": [
+        "Cœur",
+        "La Symphonie des éclairs",
+        "Multitude",
+        "Grand Prix"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-album-2024",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Albums francophones",
+      "explication": "« La Symphonie des éclairs » (Zaho de Sagazan) a remporté la Victoire de l’album en 2024.",
+      "tags": [
+        "2020",
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-album-2024",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté la Victoire de l’album en 2024 ?",
+      "choix": [
+        "Multitude",
+        "La Symphonie des éclairs",
+        "Recommence-moi",
+        "Cœur"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-album-2025",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Albums francophones",
+      "explication": "« Recommence-moi » (Santa) a remporté la Victoire de l’album en 2025.",
+      "tags": [
+        "2020",
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-album-2025",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté la Victoire de l’album en 2025 ?",
+      "choix": [
+        "Recommence-moi",
+        "La Symphonie des éclairs",
+        "Multitude",
+        "Cœur"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1959",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« The Music from Peter Gunn » (Henry Mancini) a remporté le Grammy de l’album de l’année en 1959.",
+      "tags": [
+        "1950"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1959",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1959 ?",
+      "choix": [
+        "Come Fly with Me",
+        "Ella Fitzgerald Sings the Irving Berlin Song Book",
+        "Frank Sinatra Sings for Only the Lonely",
+        "The Music from Peter Gunn"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1960",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Come Dance with Me! » (Frank Sinatra) a remporté le Grammy de l’album de l’année en 1960.",
+      "tags": [
+        "1960"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1960",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1960 ?",
+      "choix": [
+        "Belafonte at Carnegie Hall",
+        "More Music From Peter Gunn",
+        "Come Dance with Me!",
+        "Rachmaninoff Piano Concerto No. 3"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1961",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« The Button-Down Mind of Bob Newhart » (Bob Newhart) a remporté le Grammy de l’album de l’année en 1961.",
+      "tags": [
+        "1960"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1961",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Belafonte Returns to Carnegie Hall » a remporté le Grammy de l’album de l’année en 1961.",
+      "solution": false
+    },
+    {
+      "id": "qp-culture-grammy-1965",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Getz/Gilberto » (Stan Getz & João Gilberto) a remporté le Grammy de l’album de l’année en 1965.",
+      "tags": [
+        "1960"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1965",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1965 ?",
+      "choix": [
+        "Cotton Candy",
+        "Funny Girl",
+        "Getz/Gilberto",
+        "People"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1966",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« September of My Years » (Frank Sinatra) a remporté le Grammy de l’album de l’année en 1966.",
+      "tags": [
+        "1960"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1966",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1966 ?",
+      "choix": [
+        "Help!",
+        "My Name Is Barbra",
+        "September of My Years",
+        "My World"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1967",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« A Man and His Music » (Frank Sinatra) a remporté le Grammy de l’album de l’année en 1967.",
+      "tags": [
+        "1960"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1967",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1967 ?",
+      "choix": [
+        "A Man and His Music",
+        "Color Me Barbra",
+        "Doctor Zhivago (Original Soundtrack)",
+        "Revolver"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1968",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Sgt. Pepper's Lonely Hearts Club Band » (The Beatles) a remporté le Grammy de l’album de l’année en 1968.",
+      "tags": [
+        "1960"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1968",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1968 ?",
+      "choix": [
+        "Sgt. Pepper's Lonely Hearts Club Band",
+        "Francis Albert Sinatra & Antônio Carlos Jobim",
+        "It Must Be Him",
+        "My Cup Runneth Over"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1969",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« By the Time I Get to Phoenix » (Glen Campbell) a remporté le Grammy de l’album de l’année en 1969.",
+      "tags": [
+        "1960"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1969",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1969 ?",
+      "choix": [
+        "Bookends",
+        "By the Time I Get to Phoenix",
+        "Feliciano!",
+        "Magical Mystery Tour"
+      ],
+      "solution": 1,
+      "oralOk": false,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1971",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Bridge over Troubled Water » (Simon & Garfunkel) a remporté le Grammy de l’album de l’année en 1971.",
+      "tags": [
+        "1970"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1971",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Bridge over Troubled Water » a remporté le Grammy de l’album de l’année en 1971.",
+      "solution": true
+    },
+    {
+      "id": "qp-culture-grammy-1972",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Tapestry » (Carole King) a remporté le Grammy de l’album de l’année en 1972.",
+      "tags": [
+        "1970"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1972",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1972 ?",
+      "choix": [
+        "All Things Must Pass",
+        "Tapestry",
+        "Carpenters",
+        "Jesus Christ Superstar (London Production)"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1974",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Innervisions » (Stevie Wonder) a remporté le Grammy de l’album de l’année en 1974.",
+      "tags": [
+        "1970"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1974",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1974 ?",
+      "choix": [
+        "Innervisions",
+        "Behind Closed Doors",
+        "The Divine Miss M",
+        "Killing Me Softly"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1975",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Fulfillingness' First Finale » (Stevie Wonder) a remporté le Grammy de l’album de l’année en 1975.",
+      "tags": [
+        "1970"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1975",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1975 ?",
+      "choix": [
+        "Back Home Again",
+        "Band on the Run",
+        "Fulfillingness' First Finale",
+        "Caribou"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1976",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Still Crazy After All These Years » (Paul Simon) a remporté le Grammy de l’album de l’année en 1976.",
+      "tags": [
+        "1970"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1976",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1976 ?",
+      "choix": [
+        "Still Crazy After All These Years",
+        "Between the Lines",
+        "Captain Fantastic and the Brown Dirt Cowboy",
+        "Heart Like a Wheel"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1977",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Songs in the Key of Life » (Stevie Wonder) a remporté le Grammy de l’album de l’année en 1977.",
+      "tags": [
+        "1970"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1977",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1977 ?",
+      "choix": [
+        "Breezin'",
+        "Chicago X",
+        "Frampton Comes Alive!",
+        "Songs in the Key of Life"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1978",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Rumours » (Fleetwood Mac) a remporté le Grammy de l’album de l’année en 1978.",
+      "tags": [
+        "1970"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1978",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Aja » a remporté le Grammy de l’album de l’année en 1978.",
+      "solution": false
+    },
+    {
+      "id": "qp-culture-grammy-1979",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Saturday Night Fever – Soundtrack » (Various Artists) a remporté le Grammy de l’album de l’année en 1979.",
+      "tags": [
+        "1970"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1979",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1979 ?",
+      "choix": [
+        "Even Now",
+        "Saturday Night Fever – Soundtrack",
+        "Grease (Original Soundtrack)",
+        "Running on Empty"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1980",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« 52nd Street » (Billy Joel) a remporté le Grammy de l’album de l’année en 1980.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1980",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1980 ?",
+      "choix": [
+        "Minute by Minute",
+        "52nd Street",
+        "The Gambler",
+        "Bad Girls"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1981",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Christopher Cross » (Christopher Cross) a remporté le Grammy de l’album de l’année en 1981.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1981",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1981 ?",
+      "choix": [
+        "Christopher Cross",
+        "Glass Houses",
+        "The Wall",
+        "Trilogy: Past Present Future"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1982",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Double Fantasy » (John Lennon & Yoko Ono) a remporté le Grammy de l’album de l’année en 1982.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1982",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1982 ?",
+      "choix": [
+        "Mistaken Identity",
+        "Breakin' Away",
+        "The Dude",
+        "Double Fantasy"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1983",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Toto IV » (Toto) a remporté le Grammy de l’album de l’année en 1983.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1983",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1983 ?",
+      "choix": [
+        "American Fool",
+        "Toto IV",
+        "The Nightfly",
+        "The Nylon Curtain"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1984",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Thriller » (Michael Jackson) a remporté le Grammy de l’album de l’année en 1984.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1984",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Thriller » a remporté le Grammy de l’album de l’année en 1984.",
+      "solution": true
+    },
+    {
+      "id": "qp-culture-grammy-1985",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Can't Slow Down » (Lionel Richie) a remporté le Grammy de l’album de l’année en 1985.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1985",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1985 ?",
+      "choix": [
+        "She's So Unusual",
+        "Purple Rain",
+        "Can't Slow Down",
+        "Born in the U.S.A."
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1986",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« No Jacket Required » (Phil Collins) a remporté le Grammy de l’album de l’année en 1986.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1986",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1986 ?",
+      "choix": [
+        "Brothers in Arms",
+        "Whitney Houston",
+        "No Jacket Required",
+        "The Dream of the Blue Turtles"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1987",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Graceland » (Paul Simon) a remporté le Grammy de l’album de l’année en 1987.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1987",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1987 ?",
+      "choix": [
+        "So",
+        "Graceland",
+        "Control",
+        "The Broadway Album"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1988",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Grammy Awards",
+      "explication": "« The Joshua Tree » (U2) a remporté le Grammy de l’album de l’année en 1988.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1988",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1988 ?",
+      "choix": [
+        "Whitney",
+        "Bad",
+        "Trio",
+        "The Joshua Tree"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1989",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Faith » (George Michael) a remporté le Grammy de l’album de l’année en 1989.",
+      "tags": [
+        "1980"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1989",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1989 ?",
+      "choix": [
+        "Faith",
+        "Tracy Chapman",
+        "Simple Pleasures",
+        "...Nothing Like the Sun"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1990",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Nick of Time » (Bonnie Raitt) a remporté le Grammy de l’album de l’année en 1990.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1990",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« The End of the Innocence » a remporté le Grammy de l’album de l’année en 1990.",
+      "solution": false
+    },
+    {
+      "id": "qp-culture-grammy-1991",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Back on the Block » (Quincy Jones) a remporté le Grammy de l’album de l’année en 1991.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1991",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1991 ?",
+      "choix": [
+        "...But Seriously",
+        "Mariah Carey",
+        "Please Hammer Don't Hurt 'Em",
+        "Back on the Block"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1992",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Unforgettable... with Love » (Natalie Cole) a remporté le Grammy de l’album de l’année en 1992.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1992",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1992 ?",
+      "choix": [
+        "Unforgettable... with Love",
+        "Heart in Motion",
+        "Luck of the Draw",
+        "Out of Time"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1993",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Unplugged » (Eric Clapton) a remporté le Grammy de l’album de l’année en 1993.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1993",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1993 ?",
+      "choix": [
+        "Unplugged",
+        "Achtung Baby",
+        "Beauty and the Beast",
+        "Diva"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1994",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 3,
+      "sousTheme": "Grammy Awards",
+      "explication": "« The Bodyguard – Original Soundtrack Album » (Whitney Houston) a remporté le Grammy de l’album de l’année en 1994.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1994",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1994 ?",
+      "choix": [
+        "The Bodyguard – Original Soundtrack Album",
+        "Automatic for the People",
+        "Kamakiriad",
+        "River of Dreams"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1995",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Grammy Awards",
+      "explication": "« MTV Unplugged » (Tony Bennett) a remporté le Grammy de l’album de l’année en 1995.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1995",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1995 ?",
+      "choix": [
+        "From the Cradle",
+        "MTV Unplugged",
+        "Longing in Their Hearts",
+        "Seal"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1996",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Jagged Little Pill » (Alanis Morissette) a remporté le Grammy de l’album de l’année en 1996.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1996",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Jagged Little Pill » a remporté le Grammy de l’album de l’année en 1996.",
+      "solution": true
+    },
+    {
+      "id": "qp-culture-grammy-1997",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Falling into You » (Celine Dion) a remporté le Grammy de l’album de l’année en 1997.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1997",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1997 ?",
+      "choix": [
+        "Mellon Collie and the Infinite Sadness",
+        "Falling into You",
+        "Odelay",
+        "The Score"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1998",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Time Out of Mind » (Bob Dylan) a remporté le Grammy de l’album de l’année en 1998.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1998",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1998 ?",
+      "choix": [
+        "The Day",
+        "Flaming Pie",
+        "Time Out of Mind",
+        "OK Computer"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-1999",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Grammy Awards",
+      "explication": "« The Miseducation of Lauryn Hill » (Lauryn Hill) a remporté le Grammy de l’album de l’année en 1999.",
+      "tags": [
+        "1990"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-1999",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 1999 ?",
+      "choix": [
+        "The Miseducation of Lauryn Hill",
+        "Come on Over",
+        "The Globe Sessions",
+        "Ray of Light"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-2000",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Supernatural » (Santana) a remporté le Grammy de l’album de l’année en 2000.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2000",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 2000 ?",
+      "choix": [
+        "FanMail",
+        "Fly",
+        "Supernatural",
+        "Millennium"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-2001",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Two Against Nature » (Steely Dan) a remporté le Grammy de l’album de l’année en 2001.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2001",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 2001 ?",
+      "choix": [
+        "Kid A",
+        "The Marshall Mathers LP",
+        "Two Against Nature",
+        "Midnite Vultures"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-2002",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Grammy Awards",
+      "explication": "« O Brother, Where Art Thou? – Soundtrack » (Various Artists) a remporté le Grammy de l’album de l’année en 2002.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2002",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« Acoustic Soul » a remporté le Grammy de l’album de l’année en 2002.",
+      "solution": false
+    },
+    {
+      "id": "qp-culture-grammy-2003",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Come Away with Me » (Norah Jones) a remporté le Grammy de l’album de l’année en 2003.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2003",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 2003 ?",
+      "choix": [
+        "The Eminem Show",
+        "Come Away with Me",
+        "Home",
+        "Nellyville"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-2004",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Speakerboxxx/The Love Below » (OutKast) a remporté le Grammy de l’album de l’année en 2004.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2004",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 2004 ?",
+      "choix": [
+        "Elephant",
+        "Fallen",
+        "Justified",
+        "Speakerboxxx/The Love Below"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-2005",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Genius Loves Company » (Ray Charles & Various Artists) a remporté le Grammy de l’album de l’année en 2005.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2005",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 2005 ?",
+      "choix": [
+        "American Idiot",
+        "Genius Loves Company",
+        "The College Dropout",
+        "Confessions"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-2006",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Grammy Awards",
+      "explication": "« How to Dismantle an Atomic Bomb » (U2) a remporté le Grammy de l’album de l’année en 2006.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2006",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 2006 ?",
+      "choix": [
+        "Chaos and Creation in the Backyard",
+        "The Emancipation of Mimi",
+        "Late Registration",
+        "How to Dismantle an Atomic Bomb"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-2007",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Taking the Long Way » (Dixie Chicks) a remporté le Grammy de l’album de l’année en 2007.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2007",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 2007 ?",
+      "choix": [
+        "Continuum",
+        "FutureSex/LoveSounds",
+        "St. Elsewhere",
+        "Taking the Long Way"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-2008",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Grammy Awards",
+      "explication": "« River: The Joni Letters » (Herbie Hancock) a remporté le Grammy de l’album de l’année en 2008.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2008",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« River: The Joni Letters » a remporté le Grammy de l’album de l’année en 2008.",
+      "solution": true
+    },
+    {
+      "id": "qp-culture-grammy-2009",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Raising Sand » (Robert Plant & Alison Krauss) a remporté le Grammy de l’album de l’année en 2009.",
+      "tags": [
+        "2000"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2009",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 2009 ?",
+      "choix": [
+        "In Rainbows",
+        "Raising Sand",
+        "Tha Carter III",
+        "Viva la Vida or Death and All His Friends"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-2010",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Fearless » (Taylor Swift) a remporté le Grammy de l’album de l’année en 2010.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2010",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 2010 ?",
+      "choix": [
+        "Big Whiskey & the GrooGrux King",
+        "Fearless",
+        "The E.N.D.",
+        "The Fame"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-2011",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Grammy Awards",
+      "explication": "« The Suburbs » (Arcade Fire) a remporté le Grammy de l’album de l’année en 2011.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2011",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 2011 ?",
+      "choix": [
+        "The Fame Monster",
+        "Need You Now",
+        "The Suburbs",
+        "Recovery"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-2012",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Grammy Awards",
+      "explication": "« 21 » (Adele) a remporté le Grammy de l’album de l’année en 2012.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2012",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 2012 ?",
+      "choix": [
+        "Born This Way",
+        "Doo-Wops & Hooligans",
+        "21",
+        "Loud"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-2013",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Babel » (Mumford & Sons) a remporté le Grammy de l’album de l’année en 2013.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2013",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 2013 ?",
+      "choix": [
+        "Blunderbuss",
+        "Babel",
+        "Channel Orange",
+        "El Camino"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-2014",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Random Access Memories » (Daft Punk) a remporté le Grammy de l’album de l’année en 2014.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2014",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« The Blessed Unrest » a remporté le Grammy de l’album de l’année en 2014.",
+      "solution": false
+    },
+    {
+      "id": "qp-culture-grammy-2015",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Morning Phase » (Beck) a remporté le Grammy de l’album de l’année en 2015.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2015",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 2015 ?",
+      "choix": [
+        "Morning Phase",
+        "Beyoncé",
+        "Girl",
+        "In the Lonely Hour"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-2016",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Grammy Awards",
+      "explication": "« 1989 » (Taylor Swift) a remporté le Grammy de l’album de l’année en 2016.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2016",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 2016 ?",
+      "choix": [
+        "Beauty Behind the Madness",
+        "1989",
+        "Sound & Color",
+        "To Pimp a Butterfly"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-2017",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Grammy Awards",
+      "explication": "« 25 » (Adele) a remporté le Grammy de l’album de l’année en 2017.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2017",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 2017 ?",
+      "choix": [
+        "Lemonade",
+        "Purpose",
+        "25",
+        "A Sailor's Guide to Earth"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-2018",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Grammy Awards",
+      "explication": "« 24K Magic » (Bruno Mars) a remporté le Grammy de l’album de l’année en 2018.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2018",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 2018 ?",
+      "choix": [
+        "\"Awaken, My Love!\"",
+        "Damn",
+        "4:44",
+        "24K Magic"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-2019",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Golden Hour » (Kacey Musgraves) a remporté le Grammy de l’album de l’année en 2019.",
+      "tags": [
+        "2010"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2019",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 2019 ?",
+      "choix": [
+        "Beerbongs & Bentleys",
+        "Black Panther: The Album, Music from and Inspired By",
+        "Golden Hour",
+        "By the Way, I Forgive You"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-2020",
+      "type": "vf",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Grammy Awards",
+      "explication": "« When We All Fall Asleep, Where Do We Go? » (Billie Eilish) a remporté le Grammy de l’album de l’année en 2020.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2020",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "« When We All Fall Asleep, Where Do We Go? » a remporté le Grammy de l’album de l’année en 2020.",
+      "solution": true
+    },
+    {
+      "id": "qp-culture-grammy-2021",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Folklore » (Taylor Swift) a remporté le Grammy de l’album de l’année en 2021.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2021",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 2021 ?",
+      "choix": [
+        "Black Pumas (Deluxe Edition)",
+        "Folklore",
+        "Chilombo",
+        "Djesse Vol. 3"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-2022",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Grammy Awards",
+      "explication": "« We Are » (Jon Batiste) a remporté le Grammy de l’album de l’année en 2022.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2022",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 2022 ?",
+      "choix": [
+        "We Are",
+        "Back of My Mind",
+        "Donda",
+        "Evermore"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-2023",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 2,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Harry's House » (Harry Styles) a remporté le Grammy de l’album de l’année en 2023.",
+      "tags": [
+        "2020"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2023",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 2023 ?",
+      "choix": [
+        "30",
+        "Good Morning Gorgeous (Deluxe)",
+        "In These Silent Days",
+        "Harry's House"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-2024",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Midnights » (Taylor Swift) a remporté le Grammy de l’album de l’année en 2024.",
+      "tags": [
+        "2020",
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2024",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 2024 ?",
+      "choix": [
+        "Midnights",
+        "The Age of Pleasure",
+        "Did You Know That There's a Tunnel Under Ocean Blvd",
+        "Endless Summer Vacation"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    },
+    {
+      "id": "qp-culture-grammy-2025",
+      "type": "qcm",
+      "theme": "musique",
+      "niveau": 1,
+      "sousTheme": "Grammy Awards",
+      "explication": "« Cowboy Carter » (Beyoncé) a remporté le Grammy de l’album de l’année en 2025.",
+      "tags": [
+        "2020",
+        "fait-recent"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "culture-grammy-2025",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel album a remporté le Grammy de l’album de l’année en 2025 ?",
+      "choix": [
+        "Brat",
+        "Djesse Vol. 4",
+        "Hit Me Hard and Soft",
+        "Cowboy Carter"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "titre"
+    }
+  ]
+}

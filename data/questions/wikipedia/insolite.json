@@ -1,0 +1,1174 @@
+{
+  "format": "quiz-party/questions",
+  "formatVersion": 1,
+  "paquet": {
+    "id": "wikipedia-insolite",
+    "nom": "insolite",
+    "langue": "fr",
+    "version": "1.2.0",
+    "prive": false,
+    "licence": "CC-BY-SA-4.0",
+    "attribution": "Wikipédia (Contributeurs de Wikipédia — List of Ig Nobel Prize winners), questions adaptées pour Quiz Party. Contributeurs de Wikipédia — List of Ig Nobel Prize winners. Révision https://en.wikipedia.org/w/index.php?title=List_of_Ig_Nobel_Prize_winners&oldid=1391367583. Questions adaptées. https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://fr.wikipedia.org",
+    "importeLe": "2026-12-15"
+  },
+  "questions": [
+    {
+      "id": "qp-ig-pizza",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Alimentation insolite",
+      "explication": "Le prix de nutrition a distingué une étude sur les préférences des lézards entre différentes pizzas.",
+      "tags": [
+        "fait-recent",
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-pizza",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel plat les chercheurs ont-ils proposé à des lézards dans l’étude primée aux Ig Nobel 2025 ?",
+      "choix": [
+        "Du risotto",
+        "Des lasagnes",
+        "De la pizza",
+        "Du couscous"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-vaches-rayees",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Animaux et curiosités",
+      "explication": "Les chercheurs ont reproduit des rayures de zèbre pour étudier leur effet sur les piqûres de mouches.",
+      "tags": [
+        "fait-recent",
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-vaches-rayees",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel pelage les chercheurs ont-ils imité en peignant des rayures sur des vaches, dans une étude primée en 2025 ?",
+      "choix": [
+        "Celui du tigre",
+        "Celui du blaireau",
+        "Celui du zèbre",
+        "Celui de l’okapi"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-sauce",
+      "type": "vf",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Alimentation insolite",
+      "explication": "Le prix a salué l’étude de la formation de grumeaux dans la sauce des pâtes cacio e pepe.",
+      "tags": [
+        "fait-recent",
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-sauce",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "En 2025, un Ig Nobel de physique a distingué une étude sur les grumeaux dans une sauce pour pâtes.",
+      "solution": true
+    },
+    {
+      "id": "qp-ig-botanique",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Animaux et curiosités",
+      "explication": "Cette étude examinait si une liane pouvait imiter la forme de feuilles de plantes artificielles.",
+      "tags": [
+        "fait-recent",
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-botanique",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qu’examinait l’étude de botanique distinguée par un Ig Nobel en 2024 ?",
+      "choix": [
+        "La floraison près des miroirs",
+        "L’attraction des racines pour le métal",
+        "La germination sous des lampes colorées",
+        "L’imitation de feuilles artificielles"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-cheveux",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Corps et comportements",
+      "explication": "Les chercheurs ont comparé le sens d’enroulement des cheveux au niveau des épis.",
+      "tags": [
+        "fait-recent",
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-cheveux",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Que comparait l’étude d’anatomie distinguée aux Ig Nobel 2024 entre les deux hémisphères ?",
+      "choix": [
+        "La forme du lobe des oreilles",
+        "La largeur des paumes",
+        "Le sens des épis de cheveux",
+        "Le nombre de grains de beauté"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-piece",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Sciences insolites",
+      "explication": "L’analyse portait sur le résultat de lancers de pièces, en tenant compte de la face visible au départ.",
+      "tags": [
+        "fait-recent",
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-piece",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel objet était au cœur de l’expérience de probabilité récompensée par un Ig Nobel en 2024 ?",
+      "choix": [
+        "Une pièce de monnaie",
+        "Un dé",
+        "Une roulette",
+        "Un jeu de cartes"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-vers",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Animaux et curiosités",
+      "explication": "Les auteurs ont appliqué une technique de séparation à des vers sobres et à des vers exposés à de l’alcool.",
+      "tags": [
+        "fait-recent",
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-vers",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Dans l’étude Ig Nobel de chimie 2024, quel animal a-t-on séparé en groupes sobres et alcoolisés ?",
+      "choix": [
+        "Des vers",
+        "Des escargots",
+        "Des fourmis",
+        "Des moucherons"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-araignees",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Animaux et curiosités",
+      "explication": "Le projet d’ingénierie mécanique utilisait des araignées mortes comme petites pinces.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-araignees",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel animal a servi à fabriquer des pinces dans un projet récompensé aux Ig Nobel 2023 ?",
+      "choix": [
+        "Un scorpion",
+        "Une mante religieuse",
+        "Un crabe",
+        "Une araignée"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-anchois",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Animaux et curiosités",
+      "explication": "L’équipe a étudié comment l’activité des anchois contribue au brassage des eaux côtières.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-anchois",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel poisson était au centre d’une étude sur le brassage de l’eau distinguée aux Ig Nobel 2023 ?",
+      "choix": [
+        "La sardine",
+        "Le maquereau",
+        "L’anchois",
+        "Le hareng"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-bouton",
+      "type": "vf",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Corps et comportements",
+      "explication": "Les chercheurs ont analysé la façon dont les doigts se placent pour tourner un bouton.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-bouton",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "L’Ig Nobel d’ingénierie 2022 a récompensé une étude sur les doigts utilisés pour tourner un bouton.",
+      "solution": true
+    },
+    {
+      "id": "qp-ig-canards",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Animaux et curiosités",
+      "explication": "Les physiciens ont étudié les vagues produites et utilisées par des canetons nageant en file.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-canards",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel animal nageait en file indienne dans l’étude de physique récompensée aux Ig Nobel 2022 ?",
+      "choix": [
+        "Le manchot",
+        "Le saumon",
+        "Le caneton",
+        "La loutre"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-coeur",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Corps et comportements",
+      "explication": "L’étude portait notamment sur la synchronisation du rythme cardiaque entre deux personnes qui se rencontrent.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-coeur",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel signal corporel a été étudié lors de rendez-vous amoureux dans une recherche primée aux Ig Nobel 2022 ?",
+      "choix": [
+        "Le rythme cardiaque",
+        "Le rythme de clignement des yeux",
+        "Le volume de la voix",
+        "La vitesse des gestes"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-barbe",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Corps et comportements",
+      "explication": "L’expérience testait l’hypothèse qu’une couche de poils puisse amortir un choc au visage.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-barbe",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel trait physique a inspiré une étude sur l’amortissement des coups, couronnée aux Ig Nobel 2021 ?",
+      "choix": [
+        "Le nez",
+        "La barbe",
+        "Les sourcils",
+        "Les pommettes"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-gomme",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Alimentation insolite",
+      "explication": "L’équipe a décrit les communautés bactériennes des chewing-gums jetés.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-gomme",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Sur quel déchet de rue portait l’étude d’écologie primée aux Ig Nobel 2021 ?",
+      "choix": [
+        "Les mégots de cigarette",
+        "Les épluchures de banane",
+        "Les pailles en papier",
+        "Les chewing-gums usagés"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-pietons",
+      "type": "vf",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Corps et comportements",
+      "explication": "Les chercheurs ont étudié la capacité des piétons à anticiper et éviter les collisions.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-pietons",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "En 2021, l’Ig Nobel de physique concernait la façon dont les piétons évitent les collisions.",
+      "solution": true
+    },
+    {
+      "id": "qp-ig-cinema",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Sciences insolites",
+      "explication": "Les chercheurs ont analysé l’air de salles de cinéma pendant les projections.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-cinema",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel lieu a servi à analyser les composés volatils émis par un public, dans une étude primée en 2021 ?",
+      "choix": [
+        "Une salle de sport",
+        "Un musée",
+        "Une salle de classe",
+        "Une salle de cinéma"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "lieu"
+    },
+    {
+      "id": "qp-ig-alligator",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Animaux et curiosités",
+      "explication": "Les chercheurs ont étudié les sons produits par une femelle alligator de Chine.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-alligator",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel reptile était au cœur d’une étude sur les vocalisations récompensée aux Ig Nobel 2020 ?",
+      "choix": [
+        "L’alligator de Chine",
+        "Le varan du Nil",
+        "Le gecko léopard",
+        "La tortue serpentine"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-araignophobie",
+      "type": "vf",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Animaux et curiosités",
+      "explication": "L’étude concernait les entomologistes qui redoutent les araignées. Les araignées sont des arachnides.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-araignophobie",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "L’étude distinguée aux Ig Nobel d’entomologie 2020 portait sur des spécialistes des insectes qui redoutent les papillons.",
+      "solution": false
+    },
+    {
+      "id": "qp-ig-wombat",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Animaux et curiosités",
+      "explication": "Le prix de physique a récompensé des travaux sur la formation des crottes en forme de cubes chez le wombat.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-wombat",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "De quel animal les crottes cubiques ont-elles fait l’objet d’une étude primée aux Ig Nobel 2019 ?",
+      "choix": [
+        "Le wombat",
+        "Le koala",
+        "Le castor",
+        "Le blaireau"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-couches",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Objets et inventions",
+      "explication": "Le prix d’ingénierie a distingué une machine destinée à changer les couches des nourrissons.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-couches",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel geste quotidien une machine primée aux Ig Nobel 2019 était-elle censée accomplir ?",
+      "choix": [
+        "Fermer une fermeture éclair",
+        "Plier une chemise",
+        "Changer une couche",
+        "Trier des chaussettes"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-salive",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Corps et comportements",
+      "explication": "L’étude distinguée par le prix de chimie portait sur la quantité de salive produite au quotidien.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-salive",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Qu’ont mesuré des chercheurs chez des enfants de cinq ans, dans une étude primée aux Ig Nobel 2019 ?",
+      "choix": [
+        "Leur transpiration avant un jeu",
+        "Leur production de salive",
+        "Leur vitesse de clignement",
+        "Leur rythme de respiration nocturne"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-chimpanzes",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Animaux et curiosités",
+      "explication": "Le prix d’anthropologie a distingué une étude sur l’imitation réciproque entre des chimpanzés et des visiteurs.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-chimpanzes",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel animal des visiteurs de zoo imitaient-ils en retour, dans une étude primée aux Ig Nobel 2018 ?",
+      "choix": [
+        "Le panda géant",
+        "L’éléphant d’Asie",
+        "Le gibbon à mains blanches",
+        "Le chimpanzé"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-nettoyage",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Sciences insolites",
+      "explication": "L’étude distinguée par le jury évaluait la salive humaine comme moyen de nettoyage de certaines surfaces.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-nettoyage",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle substance l’étude distinguée en chimie aux Ig Nobel 2018 a-t-elle évaluée pour nettoyer des surfaces ?",
+      "choix": [
+        "La salive humaine",
+        "L’eau de mer",
+        "Le jus de citron",
+        "Le lait fermenté"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-chats",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Animaux et curiosités",
+      "explication": "Le prix de physique Ig Nobel 2017 a salué sa réflexion sur le comportement des chats dans les récipients.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-chats",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel animal Marc-Antoine Fardin a-t-il pris comme exemple dans un article humoristique sur les liquides ?",
+      "choix": [
+        "Le poulpe",
+        "Le chat",
+        "Le furet",
+        "Le serpent"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-chevres",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Animaux et curiosités",
+      "explication": "Il a utilisé des prothèses pour se déplacer à quatre pattes et passer du temps au sein d’un troupeau de chèvres.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-chevres",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Avec quel animal Thomas Thwaites a-t-il tenté de partager le quotidien, dans un projet primé aux Ig Nobel 2016 ?",
+      "choix": [
+        "Le mouton",
+        "La chèvre",
+        "L’âne",
+        "Le renne"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-oeuf",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Alimentation insolite",
+      "explication": "L’équipe a récupéré une protéine d’un blanc d’œuf cuit en lui redonnant une forme fonctionnelle.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-oeuf",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Sur quel aliment portait l’expérience de chimie distinguée aux Ig Nobel 2015 pour avoir partiellement défait une cuisson ?",
+      "choix": [
+        "Une pomme de terre",
+        "Du riz",
+        "Une carotte",
+        "Un œuf"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-poulets",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Animaux et curiosités",
+      "explication": "Pour ce travail primé aux Ig Nobel 2015, les chercheurs ont étudié la démarche de poulets munis d’une queue lestée.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-poulets",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel animal a été équipé d’une queue artificielle pour étudier la marche des dinosaures ?",
+      "choix": [
+        "L’autruche",
+        "Le dindon",
+        "Le poulet",
+        "Le canard"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-banane",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Sciences insolites",
+      "explication": "L’équipe a mesuré le frottement entre une chaussure, une peau de banane et le sol.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-banane",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle peau de fruit a servi à mesurer le frottement sous une chaussure dans une étude primée aux Ig Nobel 2014 ?",
+      "choix": [
+        "La peau de banane",
+        "La peau de mangue",
+        "La peau de poire",
+        "La peau de pêche"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-rennes",
+      "type": "vf",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Animaux et curiosités",
+      "explication": "Les chercheurs ont observé la réaction des rennes à des personnes déguisées en ours polaires.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-rennes",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "Dans une expérience primée en 2014, des chercheurs se sont déguisés en loups pour observer la réaction des rennes.",
+      "solution": false
+    },
+    {
+      "id": "qp-ig-bousiers",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Animaux et curiosités",
+      "explication": "Les travaux ont montré que ces bousiers pouvaient s’orienter à l’aide de la bande lumineuse de la Voie lactée.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-bousiers",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel repère céleste les bousiers de l’étude récompensée aux Ig Nobel 2013 utilisaient-ils pour s’orienter ?",
+      "choix": [
+        "L’étoile Polaire",
+        "La Voie lactée",
+        "La planète Mars",
+        "La galaxie d’Andromède"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-coiffure",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Corps et comportements",
+      "explication": "Les chercheurs ont modélisé la forme d’une queue-de-cheval en tenant compte des propriétés des cheveux.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-coiffure",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle coiffure a fait l’objet d’un modèle physique récompensé aux Ig Nobel 2012 ?",
+      "choix": [
+        "La queue-de-cheval",
+        "La tresse africaine",
+        "Le chignon banane",
+        "La coupe au carré"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-chaussettes",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Objets et inventions",
+      "explication": "L’étude portait sur le glissement lors de la marche sur la glace, avec ou sans chaussettes par-dessus les chaussures.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-chaussettes",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel vêtement porté par-dessus les chaussures a été testé sur la glace dans une étude primée aux Ig Nobel 2010 ?",
+      "choix": [
+        "Des chaussettes",
+        "Des gants",
+        "Des protège-tibias",
+        "Des jambières"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-vaches-nommees",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Animaux et curiosités",
+      "explication": "L’étude distinguée par le prix vétérinaire comparait la production laitière selon les pratiques des éleveurs.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-vaches-nommees",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel indicateur une étude primée aux Ig Nobel 2009 a-t-elle comparé selon que les vaches avaient un nom ou non ?",
+      "choix": [
+        "Le temps passé à ruminer",
+        "Le poids à la naissance",
+        "La durée quotidienne du sommeil",
+        "Le volume de lait produit"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "mot"
+    },
+    {
+      "id": "qp-ig-chips",
+      "type": "vf",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Alimentation insolite",
+      "explication": "Les chercheurs ont modifié le son entendu lorsqu’on croque une chips pour étudier le croustillant perçu.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-chips",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "affirmation": "L’étude de nutrition primée aux Ig Nobel 2008 modifiait la couleur des chips pour changer leur croustillant perçu.",
+      "solution": false
+    },
+    {
+      "id": "qp-ig-noeuds",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Objets et inventions",
+      "explication": "Les travaux ont étudié comment des nœuds se forment spontanément quand des ficelles sont remuées.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-noeuds",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel phénomène les physiciens ont-ils étudié en secouant des ficelles, dans des travaux primés aux Ig Nobel 2008 ?",
+      "choix": [
+        "La perte de couleur",
+        "L’apparition de charges statiques",
+        "La formation de nœuds",
+        "L’usure aux extrémités"
+      ],
+      "solution": 2,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-vanilline",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Alimentation insolite",
+      "explication": "Le prix de chimie a distingué la production de vanilline, une des molécules caractéristiques de l’arôme de vanille.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-vanilline",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelle molécule aromatique une chercheuse a-t-elle obtenue à partir de bouse de vache, dans des travaux primés en 2007 ?",
+      "choix": [
+        "Le menthol",
+        "La vanilline",
+        "Le limonène",
+        "Le géraniol"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-spaghetti",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Sciences insolites",
+      "explication": "Le prix de physique a salué des travaux expliquant pourquoi un spaghetti sec peut casser en plus de deux morceaux.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-spaghetti",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quelles pâtes sèches ont servi à étudier les ruptures multiples dans une expérience primée en 2006 ?",
+      "choix": [
+        "Les fusillis",
+        "Les spaghettis",
+        "Les pennes",
+        "Les farfalles"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-pivert",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Animaux et curiosités",
+      "explication": "Le prix d’ornithologie a distingué une étude sur les chocs répétés que les pics subissent en frappant le bois.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-pivert",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel groupe d’oiseaux était au centre de l’étude sur les maux de tête distinguée aux Ig Nobel 2006 ?",
+      "choix": [
+        "Les chouettes",
+        "Les coucous",
+        "Les martinets",
+        "Les pics"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "personne"
+    },
+    {
+      "id": "qp-ig-manchots",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Animaux et curiosités",
+      "explication": "L’équipe a fait des estimations pour des manchots. Ces travaux ont reçu un Ig Nobel de dynamique des fluides.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-manchots",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel animal était au centre de travaux sur la pression exercée lors de la défécation, primés en 2005 ?",
+      "choix": [
+        "Le manchot",
+        "Le flamant rose",
+        "Le cygne",
+        "Le pélican"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-karaoke",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Objets et inventions",
+      "explication": "Le jury a récompensé Daisuke Inoue pour son rôle dans la création du karaoké.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-karaoke",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel loisir associé à Daisuke Inoue lui a valu le prix Ig Nobel de la paix en 2004 ?",
+      "choix": [
+        "Le karaoké",
+        "Le baby-foot",
+        "Le jeu de fléchettes",
+        "Le bowling"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-grenouille",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 1,
+      "sousTheme": "Animaux et curiosités",
+      "explication": "Un champ magnétique puissant a fait léviter une grenouille lors de cette expérience de physique.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-grenouille",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel animal a été mis en lévitation dans une expérience récompensée par un prix Ig Nobel en 2000 ?",
+      "choix": [
+        "Une grenouille",
+        "Une tortue",
+        "Un crabe",
+        "Un escargot"
+      ],
+      "solution": 0,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-flamant",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 2,
+      "sousTheme": "Objets et inventions",
+      "explication": "Don Featherstone a reçu un Ig Nobel en 1996 pour le flamant rose en plastique.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-flamant",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quel oiseau en plastique, destiné à décorer les pelouses, a valu un Ig Nobel artistique à son créateur ?",
+      "choix": [
+        "Le cygne blanc",
+        "Le paon bleu",
+        "L’ibis rouge",
+        "Le flamant rose"
+      ],
+      "solution": 3,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    },
+    {
+      "id": "qp-ig-pigeons",
+      "type": "qcm",
+      "theme": "insolite",
+      "niveau": 3,
+      "sousTheme": "Animaux et curiosités",
+      "explication": "Les pigeons de l’expérience ont appris à distinguer des images de tableaux de Picasso et de Monet.",
+      "tags": [
+        "ig-nobel"
+      ],
+      "origine": {
+        "source": "wikipedia",
+        "ref": "ig-pigeons",
+        "modifie": true
+      },
+      "verifieLe": "2026-12-15",
+      "question": "Quels oiseaux ont été entraînés à distinguer des peintures de Picasso et de Monet dans une étude primée en 1995 ?",
+      "choix": [
+        "Des corneilles",
+        "Des pigeons",
+        "Des merles",
+        "Des étourneaux"
+      ],
+      "solution": 1,
+      "oralOk": true,
+      "variantes": [],
+      "typeReponse": "autre"
+    }
+  ]
+}

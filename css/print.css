@@ -1,0 +1,33 @@
+/* Cartes à imprimer (Le Grand Pari, v0.8.0). À l'écran : aperçu des planches A4 ; à l'impression : planches seules. */
+.sheets { display: grid; gap: var(--sp-4, 16px); margin-top: var(--sp-4, 16px); }
+.sheet {
+  background: #fff; color: #111; aspect-ratio: 210 / 297; width: 100%; border-radius: 6px;
+  display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(4, 1fr); gap: 0; padding: 3%;
+  box-sizing: border-box; container-type: inline-size;
+}
+.pcard {
+  border: 1px dashed #888; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  position: relative; overflow: hidden; text-align: center; padding: 4% 3% 3%; color: #111; min-width: 0;
+}
+.pcard-band {
+  position: absolute; top: 0; left: 0; right: 0; display: flex; gap: 4px; align-items: center; justify-content: center;
+  border-top: 6px solid var(--team, #888); padding-top: 2px; font-size: 2.6cqi; font-weight: 700; white-space: nowrap; overflow: hidden;
+}
+.pcard-emblem { color: var(--team, #444); -webkit-text-stroke: .4px #111; }
+.pcard-big { font-family: var(--font-display, sans-serif); font-weight: 900; font-size: 17cqi; line-height: 1; }
+.pcard-big.word { font-size: 7cqi; letter-spacing: .01em; max-width: 100%; overflow-wrap: anywhere; }
+.pcard-sub { font-size: 2.6cqi; margin-top: 2%; color: #333; }
+.pcard-id .pcard-big { color: var(--team, #444); -webkit-text-stroke: 1px #111; }
+.pcard-name.big { font-family: var(--font-display, sans-serif); font-size: 5.5cqi; font-weight: 900; margin-top: 2%; overflow-wrap: anywhere; }
+
+@page { size: A4 portrait; margin: 8mm; }
+@media print {
+  html, body { background: #fff !important; }
+  body > *:not(#app), .noprint, .toast, .overlay { display: none !important; }
+  #app { max-width: none !important; padding: 0 !important; margin: 0 !important; }
+  .cards-screen { padding: 0 !important; }
+  .sheets { display: block; margin: 0; }
+  .sheet { width: 194mm; height: 280mm; aspect-ratio: auto; border-radius: 0; padding: 0; break-after: page; page-break-after: always; }
+  .sheet:last-child { break-after: auto; page-break-after: auto; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; animation: none !important; transition: none !important; }
+}
