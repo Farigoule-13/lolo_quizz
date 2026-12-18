@@ -1,0 +1,18 @@
+# Quiz Party — service connecté (Tous en scène). Offre gratuite Cloudflare Workers.
+name = "quiz-party-live"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+# Origines autorisées à créer un salon, séparées par des virgules. Exemple :
+# ALLOWED_ORIGINS = "https://votre-pseudo.github.io"
+ALLOWED_ORIGINS = "*"
+
+[[durable_objects.bindings]]
+name = "SALONS"
+class_name = "Salon"
+
+# Offre gratuite : Durable Objects adossés à SQLite.
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Salon"]

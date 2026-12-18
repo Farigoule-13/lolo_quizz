@@ -1,0 +1,15 @@
+{
+  "name": "quiz-party-live",
+  "version": "0.4.0",
+  "description": "Service connecté de Quiz Party (Tous en scène) pour Cloudflare Workers",
+  "scripts": {
+    "dev": "wrangler dev --port 8787",
+    "deploy": "wrangler deploy"
+  },
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "wrangler": "^4.173.1"
+  },
+  "private": true,
+  "type": "module"
+}

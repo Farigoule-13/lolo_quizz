@@ -1,0 +1,73 @@
+// Test d'intégration du salon « banc de validation » (wrangler dev doit tourner) : node test/banc.test.mjs [http://localhost:8787]
+const BASE = process.argv[2] ?? 'http://localhost:8787';
+const WS = BASE.replace(/^http/, 'ws');
+const sleep = (ms) => new Promise(r => setTimeout(r, ms));
+let fails = 0; const ok = (c, m) => { console.log(`${c ? '  ✓' : '  ✗'} ${m}`); if (!c) fails++; };
+function client(code, token) {
+  const ws = new WebSocket(`${WS}/api/salons/${code}/ws?token=${token}`);
+  const c = { ws, view: null, errors: [], waiters: [] };
+  ws.onmessage = (e) => { const m = JSON.parse(e.data); if (m.type === 'view') { c.view = m.view; c.waiters = c.waiters.filter(w => !w(c.view)); } if (m.type === 'error') c.errors.push(m.error); };
+  c.send = (m) => ws.send(JSON.stringify(m));
+  c.until = (pred, ms = 10000) => new Promise((res, rej) => { if (c.view && pred(c.view)) return res(c.view); const t = setTimeout(() => rej(new Error('délai : ' + c.view?.phase)), ms); c.waiters.push((v) => { if (pred(v)) { clearTimeout(t); res(v); return true; } return false; }); });
+  c.open = new Promise(r => ws.onopen = r);
+  return c;
+}
+const tok = (i) => `jeton-banc-${i}-${Math.random().toString(36).slice(2, 12)}`;
+
+const hostTok = tok(0);
+const r = await fetch(`${BASE}/api/salons`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ units: [{ name: 'Alice' }, { name: 'Bruno' }], settings: { kind: 'banc' }, hostToken: hostTok }) });
+const { code } = await r.json();
+ok(r.status === 201, `salon de banc créé ${code}`);
+const sum = await (await fetch(`${BASE}/api/salons/${code}`)).json();
+ok(sum.kind === 'banc' && sum.units.length === 2, 'résumé : kind = banc');
+
+const H = client(code, hostTok), A = client(code, tok(1)), B = client(code, tok(2));
+await Promise.all([H.open, A.open, B.open]);
+H.send({ type: 'join', unit: 0 });
+await sleep(200);
+ok(H.errors.includes('l’hôte n’occupe pas de siège'), 'l’hôte ne prend pas de siège');
+A.send({ type: 'join', unit: 0 }); B.send({ type: 'join', unit: 0 });
+await sleep(200);
+ok(B.errors.includes('siège déjà pris'), 'siège déjà pris refusé');
+B.send({ type: 'join', unit: 1 });
+await H.until(v => v.seats.every(s => s.taken));
+A.send({ type: 'answer', choice: 0 });
+await sleep(150);
+ok(A.errors.includes('pas de question ouverte'), 'réponse refusée hors question');
+H.send({ type: 'bq', key: 'q1', n: 1, total: 400, text: 'Capitale de la France ?', choices: ['Lyon', 'Paris', 'Nice', 'Lille'], theme: 'Géo' });
+await A.until(v => v.phase === 'question' && v.q?.key === 'q1');
+ok(A.view.solution === null && !('solution' in (A.view.q ?? {})), 'la solution n’est pas envoyée aux téléphones');
+A.send({ type: 'bq', key: 'x', text: 'piratage', choices: ['a', 'b'] });
+await sleep(150);
+ok(A.errors.includes('réservé à l’hôte'), 'un joueur ne peut pas poser de question');
+A.send({ type: 'answer', key: 'q1', choice: 1 });
+B.send({ type: 'answer', key: 'q1', choice: 2 });
+await H.until(v => Object.keys(v.answers).length === 2);
+ok(H.view.answers[0] === 1 && H.view.answers[1] === 2, 'l’hôte voit les deux réponses');
+await A.until(v => v.answered.length === 2);
+ok(Object.keys(A.view.answers).length === 1 && A.view.answers[0] === 1, 'un joueur ne voit que sa réponse avant la correction');
+B.send({ type: 'answer', key: 'q1', choice: 1 });
+await H.until(v => v.answers[1] === 1);
+ok(true, 'réponse modifiable avant la correction');
+H.send({ type: 'reveal', solution: 1 });
+await B.until(v => v.phase === 'reveal');
+ok(B.view.solution === 1 && B.view.answers[0] === 1, 'correction : solution et réponses visibles');
+B.send({ type: 'answer', key: 'q1', choice: 3 });
+await sleep(150);
+ok(B.errors.includes('pas de question ouverte'), 'plus de réponse après la correction');
+H.send({ type: 'bq', key: 'q2', n: 2, total: 400, text: 'Vrai ou faux ?', choices: ['Vrai', 'Faux'], vf: true });
+await A.until(v => v.q?.key === 'q2');
+ok(Object.keys(A.view.answers).length === 0 && A.view.q.vf, 'question suivante : réponses remises à zéro');
+A.send({ type: 'answer', key: 'q1', choice: 0 });
+await sleep(150);
+ok(A.errors.includes('question terminée'), 'réponse à une ancienne question refusée');
+// Reconnexion d'un téléphone : il retrouve son siège.
+const tA = A.ws.url.split('token=')[1];
+A.ws.close(); await sleep(300);
+await H.until(v => !v.seats[0].connected);
+const A2 = client(code, tA); await A2.open;
+await A2.until(v => v.mySeat === 0);
+ok(A2.view.mySeat === 0, 'reconnexion : même siège');
+for (const c of [H, A2, B]) c.ws.close();
+console.log(fails ? `\n${fails} échec(s)` : '\nTout est conforme.');
+process.exit(fails ? 1 : 0);
